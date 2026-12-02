@@ -42,10 +42,12 @@ def evaluate_w(lam, inst):
     return float(w), x_sol, y_sol
 
 
-inst = family("S", seed=802, ratio=4)
-lam = {j: 40.0 for j in inst["J"]}
+if __name__ == '__main__':
 
-w, x, y = evaluate_w(lam, inst)
+    inst = family("S", seed=802, ratio=4)
+    lam = {j: 40.0 for j in inst["J"]}
 
-print("w(lambda):", round(w, 2))
-print("Open sites:", [i for i in inst["I"] if y[i] == 1])
+    w, x, y = evaluate_w(lam, inst)
+
+    print("w(lambda):", round(w, 2))
+    print("Open sites:", [i for i in inst["I"] if y[i] == 1])
