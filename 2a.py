@@ -1,3 +1,6 @@
+
+import sys
+
 from cfl_data import family
 
 def evaluate_w(lam, inst):
