@@ -84,7 +84,7 @@ def dual_unbound_subgradient_method(inst, max_iterations, tolerance, step, lam):
             break
 
         # Step 3: set d_t and update lambda. Increment t and return to Step 2.
-        g_norm = np.sqrt(sum({j: g[j]**2 for j in g}))
+        g_norm = np.sqrt(sum(g[j]**2 for j in J))
         d_t = {j: g[j]/g_norm for j in g}
         theta = step/t  # Step size method arbitrarily picked
 

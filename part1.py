@@ -157,35 +157,35 @@ if __name__ == '__main__':
     print("Strengthened CFL+ w/ Modular Capacity LP:", z_cfl_plus_c_LP)
 
 
-# Save results
-summary_results = {
-    "Formulation, Inst Seed=801 Ratio=4": [
-        "Original CFL IP",
-        "Original CFL LP",
-        "CFL IP w/ Modular Capacity",
-        "CFL LP w/ Modular Capacity",
-        "Strengthened CFL+ IP",
-        "Strengthened CFL+ LP",
-        "Strengthened CFL+ w/ Modular Capacity IP",
-        "Strengthened CFL+ w/ Modular Capacity LP"
-    ],
-    "Objective Value": [
-        z_orig,
-        z_orig_LP,
-        z_track_c,
-        z_track_c_LP,
-        z_cfl_plus,
-        z_cfl_plus_LP,
-        z_cfl_plus_c,
-        z_cfl_plus_c_LP
-    ]
-}
+    # Save results
+    summary_results = {
+        "Formulation, Inst Seed=801 Ratio=4": [
+            "Original CFL IP",
+            "Original CFL LP",
+            "CFL IP w/ Modular Capacity",
+            "CFL LP w/ Modular Capacity",
+            "Strengthened CFL+ IP",
+            "Strengthened CFL+ LP",
+            "Strengthened CFL+ w/ Modular Capacity IP",
+            "Strengthened CFL+ w/ Modular Capacity LP"
+        ],
+        "Objective Value": [
+            z_orig,
+            z_orig_LP,
+            z_track_c,
+            z_track_c_LP,
+            z_cfl_plus,
+            z_cfl_plus_LP,
+            z_cfl_plus_c,
+            z_cfl_plus_c_LP
+        ]
+    }
 
-df = pd.DataFrame(summary_results)
+    df = pd.DataFrame(summary_results)
 
-# Save CSV
-output_file = "part1_summary.csv"
-df.to_csv(output_file, index=False)
+    # Save CSV
+    output_file = "part1_summary.csv"
+    df.to_csv(output_file, index=False)
 
-print(df)
-print(f"Results saved to {output_file}")
+    print(df)
+    print(f"Results saved to {output_file}")
