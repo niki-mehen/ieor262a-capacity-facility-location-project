@@ -11,7 +11,7 @@ from pathlib import Path
 # Experiment settings
 # --------------------------------------------------
 
-families = ["S", "L"]
+families = ["L"]
 seeds = [801, 802, 803]
 ratios = [2, 4, 8]
 
@@ -50,7 +50,11 @@ for fam in families:
             # --------------------------------------
             # 1. Subgradient method: Lagrangian bound
 
-            best_w, best_lambda, iterations = subgradient_method(inst, max_iterations, tolerance)
+            if fam == "S":
+                step = 100
+            if fam == "L":
+                step = 5000
+            best_w, best_lambda, iterations = subgradient_method(inst, max_iterations, tolerance, step)
 
             # --------------------------------------
             # 2. LP relaxation of CFL
