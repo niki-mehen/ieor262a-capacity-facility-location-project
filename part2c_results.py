@@ -8,20 +8,16 @@ import pandas as pd
 from pathlib import Path
 
 # --------------------------------------------------
-# Experiment settings
-# --------------------------------------------------
+# Initialize Experiments
 
-families = ["L"]
+families = ["S", "L"]
 seeds = [801, 802, 803]
 ratios = [2, 4, 8]
 
 max_iterations = 5000
 tolerance = 1e-6
 
-# --------------------------------------------------
-# Helper function: calculate percentage gap
-# --------------------------------------------------
-
+# Calculate percentage gap
 def calculate_gap(ip_optimum, lower_bound):
     if ip_optimum == 0:
         return np.nan
@@ -31,7 +27,6 @@ def calculate_gap(ip_optimum, lower_bound):
 
 # --------------------------------------------------
 # Run experiments
-# --------------------------------------------------
 
 results = []
 
@@ -49,7 +44,6 @@ for fam in families:
 
             # --------------------------------------
             # 1. Subgradient method: Lagrangian bound
-
             if fam == "S":
                 step = 100
             if fam == "L":
@@ -73,7 +67,7 @@ for fam in families:
 
             cfl_ip = build_cfl(inst)
             z_ip, _, time = solve(cfl_ip)
-            print(time)
+
             # --------------------------------------
             # 5. Calculate percentage gaps
 
@@ -105,14 +99,12 @@ for fam in families:
             print(f"Subgradient gap: {gap_w:.2f}%")
 
 
-# --------------------------------------------------
 # Create and save results table
-# --------------------------------------------------
 
 df = pd.DataFrame(results)
 
 # Save CSV
-output_file = "subgradient_comparison.csv"
+output_file = "part2c_results.csv"
 df.to_csv(output_file, index=False)
 
 # Display results

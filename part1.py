@@ -12,22 +12,13 @@ The script
      branch-and-bound trace is displayed, and reads the node count,
   4. changes a bound on y_i and resolves the LP, as at a node of a
      branch-and-bound tree.
-
-Every Gurobi run in the project uses GUROBI_SETTINGS: presolve, cutting
-planes and primal heuristics are switched off, so that the search tree
-reflects the formulation and plain branch and bound.  Add further parameters
-per run in Part 3 through the keyword arguments of solve(), for example
-VarBranch=2, MIPFocus=3 or ImpliedCuts=2.  They override
-GUROBI_SETTINGS, so solve(M, Heuristics=0.05) turns the heuristics back on
-for Part 3(b) and solve(M, Cuts=2) turns cutting planes back on for
-Part 3(e).  With display=True the log shows the
-bound at the end of the root node, after the cuts.
 """
 import gurobipy as gp
 import os
 import time
 import pyomo.environ as pyo
 from cfl_data import family
+import pandas as pd
 
 GUROBI_SETTINGS = {'Presolve': 0, 'Cuts': 0, 'Heuristics': 0}
 INSTANCES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'instances')
@@ -166,3 +157,35 @@ if __name__ == '__main__':
     print("Strengthened CFL+ w/ Modular Capacity LP:", z_cfl_plus_c_LP)
 
 
+# Save results
+summary_results = {
+    "Formulation, Inst Seed=801 Ratio=4": [
+        "Original CFL IP",
+        "Original CFL LP",
+        "CFL IP w/ Modular Capacity",
+        "CFL LP w/ Modular Capacity",
+        "Strengthened CFL+ IP",
+        "Strengthened CFL+ LP",
+        "Strengthened CFL+ w/ Modular Capacity IP",
+        "Strengthened CFL+ w/ Modular Capacity LP"
+    ],
+    "Objective Value": [
+        z_orig,
+        z_orig_LP,
+        z_track_c,
+        z_track_c_LP,
+        z_cfl_plus,
+        z_cfl_plus_LP,
+        z_cfl_plus_c,
+        z_cfl_plus_c_LP
+    ]
+}
+
+df = pd.DataFrame(summary_results)
+
+# Save CSV
+output_file = "part1_summary.csv"
+df.to_csv(output_file, index=False)
+
+print(df)
+print(f"Results saved to {output_file}")

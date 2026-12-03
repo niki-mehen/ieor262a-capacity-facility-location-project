@@ -9,7 +9,7 @@ in cfl_model.py, and report what happens.
 """
 
 from cfl_data import family
-from part2d import unbound_evaluate_w, unbound_subgradient_method
+from part2d_initial import unbound_evaluate_w, unbound_subgradient_method
 from part1 import build_cfl, solve
 
 import numpy as np
@@ -17,8 +17,7 @@ import pandas as pd
 from pathlib import Path
 
 # --------------------------------------------------
-# Experiment settings
-# --------------------------------------------------
+# Initialize experiments
 
 families = ["S", "L"]
 seeds = [801, 802, 803]
@@ -28,9 +27,6 @@ max_iterations = 5000
 tolerance = 1e-6
 
 # --------------------------------------------------
-# Helper function: calculate percentage gap
-# --------------------------------------------------
-
 def calculate_gap(ip_optimum, lower_bound):
     if ip_optimum == 0:
         return np.nan
@@ -39,7 +35,6 @@ def calculate_gap(ip_optimum, lower_bound):
 
 # --------------------------------------------------
 # Run experiments
-# --------------------------------------------------
 
 results = []
 
@@ -88,7 +83,6 @@ for fam in families:
 
 # --------------------------------------------------
 # Create and save results table
-# --------------------------------------------------
 
 df = pd.DataFrame(results)
 

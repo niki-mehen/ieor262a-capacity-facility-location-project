@@ -1,0 +1,9 @@
+"Formulation, Inst Seed=801 Ratio=4",Objective Value
+Original CFL IP,53905.97
+Original CFL LP,46245.68204236808
+CFL IP w/ Modular Capacity,53507.9
+CFL LP w/ Modular Capacity,39593.89091809444
+Strengthened CFL+ IP,53905.97
+Strengthened CFL+ LP,52271.58144329897
+Strengthened CFL+ w/ Modular Capacity IP,53507.9
+Strengthened CFL+ w/ Modular Capacity LP,51334.94172407756
