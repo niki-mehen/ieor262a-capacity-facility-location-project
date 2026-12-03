@@ -11,7 +11,7 @@ from pathlib import Path
 # Experiment settings
 # --------------------------------------------------
 
-families = ["S", "L"]
+families = ["L"]
 seeds = [801, 802, 803]
 ratios = [2, 4, 8]
 
