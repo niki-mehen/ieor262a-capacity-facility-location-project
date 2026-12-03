@@ -36,14 +36,14 @@ def subgradient_method(inst, max_iterations, tolerance):
         # Calculate subgradient, g(x_t)
         g = {j: D[j] - sum(x[i, j] for i in I) for j in J}
 
-        if (all(i <= 0 for i in g)) and (lam @ g == 0):
-        #if (all(i <= tolerance for i in g)) and (abs(lam @ g) <= tolerance):
+        if (all(g[j] <= tolerance for j in g)
+            and abs(sum(lam[j] * g[j] for j in g)) <= tolerance):
             break
 
         # Step 3: set d_t and update lambda. Increment t and return to Step 2.
-        g_norm = np.sqrt(sum({j: j**2 for j in g}))
+        g_norm = np.sqrt(sum({j: g[j]**2 for j in g}))
         d_t = {j: g[j]/g_norm for j in g}
-        theta = 5000/t  # Step size method arbitrarily picked
+        theta = 100/t  # Step size method arbitrarily picked
 
         lam_project = {j: lam[j] + theta * d_t[j] for j in d_t}
         lam = {j: max(lam_project[j], 0) for j in lam_project}  # componentwise projection
@@ -52,8 +52,16 @@ def subgradient_method(inst, max_iterations, tolerance):
 
 
 if __name__ == '__main__':
-    inst = family("S", seed=801, ratio=4)
+    
+    inst_S = family("S", seed=801, ratio=4)
 
-    best_w, best_lambda, count = subgradient_method(inst, max_iterations=4000, tolerance=1e-6)
-    print("2c w(lambda):", best_w)
-    print("# Iterations:", count)
+    best_w_S, best_lambda_S, count_S = subgradient_method(inst_S, max_iterations=5000, tolerance=1e-6)
+    print("w(lambda) result for 2c, Family S:", best_w_S)
+    print("# Iterations, Family S:", count_S)
+
+
+    inst_L = family("L", seed=801, ratio=4)
+
+    best_w_L, best_lambda_L, count_L = subgradient_method(inst_L, max_iterations=5000, tolerance=1e-6)
+    print("w(lambda) result for 2c, Family L:", best_w_L)
+    print("# Iterations, Family L:", count_L)
