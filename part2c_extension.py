@@ -115,8 +115,8 @@ def subgradient_method_extension(inst, max_iterations, tolerance, step):
 
 # Initialize Experiments
 
-families = ["S", "L"]
-seeds = [801, 802, 803]
+families = ["L"]#["S", "L"]
+seeds = [802,803]#[801, 802, 803]
 ratios = [2, 4, 8]
 
 max_iterations = 5000
