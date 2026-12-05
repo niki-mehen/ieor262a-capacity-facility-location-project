@@ -115,7 +115,7 @@ def dual_unbound_subgradient_method_extension(inst, max_iterations, tolerance, s
 if __name__ == '__main__':
 
 # solve subgradients
-    families = ["S", "L"]
+    families = ["L"]
     seeds = [801, 802, 803]
     ratios = [2, 4, 8]
 
@@ -197,7 +197,7 @@ if __name__ == '__main__':
     df = pd.DataFrame(results)
 
     # Save CSV
-    output_file = "part2d_lp_extension_results.csv"
+    output_file = "part2d_lp_extension_resultsL.csv"
     df.to_csv(output_file, index=False)
 
     # Display results

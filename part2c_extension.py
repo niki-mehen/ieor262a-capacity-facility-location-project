@@ -115,8 +115,8 @@ def subgradient_method_extension(inst, max_iterations, tolerance, step):
 
 # Initialize Experiments
 
-families = ["L"]
-seeds = [801] #, 802, 803]
+families = ["S", "L"]
+seeds = [801, 802, 803]
 ratios = [2, 4, 8]
 
 max_iterations = 5000
@@ -146,32 +146,36 @@ for fam in families:
 
             # Generate instance
             inst = family(fam, seed=seed, ratio=ratio)
-
+            print('inst')
             # --------------------------------------
             # 1. Subgradient method: Lagrangian bound
             if fam == "S":
                 step = 100
+                print('step=100')
             if fam == "L":
                 step = 5000
+                print('step=5000')
             best_w, best_lambda, iterations = subgradient_method_extension(inst, max_iterations, tolerance, step)
-
+            print("subgradient ")
             # --------------------------------------
             # 2. LP relaxation of CFL
 
             cfl_lp = build_cfl_track_c(inst, relax=True)
             z_lp_cfl, _, _ = solve(cfl_lp)
-
+            print("lp")
             # --------------------------------------
             # 3. LP relaxation of CFL+
 
             cfl_plus_lp = build_cfl_track_c(inst, relax=True, strengthen=True)
             z_lp_cfl_plus, _, _ = solve(cfl_plus_lp)
-
+            print("lp+")
             # --------------------------------------
             # 4. Integer optimum of CFL
 
             cfl_ip = build_cfl_track_c(inst)
             z_ip, _, time = solve(cfl_ip)
+            z_ip, nodes, solve_time = solve(cfl_ip)
+            print("ip")
 
             # --------------------------------------
             # 5. Calculate percentage gaps
@@ -209,7 +213,7 @@ for fam in families:
 df = pd.DataFrame(results)
 
 # Save CSV
-output_file = "part2c_extension_results_801.csv"
+output_file = "part2c_extension_results_3.csv"
 df.to_csv(output_file, index=False)
 
 # Display results

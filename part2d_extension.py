@@ -179,7 +179,7 @@ for fam in families:
 df = pd.DataFrame(results)
 
 # Save CSV
-output_file = "part2d_extension_results801.csv"
+output_file = "part2d_extension_results.csv"
 df.to_csv(output_file, index=False)
 
 # Display results
