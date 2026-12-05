@@ -2,26 +2,46 @@
 
 min 
 obj:
-+8541 y(0)
-+3415 y(1)
-+8031 y(2)
-+9340 y(3)
-+8388 y(4)
-+5049 y(5)
-+3616 y(6)
-+4704 y(7)
-+6737 y(8)
-+9914 y(9)
-+7896 y(10)
-+5390 y(11)
-+7763 y(12)
-+8830 y(13)
-+8994 y(14)
-+9498 y(15)
-+6589 y(16)
-+8895 y(17)
-+4309 y(18)
-+9637 y(19)
++8541 s(0)
++3415 s(1)
++8031 s(2)
++9340 s(3)
++8388 s(4)
++5049 s(5)
++3616 s(6)
++4704 s(7)
++6737 s(8)
++9914 s(9)
++7896 s(10)
++5390 s(11)
++7763 s(12)
++8830 s(13)
++8994 s(14)
++9498 s(15)
++6589 s(16)
++8895 s(17)
++4309 s(18)
++9637 s(19)
++13666 l(0)
++5464 l(1)
++12850 l(2)
++14944 l(3)
++13421 l(4)
++8078 l(5)
++5786 l(6)
++7526 l(7)
++10779 l(8)
++15862 l(9)
++12634 l(10)
++8624 l(11)
++12421 l(12)
++14128 l(13)
++14390 l(14)
++15197 l(15)
++10542 l(16)
++14232 l(17)
++6894 l(18)
++15419 l(19)
 +26.94 x(0_0)
 +14.85 x(0_1)
 +23.39 x(0_2)
@@ -3466,7 +3486,8 @@ c_e_demand(79)_:
 = 31
 
 c_u_capacity(0)_:
--441 y(0)
+-441 s(0)
+-882 l(0)
 +1 x(0_0)
 +1 x(0_1)
 +1 x(0_2)
@@ -3550,7 +3571,8 @@ c_u_capacity(0)_:
 <= 0
 
 c_u_capacity(1)_:
--66 y(1)
+-66 s(1)
+-132 l(1)
 +1 x(1_0)
 +1 x(1_1)
 +1 x(1_2)
@@ -3634,7 +3656,8 @@ c_u_capacity(1)_:
 <= 0
 
 c_u_capacity(2)_:
--397 y(2)
+-397 s(2)
+-794 l(2)
 +1 x(2_0)
 +1 x(2_1)
 +1 x(2_2)
@@ -3718,7 +3741,8 @@ c_u_capacity(2)_:
 <= 0
 
 c_u_capacity(3)_:
--474 y(3)
+-474 s(3)
+-948 l(3)
 +1 x(3_0)
 +1 x(3_1)
 +1 x(3_2)
@@ -3802,7 +3826,8 @@ c_u_capacity(3)_:
 <= 0
 
 c_u_capacity(4)_:
--393 y(4)
+-393 s(4)
+-786 l(4)
 +1 x(4_0)
 +1 x(4_1)
 +1 x(4_2)
@@ -3886,7 +3911,8 @@ c_u_capacity(4)_:
 <= 0
 
 c_u_capacity(5)_:
--134 y(5)
+-134 s(5)
+-268 l(5)
 +1 x(5_0)
 +1 x(5_1)
 +1 x(5_2)
@@ -3970,7 +3996,8 @@ c_u_capacity(5)_:
 <= 0
 
 c_u_capacity(6)_:
--75 y(6)
+-75 s(6)
+-150 l(6)
 +1 x(6_0)
 +1 x(6_1)
 +1 x(6_2)
@@ -4054,7 +4081,8 @@ c_u_capacity(6)_:
 <= 0
 
 c_u_capacity(7)_:
--130 y(7)
+-130 s(7)
+-260 l(7)
 +1 x(7_0)
 +1 x(7_1)
 +1 x(7_2)
@@ -4138,7 +4166,8 @@ c_u_capacity(7)_:
 <= 0
 
 c_u_capacity(8)_:
--231 y(8)
+-231 s(8)
+-462 l(8)
 +1 x(8_0)
 +1 x(8_1)
 +1 x(8_2)
@@ -4222,7 +4251,8 @@ c_u_capacity(8)_:
 <= 0
 
 c_u_capacity(9)_:
--515 y(9)
+-515 s(9)
+-1030 l(9)
 +1 x(9_0)
 +1 x(9_1)
 +1 x(9_2)
@@ -4306,7 +4336,8 @@ c_u_capacity(9)_:
 <= 0
 
 c_u_capacity(10)_:
--322 y(10)
+-322 s(10)
+-644 l(10)
 +1 x(10_0)
 +1 x(10_1)
 +1 x(10_2)
@@ -4390,7 +4421,8 @@ c_u_capacity(10)_:
 <= 0
 
 c_u_capacity(11)_:
--165 y(11)
+-165 s(11)
+-330 l(11)
 +1 x(11_0)
 +1 x(11_1)
 +1 x(11_2)
@@ -4474,7 +4506,8 @@ c_u_capacity(11)_:
 <= 0
 
 c_u_capacity(12)_:
--372 y(12)
+-372 s(12)
+-744 l(12)
 +1 x(12_0)
 +1 x(12_1)
 +1 x(12_2)
@@ -4558,7 +4591,8 @@ c_u_capacity(12)_:
 <= 0
 
 c_u_capacity(13)_:
--412 y(13)
+-412 s(13)
+-824 l(13)
 +1 x(13_0)
 +1 x(13_1)
 +1 x(13_2)
@@ -4642,7 +4676,8 @@ c_u_capacity(13)_:
 <= 0
 
 c_u_capacity(14)_:
--430 y(14)
+-430 s(14)
+-860 l(14)
 +1 x(14_0)
 +1 x(14_1)
 +1 x(14_2)
@@ -4726,7 +4761,8 @@ c_u_capacity(14)_:
 <= 0
 
 c_u_capacity(15)_:
--526 y(15)
+-526 s(15)
+-1052 l(15)
 +1 x(15_0)
 +1 x(15_1)
 +1 x(15_2)
@@ -4810,7 +4846,8 @@ c_u_capacity(15)_:
 <= 0
 
 c_u_capacity(16)_:
--255 y(16)
+-255 s(16)
+-510 l(16)
 +1 x(16_0)
 +1 x(16_1)
 +1 x(16_2)
@@ -4894,7 +4931,8 @@ c_u_capacity(16)_:
 <= 0
 
 c_u_capacity(17)_:
--407 y(17)
+-407 s(17)
+-814 l(17)
 +1 x(17_0)
 +1 x(17_1)
 +1 x(17_2)
@@ -4978,7 +5016,8 @@ c_u_capacity(17)_:
 <= 0
 
 c_u_capacity(18)_:
--108 y(18)
+-108 s(18)
+-216 l(18)
 +1 x(18_0)
 +1 x(18_1)
 +1 x(18_2)
@@ -5062,7 +5101,8 @@ c_u_capacity(18)_:
 <= 0
 
 c_u_capacity(19)_:
--570 y(19)
+-570 s(19)
+-1140 l(19)
 +1 x(19_0)
 +1 x(19_1)
 +1 x(19_2)
@@ -5145,8027 +5185,9747 @@ c_u_capacity(19)_:
 +1 x(19_79)
 <= 0
 
+c_u_exclusivity(0)_:
++1 s(0)
++1 l(0)
+<= 1
+
+c_u_exclusivity(1)_:
++1 s(1)
++1 l(1)
+<= 1
+
+c_u_exclusivity(2)_:
++1 s(2)
++1 l(2)
+<= 1
+
+c_u_exclusivity(3)_:
++1 s(3)
++1 l(3)
+<= 1
+
+c_u_exclusivity(4)_:
++1 s(4)
++1 l(4)
+<= 1
+
+c_u_exclusivity(5)_:
++1 s(5)
++1 l(5)
+<= 1
+
+c_u_exclusivity(6)_:
++1 s(6)
++1 l(6)
+<= 1
+
+c_u_exclusivity(7)_:
++1 s(7)
++1 l(7)
+<= 1
+
+c_u_exclusivity(8)_:
++1 s(8)
++1 l(8)
+<= 1
+
+c_u_exclusivity(9)_:
++1 s(9)
++1 l(9)
+<= 1
+
+c_u_exclusivity(10)_:
++1 s(10)
++1 l(10)
+<= 1
+
+c_u_exclusivity(11)_:
++1 s(11)
++1 l(11)
+<= 1
+
+c_u_exclusivity(12)_:
++1 s(12)
++1 l(12)
+<= 1
+
+c_u_exclusivity(13)_:
++1 s(13)
++1 l(13)
+<= 1
+
+c_u_exclusivity(14)_:
++1 s(14)
++1 l(14)
+<= 1
+
+c_u_exclusivity(15)_:
++1 s(15)
++1 l(15)
+<= 1
+
+c_u_exclusivity(16)_:
++1 s(16)
++1 l(16)
+<= 1
+
+c_u_exclusivity(17)_:
++1 s(17)
++1 l(17)
+<= 1
+
+c_u_exclusivity(18)_:
++1 s(18)
++1 l(18)
+<= 1
+
+c_u_exclusivity(19)_:
++1 s(19)
++1 l(19)
+<= 1
+
 c_u_strengthening(0_0)_:
--29 y(0)
+-29 s(0)
+-29 l(0)
 +1 x(0_0)
 <= 0
 
 c_u_strengthening(0_1)_:
--19 y(0)
+-19 s(0)
+-19 l(0)
 +1 x(0_1)
 <= 0
 
 c_u_strengthening(0_2)_:
--5 y(0)
+-5 s(0)
+-5 l(0)
 +1 x(0_2)
 <= 0
 
 c_u_strengthening(0_3)_:
--28 y(0)
+-28 s(0)
+-28 l(0)
 +1 x(0_3)
 <= 0
 
 c_u_strengthening(0_4)_:
--6 y(0)
+-6 s(0)
+-6 l(0)
 +1 x(0_4)
 <= 0
 
 c_u_strengthening(0_5)_:
--16 y(0)
+-16 s(0)
+-16 l(0)
 +1 x(0_5)
 <= 0
 
 c_u_strengthening(0_6)_:
--18 y(0)
+-18 s(0)
+-18 l(0)
 +1 x(0_6)
 <= 0
 
 c_u_strengthening(0_7)_:
--5 y(0)
+-5 s(0)
+-5 l(0)
 +1 x(0_7)
 <= 0
 
 c_u_strengthening(0_8)_:
--31 y(0)
+-31 s(0)
+-31 l(0)
 +1 x(0_8)
 <= 0
 
 c_u_strengthening(0_9)_:
--31 y(0)
+-31 s(0)
+-31 l(0)
 +1 x(0_9)
 <= 0
 
 c_u_strengthening(0_10)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_10)
 <= 0
 
 c_u_strengthening(0_11)_:
--20 y(0)
+-20 s(0)
+-20 l(0)
 +1 x(0_11)
 <= 0
 
 c_u_strengthening(0_12)_:
--25 y(0)
+-25 s(0)
+-25 l(0)
 +1 x(0_12)
 <= 0
 
 c_u_strengthening(0_13)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_13)
 <= 0
 
 c_u_strengthening(0_14)_:
--22 y(0)
+-22 s(0)
+-22 l(0)
 +1 x(0_14)
 <= 0
 
 c_u_strengthening(0_15)_:
--15 y(0)
+-15 s(0)
+-15 l(0)
 +1 x(0_15)
 <= 0
 
 c_u_strengthening(0_16)_:
--15 y(0)
+-15 s(0)
+-15 l(0)
 +1 x(0_16)
 <= 0
 
 c_u_strengthening(0_17)_:
--28 y(0)
+-28 s(0)
+-28 l(0)
 +1 x(0_17)
 <= 0
 
 c_u_strengthening(0_18)_:
--25 y(0)
+-25 s(0)
+-25 l(0)
 +1 x(0_18)
 <= 0
 
 c_u_strengthening(0_19)_:
--35 y(0)
+-35 s(0)
+-35 l(0)
 +1 x(0_19)
 <= 0
 
 c_u_strengthening(0_20)_:
--25 y(0)
+-25 s(0)
+-25 l(0)
 +1 x(0_20)
 <= 0
 
 c_u_strengthening(0_21)_:
--5 y(0)
+-5 s(0)
+-5 l(0)
 +1 x(0_21)
 <= 0
 
 c_u_strengthening(0_22)_:
--8 y(0)
+-8 s(0)
+-8 l(0)
 +1 x(0_22)
 <= 0
 
 c_u_strengthening(0_23)_:
--30 y(0)
+-30 s(0)
+-30 l(0)
 +1 x(0_23)
 <= 0
 
 c_u_strengthening(0_24)_:
--12 y(0)
+-12 s(0)
+-12 l(0)
 +1 x(0_24)
 <= 0
 
 c_u_strengthening(0_25)_:
--11 y(0)
+-11 s(0)
+-11 l(0)
 +1 x(0_25)
 <= 0
 
 c_u_strengthening(0_26)_:
--30 y(0)
+-30 s(0)
+-30 l(0)
 +1 x(0_26)
 <= 0
 
 c_u_strengthening(0_27)_:
--11 y(0)
+-11 s(0)
+-11 l(0)
 +1 x(0_27)
 <= 0
 
 c_u_strengthening(0_28)_:
--22 y(0)
+-22 s(0)
+-22 l(0)
 +1 x(0_28)
 <= 0
 
 c_u_strengthening(0_29)_:
--8 y(0)
+-8 s(0)
+-8 l(0)
 +1 x(0_29)
 <= 0
 
 c_u_strengthening(0_30)_:
--9 y(0)
+-9 s(0)
+-9 l(0)
 +1 x(0_30)
 <= 0
 
 c_u_strengthening(0_31)_:
--14 y(0)
+-14 s(0)
+-14 l(0)
 +1 x(0_31)
 <= 0
 
 c_u_strengthening(0_32)_:
--15 y(0)
+-15 s(0)
+-15 l(0)
 +1 x(0_32)
 <= 0
 
 c_u_strengthening(0_33)_:
--14 y(0)
+-14 s(0)
+-14 l(0)
 +1 x(0_33)
 <= 0
 
 c_u_strengthening(0_34)_:
--24 y(0)
+-24 s(0)
+-24 l(0)
 +1 x(0_34)
 <= 0
 
 c_u_strengthening(0_35)_:
--19 y(0)
+-19 s(0)
+-19 l(0)
 +1 x(0_35)
 <= 0
 
 c_u_strengthening(0_36)_:
--17 y(0)
+-17 s(0)
+-17 l(0)
 +1 x(0_36)
 <= 0
 
 c_u_strengthening(0_37)_:
--30 y(0)
+-30 s(0)
+-30 l(0)
 +1 x(0_37)
 <= 0
 
 c_u_strengthening(0_38)_:
--21 y(0)
+-21 s(0)
+-21 l(0)
 +1 x(0_38)
 <= 0
 
 c_u_strengthening(0_39)_:
--34 y(0)
+-34 s(0)
+-34 l(0)
 +1 x(0_39)
 <= 0
 
 c_u_strengthening(0_40)_:
--12 y(0)
+-12 s(0)
+-12 l(0)
 +1 x(0_40)
 <= 0
 
 c_u_strengthening(0_41)_:
--10 y(0)
+-10 s(0)
+-10 l(0)
 +1 x(0_41)
 <= 0
 
 c_u_strengthening(0_42)_:
--25 y(0)
+-25 s(0)
+-25 l(0)
 +1 x(0_42)
 <= 0
 
 c_u_strengthening(0_43)_:
--15 y(0)
+-15 s(0)
+-15 l(0)
 +1 x(0_43)
 <= 0
 
 c_u_strengthening(0_44)_:
--32 y(0)
+-32 s(0)
+-32 l(0)
 +1 x(0_44)
 <= 0
 
 c_u_strengthening(0_45)_:
--29 y(0)
+-29 s(0)
+-29 l(0)
 +1 x(0_45)
 <= 0
 
 c_u_strengthening(0_46)_:
--20 y(0)
+-20 s(0)
+-20 l(0)
 +1 x(0_46)
 <= 0
 
 c_u_strengthening(0_47)_:
--29 y(0)
+-29 s(0)
+-29 l(0)
 +1 x(0_47)
 <= 0
 
 c_u_strengthening(0_48)_:
--23 y(0)
+-23 s(0)
+-23 l(0)
 +1 x(0_48)
 <= 0
 
 c_u_strengthening(0_49)_:
--16 y(0)
+-16 s(0)
+-16 l(0)
 +1 x(0_49)
 <= 0
 
 c_u_strengthening(0_50)_:
--23 y(0)
+-23 s(0)
+-23 l(0)
 +1 x(0_50)
 <= 0
 
 c_u_strengthening(0_51)_:
--23 y(0)
+-23 s(0)
+-23 l(0)
 +1 x(0_51)
 <= 0
 
 c_u_strengthening(0_52)_:
--35 y(0)
+-35 s(0)
+-35 l(0)
 +1 x(0_52)
 <= 0
 
 c_u_strengthening(0_53)_:
--16 y(0)
+-16 s(0)
+-16 l(0)
 +1 x(0_53)
 <= 0
 
 c_u_strengthening(0_54)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_54)
 <= 0
 
 c_u_strengthening(0_55)_:
--17 y(0)
+-17 s(0)
+-17 l(0)
 +1 x(0_55)
 <= 0
 
 c_u_strengthening(0_56)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_56)
 <= 0
 
 c_u_strengthening(0_57)_:
--13 y(0)
+-13 s(0)
+-13 l(0)
 +1 x(0_57)
 <= 0
 
 c_u_strengthening(0_58)_:
--15 y(0)
+-15 s(0)
+-15 l(0)
 +1 x(0_58)
 <= 0
 
 c_u_strengthening(0_59)_:
--23 y(0)
+-23 s(0)
+-23 l(0)
 +1 x(0_59)
 <= 0
 
 c_u_strengthening(0_60)_:
--20 y(0)
+-20 s(0)
+-20 l(0)
 +1 x(0_60)
 <= 0
 
 c_u_strengthening(0_61)_:
--18 y(0)
+-18 s(0)
+-18 l(0)
 +1 x(0_61)
 <= 0
 
 c_u_strengthening(0_62)_:
--35 y(0)
+-35 s(0)
+-35 l(0)
 +1 x(0_62)
 <= 0
 
 c_u_strengthening(0_63)_:
--25 y(0)
+-25 s(0)
+-25 l(0)
 +1 x(0_63)
 <= 0
 
 c_u_strengthening(0_64)_:
--17 y(0)
+-17 s(0)
+-17 l(0)
 +1 x(0_64)
 <= 0
 
 c_u_strengthening(0_65)_:
--6 y(0)
+-6 s(0)
+-6 l(0)
 +1 x(0_65)
 <= 0
 
 c_u_strengthening(0_66)_:
--8 y(0)
+-8 s(0)
+-8 l(0)
 +1 x(0_66)
 <= 0
 
 c_u_strengthening(0_67)_:
--13 y(0)
+-13 s(0)
+-13 l(0)
 +1 x(0_67)
 <= 0
 
 c_u_strengthening(0_68)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_68)
 <= 0
 
 c_u_strengthening(0_69)_:
--9 y(0)
+-9 s(0)
+-9 l(0)
 +1 x(0_69)
 <= 0
 
 c_u_strengthening(0_70)_:
--32 y(0)
+-32 s(0)
+-32 l(0)
 +1 x(0_70)
 <= 0
 
 c_u_strengthening(0_71)_:
--16 y(0)
+-16 s(0)
+-16 l(0)
 +1 x(0_71)
 <= 0
 
 c_u_strengthening(0_72)_:
--7 y(0)
+-7 s(0)
+-7 l(0)
 +1 x(0_72)
 <= 0
 
 c_u_strengthening(0_73)_:
--27 y(0)
+-27 s(0)
+-27 l(0)
 +1 x(0_73)
 <= 0
 
 c_u_strengthening(0_74)_:
--13 y(0)
+-13 s(0)
+-13 l(0)
 +1 x(0_74)
 <= 0
 
 c_u_strengthening(0_75)_:
--28 y(0)
+-28 s(0)
+-28 l(0)
 +1 x(0_75)
 <= 0
 
 c_u_strengthening(0_76)_:
--13 y(0)
+-13 s(0)
+-13 l(0)
 +1 x(0_76)
 <= 0
 
 c_u_strengthening(0_77)_:
--12 y(0)
+-12 s(0)
+-12 l(0)
 +1 x(0_77)
 <= 0
 
 c_u_strengthening(0_78)_:
--33 y(0)
+-33 s(0)
+-33 l(0)
 +1 x(0_78)
 <= 0
 
 c_u_strengthening(0_79)_:
--31 y(0)
+-31 s(0)
+-31 l(0)
 +1 x(0_79)
 <= 0
 
 c_u_strengthening(1_0)_:
--29 y(1)
+-29 s(1)
+-29 l(1)
 +1 x(1_0)
 <= 0
 
 c_u_strengthening(1_1)_:
--19 y(1)
+-19 s(1)
+-19 l(1)
 +1 x(1_1)
 <= 0
 
 c_u_strengthening(1_2)_:
--5 y(1)
+-5 s(1)
+-5 l(1)
 +1 x(1_2)
 <= 0
 
 c_u_strengthening(1_3)_:
--28 y(1)
+-28 s(1)
+-28 l(1)
 +1 x(1_3)
 <= 0
 
 c_u_strengthening(1_4)_:
--6 y(1)
+-6 s(1)
+-6 l(1)
 +1 x(1_4)
 <= 0
 
 c_u_strengthening(1_5)_:
--16 y(1)
+-16 s(1)
+-16 l(1)
 +1 x(1_5)
 <= 0
 
 c_u_strengthening(1_6)_:
--18 y(1)
+-18 s(1)
+-18 l(1)
 +1 x(1_6)
 <= 0
 
 c_u_strengthening(1_7)_:
--5 y(1)
+-5 s(1)
+-5 l(1)
 +1 x(1_7)
 <= 0
 
 c_u_strengthening(1_8)_:
--31 y(1)
+-31 s(1)
+-31 l(1)
 +1 x(1_8)
 <= 0
 
 c_u_strengthening(1_9)_:
--31 y(1)
+-31 s(1)
+-31 l(1)
 +1 x(1_9)
 <= 0
 
 c_u_strengthening(1_10)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_10)
 <= 0
 
 c_u_strengthening(1_11)_:
--20 y(1)
+-20 s(1)
+-20 l(1)
 +1 x(1_11)
 <= 0
 
 c_u_strengthening(1_12)_:
--25 y(1)
+-25 s(1)
+-25 l(1)
 +1 x(1_12)
 <= 0
 
 c_u_strengthening(1_13)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_13)
 <= 0
 
 c_u_strengthening(1_14)_:
--22 y(1)
+-22 s(1)
+-22 l(1)
 +1 x(1_14)
 <= 0
 
 c_u_strengthening(1_15)_:
--15 y(1)
+-15 s(1)
+-15 l(1)
 +1 x(1_15)
 <= 0
 
 c_u_strengthening(1_16)_:
--15 y(1)
+-15 s(1)
+-15 l(1)
 +1 x(1_16)
 <= 0
 
 c_u_strengthening(1_17)_:
--28 y(1)
+-28 s(1)
+-28 l(1)
 +1 x(1_17)
 <= 0
 
 c_u_strengthening(1_18)_:
--25 y(1)
+-25 s(1)
+-25 l(1)
 +1 x(1_18)
 <= 0
 
 c_u_strengthening(1_19)_:
--35 y(1)
+-35 s(1)
+-35 l(1)
 +1 x(1_19)
 <= 0
 
 c_u_strengthening(1_20)_:
--25 y(1)
+-25 s(1)
+-25 l(1)
 +1 x(1_20)
 <= 0
 
 c_u_strengthening(1_21)_:
--5 y(1)
+-5 s(1)
+-5 l(1)
 +1 x(1_21)
 <= 0
 
 c_u_strengthening(1_22)_:
--8 y(1)
+-8 s(1)
+-8 l(1)
 +1 x(1_22)
 <= 0
 
 c_u_strengthening(1_23)_:
--30 y(1)
+-30 s(1)
+-30 l(1)
 +1 x(1_23)
 <= 0
 
 c_u_strengthening(1_24)_:
--12 y(1)
+-12 s(1)
+-12 l(1)
 +1 x(1_24)
 <= 0
 
 c_u_strengthening(1_25)_:
--11 y(1)
+-11 s(1)
+-11 l(1)
 +1 x(1_25)
 <= 0
 
 c_u_strengthening(1_26)_:
--30 y(1)
+-30 s(1)
+-30 l(1)
 +1 x(1_26)
 <= 0
 
 c_u_strengthening(1_27)_:
--11 y(1)
+-11 s(1)
+-11 l(1)
 +1 x(1_27)
 <= 0
 
 c_u_strengthening(1_28)_:
--22 y(1)
+-22 s(1)
+-22 l(1)
 +1 x(1_28)
 <= 0
 
 c_u_strengthening(1_29)_:
--8 y(1)
+-8 s(1)
+-8 l(1)
 +1 x(1_29)
 <= 0
 
 c_u_strengthening(1_30)_:
--9 y(1)
+-9 s(1)
+-9 l(1)
 +1 x(1_30)
 <= 0
 
 c_u_strengthening(1_31)_:
--14 y(1)
+-14 s(1)
+-14 l(1)
 +1 x(1_31)
 <= 0
 
 c_u_strengthening(1_32)_:
--15 y(1)
+-15 s(1)
+-15 l(1)
 +1 x(1_32)
 <= 0
 
 c_u_strengthening(1_33)_:
--14 y(1)
+-14 s(1)
+-14 l(1)
 +1 x(1_33)
 <= 0
 
 c_u_strengthening(1_34)_:
--24 y(1)
+-24 s(1)
+-24 l(1)
 +1 x(1_34)
 <= 0
 
 c_u_strengthening(1_35)_:
--19 y(1)
+-19 s(1)
+-19 l(1)
 +1 x(1_35)
 <= 0
 
 c_u_strengthening(1_36)_:
--17 y(1)
+-17 s(1)
+-17 l(1)
 +1 x(1_36)
 <= 0
 
 c_u_strengthening(1_37)_:
--30 y(1)
+-30 s(1)
+-30 l(1)
 +1 x(1_37)
 <= 0
 
 c_u_strengthening(1_38)_:
--21 y(1)
+-21 s(1)
+-21 l(1)
 +1 x(1_38)
 <= 0
 
 c_u_strengthening(1_39)_:
--34 y(1)
+-34 s(1)
+-34 l(1)
 +1 x(1_39)
 <= 0
 
 c_u_strengthening(1_40)_:
--12 y(1)
+-12 s(1)
+-12 l(1)
 +1 x(1_40)
 <= 0
 
 c_u_strengthening(1_41)_:
--10 y(1)
+-10 s(1)
+-10 l(1)
 +1 x(1_41)
 <= 0
 
 c_u_strengthening(1_42)_:
--25 y(1)
+-25 s(1)
+-25 l(1)
 +1 x(1_42)
 <= 0
 
 c_u_strengthening(1_43)_:
--15 y(1)
+-15 s(1)
+-15 l(1)
 +1 x(1_43)
 <= 0
 
 c_u_strengthening(1_44)_:
--32 y(1)
+-32 s(1)
+-32 l(1)
 +1 x(1_44)
 <= 0
 
 c_u_strengthening(1_45)_:
--29 y(1)
+-29 s(1)
+-29 l(1)
 +1 x(1_45)
 <= 0
 
 c_u_strengthening(1_46)_:
--20 y(1)
+-20 s(1)
+-20 l(1)
 +1 x(1_46)
 <= 0
 
 c_u_strengthening(1_47)_:
--29 y(1)
+-29 s(1)
+-29 l(1)
 +1 x(1_47)
 <= 0
 
 c_u_strengthening(1_48)_:
--23 y(1)
+-23 s(1)
+-23 l(1)
 +1 x(1_48)
 <= 0
 
 c_u_strengthening(1_49)_:
--16 y(1)
+-16 s(1)
+-16 l(1)
 +1 x(1_49)
 <= 0
 
 c_u_strengthening(1_50)_:
--23 y(1)
+-23 s(1)
+-23 l(1)
 +1 x(1_50)
 <= 0
 
 c_u_strengthening(1_51)_:
--23 y(1)
+-23 s(1)
+-23 l(1)
 +1 x(1_51)
 <= 0
 
 c_u_strengthening(1_52)_:
--35 y(1)
+-35 s(1)
+-35 l(1)
 +1 x(1_52)
 <= 0
 
 c_u_strengthening(1_53)_:
--16 y(1)
+-16 s(1)
+-16 l(1)
 +1 x(1_53)
 <= 0
 
 c_u_strengthening(1_54)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_54)
 <= 0
 
 c_u_strengthening(1_55)_:
--17 y(1)
+-17 s(1)
+-17 l(1)
 +1 x(1_55)
 <= 0
 
 c_u_strengthening(1_56)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_56)
 <= 0
 
 c_u_strengthening(1_57)_:
--13 y(1)
+-13 s(1)
+-13 l(1)
 +1 x(1_57)
 <= 0
 
 c_u_strengthening(1_58)_:
--15 y(1)
+-15 s(1)
+-15 l(1)
 +1 x(1_58)
 <= 0
 
 c_u_strengthening(1_59)_:
--23 y(1)
+-23 s(1)
+-23 l(1)
 +1 x(1_59)
 <= 0
 
 c_u_strengthening(1_60)_:
--20 y(1)
+-20 s(1)
+-20 l(1)
 +1 x(1_60)
 <= 0
 
 c_u_strengthening(1_61)_:
--18 y(1)
+-18 s(1)
+-18 l(1)
 +1 x(1_61)
 <= 0
 
 c_u_strengthening(1_62)_:
--35 y(1)
+-35 s(1)
+-35 l(1)
 +1 x(1_62)
 <= 0
 
 c_u_strengthening(1_63)_:
--25 y(1)
+-25 s(1)
+-25 l(1)
 +1 x(1_63)
 <= 0
 
 c_u_strengthening(1_64)_:
--17 y(1)
+-17 s(1)
+-17 l(1)
 +1 x(1_64)
 <= 0
 
 c_u_strengthening(1_65)_:
--6 y(1)
+-6 s(1)
+-6 l(1)
 +1 x(1_65)
 <= 0
 
 c_u_strengthening(1_66)_:
--8 y(1)
+-8 s(1)
+-8 l(1)
 +1 x(1_66)
 <= 0
 
 c_u_strengthening(1_67)_:
--13 y(1)
+-13 s(1)
+-13 l(1)
 +1 x(1_67)
 <= 0
 
 c_u_strengthening(1_68)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_68)
 <= 0
 
 c_u_strengthening(1_69)_:
--9 y(1)
+-9 s(1)
+-9 l(1)
 +1 x(1_69)
 <= 0
 
 c_u_strengthening(1_70)_:
--32 y(1)
+-32 s(1)
+-32 l(1)
 +1 x(1_70)
 <= 0
 
 c_u_strengthening(1_71)_:
--16 y(1)
+-16 s(1)
+-16 l(1)
 +1 x(1_71)
 <= 0
 
 c_u_strengthening(1_72)_:
--7 y(1)
+-7 s(1)
+-7 l(1)
 +1 x(1_72)
 <= 0
 
 c_u_strengthening(1_73)_:
--27 y(1)
+-27 s(1)
+-27 l(1)
 +1 x(1_73)
 <= 0
 
 c_u_strengthening(1_74)_:
--13 y(1)
+-13 s(1)
+-13 l(1)
 +1 x(1_74)
 <= 0
 
 c_u_strengthening(1_75)_:
--28 y(1)
+-28 s(1)
+-28 l(1)
 +1 x(1_75)
 <= 0
 
 c_u_strengthening(1_76)_:
--13 y(1)
+-13 s(1)
+-13 l(1)
 +1 x(1_76)
 <= 0
 
 c_u_strengthening(1_77)_:
--12 y(1)
+-12 s(1)
+-12 l(1)
 +1 x(1_77)
 <= 0
 
 c_u_strengthening(1_78)_:
--33 y(1)
+-33 s(1)
+-33 l(1)
 +1 x(1_78)
 <= 0
 
 c_u_strengthening(1_79)_:
--31 y(1)
+-31 s(1)
+-31 l(1)
 +1 x(1_79)
 <= 0
 
 c_u_strengthening(2_0)_:
--29 y(2)
+-29 s(2)
+-29 l(2)
 +1 x(2_0)
 <= 0
 
 c_u_strengthening(2_1)_:
--19 y(2)
+-19 s(2)
+-19 l(2)
 +1 x(2_1)
 <= 0
 
 c_u_strengthening(2_2)_:
--5 y(2)
+-5 s(2)
+-5 l(2)
 +1 x(2_2)
 <= 0
 
 c_u_strengthening(2_3)_:
--28 y(2)
+-28 s(2)
+-28 l(2)
 +1 x(2_3)
 <= 0
 
 c_u_strengthening(2_4)_:
--6 y(2)
+-6 s(2)
+-6 l(2)
 +1 x(2_4)
 <= 0
 
 c_u_strengthening(2_5)_:
--16 y(2)
+-16 s(2)
+-16 l(2)
 +1 x(2_5)
 <= 0
 
 c_u_strengthening(2_6)_:
--18 y(2)
+-18 s(2)
+-18 l(2)
 +1 x(2_6)
 <= 0
 
 c_u_strengthening(2_7)_:
--5 y(2)
+-5 s(2)
+-5 l(2)
 +1 x(2_7)
 <= 0
 
 c_u_strengthening(2_8)_:
--31 y(2)
+-31 s(2)
+-31 l(2)
 +1 x(2_8)
 <= 0
 
 c_u_strengthening(2_9)_:
--31 y(2)
+-31 s(2)
+-31 l(2)
 +1 x(2_9)
 <= 0
 
 c_u_strengthening(2_10)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_10)
 <= 0
 
 c_u_strengthening(2_11)_:
--20 y(2)
+-20 s(2)
+-20 l(2)
 +1 x(2_11)
 <= 0
 
 c_u_strengthening(2_12)_:
--25 y(2)
+-25 s(2)
+-25 l(2)
 +1 x(2_12)
 <= 0
 
 c_u_strengthening(2_13)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_13)
 <= 0
 
 c_u_strengthening(2_14)_:
--22 y(2)
+-22 s(2)
+-22 l(2)
 +1 x(2_14)
 <= 0
 
 c_u_strengthening(2_15)_:
--15 y(2)
+-15 s(2)
+-15 l(2)
 +1 x(2_15)
 <= 0
 
 c_u_strengthening(2_16)_:
--15 y(2)
+-15 s(2)
+-15 l(2)
 +1 x(2_16)
 <= 0
 
 c_u_strengthening(2_17)_:
--28 y(2)
+-28 s(2)
+-28 l(2)
 +1 x(2_17)
 <= 0
 
 c_u_strengthening(2_18)_:
--25 y(2)
+-25 s(2)
+-25 l(2)
 +1 x(2_18)
 <= 0
 
 c_u_strengthening(2_19)_:
--35 y(2)
+-35 s(2)
+-35 l(2)
 +1 x(2_19)
 <= 0
 
 c_u_strengthening(2_20)_:
--25 y(2)
+-25 s(2)
+-25 l(2)
 +1 x(2_20)
 <= 0
 
 c_u_strengthening(2_21)_:
--5 y(2)
+-5 s(2)
+-5 l(2)
 +1 x(2_21)
 <= 0
 
 c_u_strengthening(2_22)_:
--8 y(2)
+-8 s(2)
+-8 l(2)
 +1 x(2_22)
 <= 0
 
 c_u_strengthening(2_23)_:
--30 y(2)
+-30 s(2)
+-30 l(2)
 +1 x(2_23)
 <= 0
 
 c_u_strengthening(2_24)_:
--12 y(2)
+-12 s(2)
+-12 l(2)
 +1 x(2_24)
 <= 0
 
 c_u_strengthening(2_25)_:
--11 y(2)
+-11 s(2)
+-11 l(2)
 +1 x(2_25)
 <= 0
 
 c_u_strengthening(2_26)_:
--30 y(2)
+-30 s(2)
+-30 l(2)
 +1 x(2_26)
 <= 0
 
 c_u_strengthening(2_27)_:
--11 y(2)
+-11 s(2)
+-11 l(2)
 +1 x(2_27)
 <= 0
 
 c_u_strengthening(2_28)_:
--22 y(2)
+-22 s(2)
+-22 l(2)
 +1 x(2_28)
 <= 0
 
 c_u_strengthening(2_29)_:
--8 y(2)
+-8 s(2)
+-8 l(2)
 +1 x(2_29)
 <= 0
 
 c_u_strengthening(2_30)_:
--9 y(2)
+-9 s(2)
+-9 l(2)
 +1 x(2_30)
 <= 0
 
 c_u_strengthening(2_31)_:
--14 y(2)
+-14 s(2)
+-14 l(2)
 +1 x(2_31)
 <= 0
 
 c_u_strengthening(2_32)_:
--15 y(2)
+-15 s(2)
+-15 l(2)
 +1 x(2_32)
 <= 0
 
 c_u_strengthening(2_33)_:
--14 y(2)
+-14 s(2)
+-14 l(2)
 +1 x(2_33)
 <= 0
 
 c_u_strengthening(2_34)_:
--24 y(2)
+-24 s(2)
+-24 l(2)
 +1 x(2_34)
 <= 0
 
 c_u_strengthening(2_35)_:
--19 y(2)
+-19 s(2)
+-19 l(2)
 +1 x(2_35)
 <= 0
 
 c_u_strengthening(2_36)_:
--17 y(2)
+-17 s(2)
+-17 l(2)
 +1 x(2_36)
 <= 0
 
 c_u_strengthening(2_37)_:
--30 y(2)
+-30 s(2)
+-30 l(2)
 +1 x(2_37)
 <= 0
 
 c_u_strengthening(2_38)_:
--21 y(2)
+-21 s(2)
+-21 l(2)
 +1 x(2_38)
 <= 0
 
 c_u_strengthening(2_39)_:
--34 y(2)
+-34 s(2)
+-34 l(2)
 +1 x(2_39)
 <= 0
 
 c_u_strengthening(2_40)_:
--12 y(2)
+-12 s(2)
+-12 l(2)
 +1 x(2_40)
 <= 0
 
 c_u_strengthening(2_41)_:
--10 y(2)
+-10 s(2)
+-10 l(2)
 +1 x(2_41)
 <= 0
 
 c_u_strengthening(2_42)_:
--25 y(2)
+-25 s(2)
+-25 l(2)
 +1 x(2_42)
 <= 0
 
 c_u_strengthening(2_43)_:
--15 y(2)
+-15 s(2)
+-15 l(2)
 +1 x(2_43)
 <= 0
 
 c_u_strengthening(2_44)_:
--32 y(2)
+-32 s(2)
+-32 l(2)
 +1 x(2_44)
 <= 0
 
 c_u_strengthening(2_45)_:
--29 y(2)
+-29 s(2)
+-29 l(2)
 +1 x(2_45)
 <= 0
 
 c_u_strengthening(2_46)_:
--20 y(2)
+-20 s(2)
+-20 l(2)
 +1 x(2_46)
 <= 0
 
 c_u_strengthening(2_47)_:
--29 y(2)
+-29 s(2)
+-29 l(2)
 +1 x(2_47)
 <= 0
 
 c_u_strengthening(2_48)_:
--23 y(2)
+-23 s(2)
+-23 l(2)
 +1 x(2_48)
 <= 0
 
 c_u_strengthening(2_49)_:
--16 y(2)
+-16 s(2)
+-16 l(2)
 +1 x(2_49)
 <= 0
 
 c_u_strengthening(2_50)_:
--23 y(2)
+-23 s(2)
+-23 l(2)
 +1 x(2_50)
 <= 0
 
 c_u_strengthening(2_51)_:
--23 y(2)
+-23 s(2)
+-23 l(2)
 +1 x(2_51)
 <= 0
 
 c_u_strengthening(2_52)_:
--35 y(2)
+-35 s(2)
+-35 l(2)
 +1 x(2_52)
 <= 0
 
 c_u_strengthening(2_53)_:
--16 y(2)
+-16 s(2)
+-16 l(2)
 +1 x(2_53)
 <= 0
 
 c_u_strengthening(2_54)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_54)
 <= 0
 
 c_u_strengthening(2_55)_:
--17 y(2)
+-17 s(2)
+-17 l(2)
 +1 x(2_55)
 <= 0
 
 c_u_strengthening(2_56)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_56)
 <= 0
 
 c_u_strengthening(2_57)_:
--13 y(2)
+-13 s(2)
+-13 l(2)
 +1 x(2_57)
 <= 0
 
 c_u_strengthening(2_58)_:
--15 y(2)
+-15 s(2)
+-15 l(2)
 +1 x(2_58)
 <= 0
 
 c_u_strengthening(2_59)_:
--23 y(2)
+-23 s(2)
+-23 l(2)
 +1 x(2_59)
 <= 0
 
 c_u_strengthening(2_60)_:
--20 y(2)
+-20 s(2)
+-20 l(2)
 +1 x(2_60)
 <= 0
 
 c_u_strengthening(2_61)_:
--18 y(2)
+-18 s(2)
+-18 l(2)
 +1 x(2_61)
 <= 0
 
 c_u_strengthening(2_62)_:
--35 y(2)
+-35 s(2)
+-35 l(2)
 +1 x(2_62)
 <= 0
 
 c_u_strengthening(2_63)_:
--25 y(2)
+-25 s(2)
+-25 l(2)
 +1 x(2_63)
 <= 0
 
 c_u_strengthening(2_64)_:
--17 y(2)
+-17 s(2)
+-17 l(2)
 +1 x(2_64)
 <= 0
 
 c_u_strengthening(2_65)_:
--6 y(2)
+-6 s(2)
+-6 l(2)
 +1 x(2_65)
 <= 0
 
 c_u_strengthening(2_66)_:
--8 y(2)
+-8 s(2)
+-8 l(2)
 +1 x(2_66)
 <= 0
 
 c_u_strengthening(2_67)_:
--13 y(2)
+-13 s(2)
+-13 l(2)
 +1 x(2_67)
 <= 0
 
 c_u_strengthening(2_68)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_68)
 <= 0
 
 c_u_strengthening(2_69)_:
--9 y(2)
+-9 s(2)
+-9 l(2)
 +1 x(2_69)
 <= 0
 
 c_u_strengthening(2_70)_:
--32 y(2)
+-32 s(2)
+-32 l(2)
 +1 x(2_70)
 <= 0
 
 c_u_strengthening(2_71)_:
--16 y(2)
+-16 s(2)
+-16 l(2)
 +1 x(2_71)
 <= 0
 
 c_u_strengthening(2_72)_:
--7 y(2)
+-7 s(2)
+-7 l(2)
 +1 x(2_72)
 <= 0
 
 c_u_strengthening(2_73)_:
--27 y(2)
+-27 s(2)
+-27 l(2)
 +1 x(2_73)
 <= 0
 
 c_u_strengthening(2_74)_:
--13 y(2)
+-13 s(2)
+-13 l(2)
 +1 x(2_74)
 <= 0
 
 c_u_strengthening(2_75)_:
--28 y(2)
+-28 s(2)
+-28 l(2)
 +1 x(2_75)
 <= 0
 
 c_u_strengthening(2_76)_:
--13 y(2)
+-13 s(2)
+-13 l(2)
 +1 x(2_76)
 <= 0
 
 c_u_strengthening(2_77)_:
--12 y(2)
+-12 s(2)
+-12 l(2)
 +1 x(2_77)
 <= 0
 
 c_u_strengthening(2_78)_:
--33 y(2)
+-33 s(2)
+-33 l(2)
 +1 x(2_78)
 <= 0
 
 c_u_strengthening(2_79)_:
--31 y(2)
+-31 s(2)
+-31 l(2)
 +1 x(2_79)
 <= 0
 
 c_u_strengthening(3_0)_:
--29 y(3)
+-29 s(3)
+-29 l(3)
 +1 x(3_0)
 <= 0
 
 c_u_strengthening(3_1)_:
--19 y(3)
+-19 s(3)
+-19 l(3)
 +1 x(3_1)
 <= 0
 
 c_u_strengthening(3_2)_:
--5 y(3)
+-5 s(3)
+-5 l(3)
 +1 x(3_2)
 <= 0
 
 c_u_strengthening(3_3)_:
--28 y(3)
+-28 s(3)
+-28 l(3)
 +1 x(3_3)
 <= 0
 
 c_u_strengthening(3_4)_:
--6 y(3)
+-6 s(3)
+-6 l(3)
 +1 x(3_4)
 <= 0
 
 c_u_strengthening(3_5)_:
--16 y(3)
+-16 s(3)
+-16 l(3)
 +1 x(3_5)
 <= 0
 
 c_u_strengthening(3_6)_:
--18 y(3)
+-18 s(3)
+-18 l(3)
 +1 x(3_6)
 <= 0
 
 c_u_strengthening(3_7)_:
--5 y(3)
+-5 s(3)
+-5 l(3)
 +1 x(3_7)
 <= 0
 
 c_u_strengthening(3_8)_:
--31 y(3)
+-31 s(3)
+-31 l(3)
 +1 x(3_8)
 <= 0
 
 c_u_strengthening(3_9)_:
--31 y(3)
+-31 s(3)
+-31 l(3)
 +1 x(3_9)
 <= 0
 
 c_u_strengthening(3_10)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_10)
 <= 0
 
 c_u_strengthening(3_11)_:
--20 y(3)
+-20 s(3)
+-20 l(3)
 +1 x(3_11)
 <= 0
 
 c_u_strengthening(3_12)_:
--25 y(3)
+-25 s(3)
+-25 l(3)
 +1 x(3_12)
 <= 0
 
 c_u_strengthening(3_13)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_13)
 <= 0
 
 c_u_strengthening(3_14)_:
--22 y(3)
+-22 s(3)
+-22 l(3)
 +1 x(3_14)
 <= 0
 
 c_u_strengthening(3_15)_:
--15 y(3)
+-15 s(3)
+-15 l(3)
 +1 x(3_15)
 <= 0
 
 c_u_strengthening(3_16)_:
--15 y(3)
+-15 s(3)
+-15 l(3)
 +1 x(3_16)
 <= 0
 
 c_u_strengthening(3_17)_:
--28 y(3)
+-28 s(3)
+-28 l(3)
 +1 x(3_17)
 <= 0
 
 c_u_strengthening(3_18)_:
--25 y(3)
+-25 s(3)
+-25 l(3)
 +1 x(3_18)
 <= 0
 
 c_u_strengthening(3_19)_:
--35 y(3)
+-35 s(3)
+-35 l(3)
 +1 x(3_19)
 <= 0
 
 c_u_strengthening(3_20)_:
--25 y(3)
+-25 s(3)
+-25 l(3)
 +1 x(3_20)
 <= 0
 
 c_u_strengthening(3_21)_:
--5 y(3)
+-5 s(3)
+-5 l(3)
 +1 x(3_21)
 <= 0
 
 c_u_strengthening(3_22)_:
--8 y(3)
+-8 s(3)
+-8 l(3)
 +1 x(3_22)
 <= 0
 
 c_u_strengthening(3_23)_:
--30 y(3)
+-30 s(3)
+-30 l(3)
 +1 x(3_23)
 <= 0
 
 c_u_strengthening(3_24)_:
--12 y(3)
+-12 s(3)
+-12 l(3)
 +1 x(3_24)
 <= 0
 
 c_u_strengthening(3_25)_:
--11 y(3)
+-11 s(3)
+-11 l(3)
 +1 x(3_25)
 <= 0
 
 c_u_strengthening(3_26)_:
--30 y(3)
+-30 s(3)
+-30 l(3)
 +1 x(3_26)
 <= 0
 
 c_u_strengthening(3_27)_:
--11 y(3)
+-11 s(3)
+-11 l(3)
 +1 x(3_27)
 <= 0
 
 c_u_strengthening(3_28)_:
--22 y(3)
+-22 s(3)
+-22 l(3)
 +1 x(3_28)
 <= 0
 
 c_u_strengthening(3_29)_:
--8 y(3)
+-8 s(3)
+-8 l(3)
 +1 x(3_29)
 <= 0
 
 c_u_strengthening(3_30)_:
--9 y(3)
+-9 s(3)
+-9 l(3)
 +1 x(3_30)
 <= 0
 
 c_u_strengthening(3_31)_:
--14 y(3)
+-14 s(3)
+-14 l(3)
 +1 x(3_31)
 <= 0
 
 c_u_strengthening(3_32)_:
--15 y(3)
+-15 s(3)
+-15 l(3)
 +1 x(3_32)
 <= 0
 
 c_u_strengthening(3_33)_:
--14 y(3)
+-14 s(3)
+-14 l(3)
 +1 x(3_33)
 <= 0
 
 c_u_strengthening(3_34)_:
--24 y(3)
+-24 s(3)
+-24 l(3)
 +1 x(3_34)
 <= 0
 
 c_u_strengthening(3_35)_:
--19 y(3)
+-19 s(3)
+-19 l(3)
 +1 x(3_35)
 <= 0
 
 c_u_strengthening(3_36)_:
--17 y(3)
+-17 s(3)
+-17 l(3)
 +1 x(3_36)
 <= 0
 
 c_u_strengthening(3_37)_:
--30 y(3)
+-30 s(3)
+-30 l(3)
 +1 x(3_37)
 <= 0
 
 c_u_strengthening(3_38)_:
--21 y(3)
+-21 s(3)
+-21 l(3)
 +1 x(3_38)
 <= 0
 
 c_u_strengthening(3_39)_:
--34 y(3)
+-34 s(3)
+-34 l(3)
 +1 x(3_39)
 <= 0
 
 c_u_strengthening(3_40)_:
--12 y(3)
+-12 s(3)
+-12 l(3)
 +1 x(3_40)
 <= 0
 
 c_u_strengthening(3_41)_:
--10 y(3)
+-10 s(3)
+-10 l(3)
 +1 x(3_41)
 <= 0
 
 c_u_strengthening(3_42)_:
--25 y(3)
+-25 s(3)
+-25 l(3)
 +1 x(3_42)
 <= 0
 
 c_u_strengthening(3_43)_:
--15 y(3)
+-15 s(3)
+-15 l(3)
 +1 x(3_43)
 <= 0
 
 c_u_strengthening(3_44)_:
--32 y(3)
+-32 s(3)
+-32 l(3)
 +1 x(3_44)
 <= 0
 
 c_u_strengthening(3_45)_:
--29 y(3)
+-29 s(3)
+-29 l(3)
 +1 x(3_45)
 <= 0
 
 c_u_strengthening(3_46)_:
--20 y(3)
+-20 s(3)
+-20 l(3)
 +1 x(3_46)
 <= 0
 
 c_u_strengthening(3_47)_:
--29 y(3)
+-29 s(3)
+-29 l(3)
 +1 x(3_47)
 <= 0
 
 c_u_strengthening(3_48)_:
--23 y(3)
+-23 s(3)
+-23 l(3)
 +1 x(3_48)
 <= 0
 
 c_u_strengthening(3_49)_:
--16 y(3)
+-16 s(3)
+-16 l(3)
 +1 x(3_49)
 <= 0
 
 c_u_strengthening(3_50)_:
--23 y(3)
+-23 s(3)
+-23 l(3)
 +1 x(3_50)
 <= 0
 
 c_u_strengthening(3_51)_:
--23 y(3)
+-23 s(3)
+-23 l(3)
 +1 x(3_51)
 <= 0
 
 c_u_strengthening(3_52)_:
--35 y(3)
+-35 s(3)
+-35 l(3)
 +1 x(3_52)
 <= 0
 
 c_u_strengthening(3_53)_:
--16 y(3)
+-16 s(3)
+-16 l(3)
 +1 x(3_53)
 <= 0
 
 c_u_strengthening(3_54)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_54)
 <= 0
 
 c_u_strengthening(3_55)_:
--17 y(3)
+-17 s(3)
+-17 l(3)
 +1 x(3_55)
 <= 0
 
 c_u_strengthening(3_56)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_56)
 <= 0
 
 c_u_strengthening(3_57)_:
--13 y(3)
+-13 s(3)
+-13 l(3)
 +1 x(3_57)
 <= 0
 
 c_u_strengthening(3_58)_:
--15 y(3)
+-15 s(3)
+-15 l(3)
 +1 x(3_58)
 <= 0
 
 c_u_strengthening(3_59)_:
--23 y(3)
+-23 s(3)
+-23 l(3)
 +1 x(3_59)
 <= 0
 
 c_u_strengthening(3_60)_:
--20 y(3)
+-20 s(3)
+-20 l(3)
 +1 x(3_60)
 <= 0
 
 c_u_strengthening(3_61)_:
--18 y(3)
+-18 s(3)
+-18 l(3)
 +1 x(3_61)
 <= 0
 
 c_u_strengthening(3_62)_:
--35 y(3)
+-35 s(3)
+-35 l(3)
 +1 x(3_62)
 <= 0
 
 c_u_strengthening(3_63)_:
--25 y(3)
+-25 s(3)
+-25 l(3)
 +1 x(3_63)
 <= 0
 
 c_u_strengthening(3_64)_:
--17 y(3)
+-17 s(3)
+-17 l(3)
 +1 x(3_64)
 <= 0
 
 c_u_strengthening(3_65)_:
--6 y(3)
+-6 s(3)
+-6 l(3)
 +1 x(3_65)
 <= 0
 
 c_u_strengthening(3_66)_:
--8 y(3)
+-8 s(3)
+-8 l(3)
 +1 x(3_66)
 <= 0
 
 c_u_strengthening(3_67)_:
--13 y(3)
+-13 s(3)
+-13 l(3)
 +1 x(3_67)
 <= 0
 
 c_u_strengthening(3_68)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_68)
 <= 0
 
 c_u_strengthening(3_69)_:
--9 y(3)
+-9 s(3)
+-9 l(3)
 +1 x(3_69)
 <= 0
 
 c_u_strengthening(3_70)_:
--32 y(3)
+-32 s(3)
+-32 l(3)
 +1 x(3_70)
 <= 0
 
 c_u_strengthening(3_71)_:
--16 y(3)
+-16 s(3)
+-16 l(3)
 +1 x(3_71)
 <= 0
 
 c_u_strengthening(3_72)_:
--7 y(3)
+-7 s(3)
+-7 l(3)
 +1 x(3_72)
 <= 0
 
 c_u_strengthening(3_73)_:
--27 y(3)
+-27 s(3)
+-27 l(3)
 +1 x(3_73)
 <= 0
 
 c_u_strengthening(3_74)_:
--13 y(3)
+-13 s(3)
+-13 l(3)
 +1 x(3_74)
 <= 0
 
 c_u_strengthening(3_75)_:
--28 y(3)
+-28 s(3)
+-28 l(3)
 +1 x(3_75)
 <= 0
 
 c_u_strengthening(3_76)_:
--13 y(3)
+-13 s(3)
+-13 l(3)
 +1 x(3_76)
 <= 0
 
 c_u_strengthening(3_77)_:
--12 y(3)
+-12 s(3)
+-12 l(3)
 +1 x(3_77)
 <= 0
 
 c_u_strengthening(3_78)_:
--33 y(3)
+-33 s(3)
+-33 l(3)
 +1 x(3_78)
 <= 0
 
 c_u_strengthening(3_79)_:
--31 y(3)
+-31 s(3)
+-31 l(3)
 +1 x(3_79)
 <= 0
 
 c_u_strengthening(4_0)_:
--29 y(4)
+-29 s(4)
+-29 l(4)
 +1 x(4_0)
 <= 0
 
 c_u_strengthening(4_1)_:
--19 y(4)
+-19 s(4)
+-19 l(4)
 +1 x(4_1)
 <= 0
 
 c_u_strengthening(4_2)_:
--5 y(4)
+-5 s(4)
+-5 l(4)
 +1 x(4_2)
 <= 0
 
 c_u_strengthening(4_3)_:
--28 y(4)
+-28 s(4)
+-28 l(4)
 +1 x(4_3)
 <= 0
 
 c_u_strengthening(4_4)_:
--6 y(4)
+-6 s(4)
+-6 l(4)
 +1 x(4_4)
 <= 0
 
 c_u_strengthening(4_5)_:
--16 y(4)
+-16 s(4)
+-16 l(4)
 +1 x(4_5)
 <= 0
 
 c_u_strengthening(4_6)_:
--18 y(4)
+-18 s(4)
+-18 l(4)
 +1 x(4_6)
 <= 0
 
 c_u_strengthening(4_7)_:
--5 y(4)
+-5 s(4)
+-5 l(4)
 +1 x(4_7)
 <= 0
 
 c_u_strengthening(4_8)_:
--31 y(4)
+-31 s(4)
+-31 l(4)
 +1 x(4_8)
 <= 0
 
 c_u_strengthening(4_9)_:
--31 y(4)
+-31 s(4)
+-31 l(4)
 +1 x(4_9)
 <= 0
 
 c_u_strengthening(4_10)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_10)
 <= 0
 
 c_u_strengthening(4_11)_:
--20 y(4)
+-20 s(4)
+-20 l(4)
 +1 x(4_11)
 <= 0
 
 c_u_strengthening(4_12)_:
--25 y(4)
+-25 s(4)
+-25 l(4)
 +1 x(4_12)
 <= 0
 
 c_u_strengthening(4_13)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_13)
 <= 0
 
 c_u_strengthening(4_14)_:
--22 y(4)
+-22 s(4)
+-22 l(4)
 +1 x(4_14)
 <= 0
 
 c_u_strengthening(4_15)_:
--15 y(4)
+-15 s(4)
+-15 l(4)
 +1 x(4_15)
 <= 0
 
 c_u_strengthening(4_16)_:
--15 y(4)
+-15 s(4)
+-15 l(4)
 +1 x(4_16)
 <= 0
 
 c_u_strengthening(4_17)_:
--28 y(4)
+-28 s(4)
+-28 l(4)
 +1 x(4_17)
 <= 0
 
 c_u_strengthening(4_18)_:
--25 y(4)
+-25 s(4)
+-25 l(4)
 +1 x(4_18)
 <= 0
 
 c_u_strengthening(4_19)_:
--35 y(4)
+-35 s(4)
+-35 l(4)
 +1 x(4_19)
 <= 0
 
 c_u_strengthening(4_20)_:
--25 y(4)
+-25 s(4)
+-25 l(4)
 +1 x(4_20)
 <= 0
 
 c_u_strengthening(4_21)_:
--5 y(4)
+-5 s(4)
+-5 l(4)
 +1 x(4_21)
 <= 0
 
 c_u_strengthening(4_22)_:
--8 y(4)
+-8 s(4)
+-8 l(4)
 +1 x(4_22)
 <= 0
 
 c_u_strengthening(4_23)_:
--30 y(4)
+-30 s(4)
+-30 l(4)
 +1 x(4_23)
 <= 0
 
 c_u_strengthening(4_24)_:
--12 y(4)
+-12 s(4)
+-12 l(4)
 +1 x(4_24)
 <= 0
 
 c_u_strengthening(4_25)_:
--11 y(4)
+-11 s(4)
+-11 l(4)
 +1 x(4_25)
 <= 0
 
 c_u_strengthening(4_26)_:
--30 y(4)
+-30 s(4)
+-30 l(4)
 +1 x(4_26)
 <= 0
 
 c_u_strengthening(4_27)_:
--11 y(4)
+-11 s(4)
+-11 l(4)
 +1 x(4_27)
 <= 0
 
 c_u_strengthening(4_28)_:
--22 y(4)
+-22 s(4)
+-22 l(4)
 +1 x(4_28)
 <= 0
 
 c_u_strengthening(4_29)_:
--8 y(4)
+-8 s(4)
+-8 l(4)
 +1 x(4_29)
 <= 0
 
 c_u_strengthening(4_30)_:
--9 y(4)
+-9 s(4)
+-9 l(4)
 +1 x(4_30)
 <= 0
 
 c_u_strengthening(4_31)_:
--14 y(4)
+-14 s(4)
+-14 l(4)
 +1 x(4_31)
 <= 0
 
 c_u_strengthening(4_32)_:
--15 y(4)
+-15 s(4)
+-15 l(4)
 +1 x(4_32)
 <= 0
 
 c_u_strengthening(4_33)_:
--14 y(4)
+-14 s(4)
+-14 l(4)
 +1 x(4_33)
 <= 0
 
 c_u_strengthening(4_34)_:
--24 y(4)
+-24 s(4)
+-24 l(4)
 +1 x(4_34)
 <= 0
 
 c_u_strengthening(4_35)_:
--19 y(4)
+-19 s(4)
+-19 l(4)
 +1 x(4_35)
 <= 0
 
 c_u_strengthening(4_36)_:
--17 y(4)
+-17 s(4)
+-17 l(4)
 +1 x(4_36)
 <= 0
 
 c_u_strengthening(4_37)_:
--30 y(4)
+-30 s(4)
+-30 l(4)
 +1 x(4_37)
 <= 0
 
 c_u_strengthening(4_38)_:
--21 y(4)
+-21 s(4)
+-21 l(4)
 +1 x(4_38)
 <= 0
 
 c_u_strengthening(4_39)_:
--34 y(4)
+-34 s(4)
+-34 l(4)
 +1 x(4_39)
 <= 0
 
 c_u_strengthening(4_40)_:
--12 y(4)
+-12 s(4)
+-12 l(4)
 +1 x(4_40)
 <= 0
 
 c_u_strengthening(4_41)_:
--10 y(4)
+-10 s(4)
+-10 l(4)
 +1 x(4_41)
 <= 0
 
 c_u_strengthening(4_42)_:
--25 y(4)
+-25 s(4)
+-25 l(4)
 +1 x(4_42)
 <= 0
 
 c_u_strengthening(4_43)_:
--15 y(4)
+-15 s(4)
+-15 l(4)
 +1 x(4_43)
 <= 0
 
 c_u_strengthening(4_44)_:
--32 y(4)
+-32 s(4)
+-32 l(4)
 +1 x(4_44)
 <= 0
 
 c_u_strengthening(4_45)_:
--29 y(4)
+-29 s(4)
+-29 l(4)
 +1 x(4_45)
 <= 0
 
 c_u_strengthening(4_46)_:
--20 y(4)
+-20 s(4)
+-20 l(4)
 +1 x(4_46)
 <= 0
 
 c_u_strengthening(4_47)_:
--29 y(4)
+-29 s(4)
+-29 l(4)
 +1 x(4_47)
 <= 0
 
 c_u_strengthening(4_48)_:
--23 y(4)
+-23 s(4)
+-23 l(4)
 +1 x(4_48)
 <= 0
 
 c_u_strengthening(4_49)_:
--16 y(4)
+-16 s(4)
+-16 l(4)
 +1 x(4_49)
 <= 0
 
 c_u_strengthening(4_50)_:
--23 y(4)
+-23 s(4)
+-23 l(4)
 +1 x(4_50)
 <= 0
 
 c_u_strengthening(4_51)_:
--23 y(4)
+-23 s(4)
+-23 l(4)
 +1 x(4_51)
 <= 0
 
 c_u_strengthening(4_52)_:
--35 y(4)
+-35 s(4)
+-35 l(4)
 +1 x(4_52)
 <= 0
 
 c_u_strengthening(4_53)_:
--16 y(4)
+-16 s(4)
+-16 l(4)
 +1 x(4_53)
 <= 0
 
 c_u_strengthening(4_54)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_54)
 <= 0
 
 c_u_strengthening(4_55)_:
--17 y(4)
+-17 s(4)
+-17 l(4)
 +1 x(4_55)
 <= 0
 
 c_u_strengthening(4_56)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_56)
 <= 0
 
 c_u_strengthening(4_57)_:
--13 y(4)
+-13 s(4)
+-13 l(4)
 +1 x(4_57)
 <= 0
 
 c_u_strengthening(4_58)_:
--15 y(4)
+-15 s(4)
+-15 l(4)
 +1 x(4_58)
 <= 0
 
 c_u_strengthening(4_59)_:
--23 y(4)
+-23 s(4)
+-23 l(4)
 +1 x(4_59)
 <= 0
 
 c_u_strengthening(4_60)_:
--20 y(4)
+-20 s(4)
+-20 l(4)
 +1 x(4_60)
 <= 0
 
 c_u_strengthening(4_61)_:
--18 y(4)
+-18 s(4)
+-18 l(4)
 +1 x(4_61)
 <= 0
 
 c_u_strengthening(4_62)_:
--35 y(4)
+-35 s(4)
+-35 l(4)
 +1 x(4_62)
 <= 0
 
 c_u_strengthening(4_63)_:
--25 y(4)
+-25 s(4)
+-25 l(4)
 +1 x(4_63)
 <= 0
 
 c_u_strengthening(4_64)_:
--17 y(4)
+-17 s(4)
+-17 l(4)
 +1 x(4_64)
 <= 0
 
 c_u_strengthening(4_65)_:
--6 y(4)
+-6 s(4)
+-6 l(4)
 +1 x(4_65)
 <= 0
 
 c_u_strengthening(4_66)_:
--8 y(4)
+-8 s(4)
+-8 l(4)
 +1 x(4_66)
 <= 0
 
 c_u_strengthening(4_67)_:
--13 y(4)
+-13 s(4)
+-13 l(4)
 +1 x(4_67)
 <= 0
 
 c_u_strengthening(4_68)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_68)
 <= 0
 
 c_u_strengthening(4_69)_:
--9 y(4)
+-9 s(4)
+-9 l(4)
 +1 x(4_69)
 <= 0
 
 c_u_strengthening(4_70)_:
--32 y(4)
+-32 s(4)
+-32 l(4)
 +1 x(4_70)
 <= 0
 
 c_u_strengthening(4_71)_:
--16 y(4)
+-16 s(4)
+-16 l(4)
 +1 x(4_71)
 <= 0
 
 c_u_strengthening(4_72)_:
--7 y(4)
+-7 s(4)
+-7 l(4)
 +1 x(4_72)
 <= 0
 
 c_u_strengthening(4_73)_:
--27 y(4)
+-27 s(4)
+-27 l(4)
 +1 x(4_73)
 <= 0
 
 c_u_strengthening(4_74)_:
--13 y(4)
+-13 s(4)
+-13 l(4)
 +1 x(4_74)
 <= 0
 
 c_u_strengthening(4_75)_:
--28 y(4)
+-28 s(4)
+-28 l(4)
 +1 x(4_75)
 <= 0
 
 c_u_strengthening(4_76)_:
--13 y(4)
+-13 s(4)
+-13 l(4)
 +1 x(4_76)
 <= 0
 
 c_u_strengthening(4_77)_:
--12 y(4)
+-12 s(4)
+-12 l(4)
 +1 x(4_77)
 <= 0
 
 c_u_strengthening(4_78)_:
--33 y(4)
+-33 s(4)
+-33 l(4)
 +1 x(4_78)
 <= 0
 
 c_u_strengthening(4_79)_:
--31 y(4)
+-31 s(4)
+-31 l(4)
 +1 x(4_79)
 <= 0
 
 c_u_strengthening(5_0)_:
--29 y(5)
+-29 s(5)
+-29 l(5)
 +1 x(5_0)
 <= 0
 
 c_u_strengthening(5_1)_:
--19 y(5)
+-19 s(5)
+-19 l(5)
 +1 x(5_1)
 <= 0
 
 c_u_strengthening(5_2)_:
--5 y(5)
+-5 s(5)
+-5 l(5)
 +1 x(5_2)
 <= 0
 
 c_u_strengthening(5_3)_:
--28 y(5)
+-28 s(5)
+-28 l(5)
 +1 x(5_3)
 <= 0
 
 c_u_strengthening(5_4)_:
--6 y(5)
+-6 s(5)
+-6 l(5)
 +1 x(5_4)
 <= 0
 
 c_u_strengthening(5_5)_:
--16 y(5)
+-16 s(5)
+-16 l(5)
 +1 x(5_5)
 <= 0
 
 c_u_strengthening(5_6)_:
--18 y(5)
+-18 s(5)
+-18 l(5)
 +1 x(5_6)
 <= 0
 
 c_u_strengthening(5_7)_:
--5 y(5)
+-5 s(5)
+-5 l(5)
 +1 x(5_7)
 <= 0
 
 c_u_strengthening(5_8)_:
--31 y(5)
+-31 s(5)
+-31 l(5)
 +1 x(5_8)
 <= 0
 
 c_u_strengthening(5_9)_:
--31 y(5)
+-31 s(5)
+-31 l(5)
 +1 x(5_9)
 <= 0
 
 c_u_strengthening(5_10)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_10)
 <= 0
 
 c_u_strengthening(5_11)_:
--20 y(5)
+-20 s(5)
+-20 l(5)
 +1 x(5_11)
 <= 0
 
 c_u_strengthening(5_12)_:
--25 y(5)
+-25 s(5)
+-25 l(5)
 +1 x(5_12)
 <= 0
 
 c_u_strengthening(5_13)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_13)
 <= 0
 
 c_u_strengthening(5_14)_:
--22 y(5)
+-22 s(5)
+-22 l(5)
 +1 x(5_14)
 <= 0
 
 c_u_strengthening(5_15)_:
--15 y(5)
+-15 s(5)
+-15 l(5)
 +1 x(5_15)
 <= 0
 
 c_u_strengthening(5_16)_:
--15 y(5)
+-15 s(5)
+-15 l(5)
 +1 x(5_16)
 <= 0
 
 c_u_strengthening(5_17)_:
--28 y(5)
+-28 s(5)
+-28 l(5)
 +1 x(5_17)
 <= 0
 
 c_u_strengthening(5_18)_:
--25 y(5)
+-25 s(5)
+-25 l(5)
 +1 x(5_18)
 <= 0
 
 c_u_strengthening(5_19)_:
--35 y(5)
+-35 s(5)
+-35 l(5)
 +1 x(5_19)
 <= 0
 
 c_u_strengthening(5_20)_:
--25 y(5)
+-25 s(5)
+-25 l(5)
 +1 x(5_20)
 <= 0
 
 c_u_strengthening(5_21)_:
--5 y(5)
+-5 s(5)
+-5 l(5)
 +1 x(5_21)
 <= 0
 
 c_u_strengthening(5_22)_:
--8 y(5)
+-8 s(5)
+-8 l(5)
 +1 x(5_22)
 <= 0
 
 c_u_strengthening(5_23)_:
--30 y(5)
+-30 s(5)
+-30 l(5)
 +1 x(5_23)
 <= 0
 
 c_u_strengthening(5_24)_:
--12 y(5)
+-12 s(5)
+-12 l(5)
 +1 x(5_24)
 <= 0
 
 c_u_strengthening(5_25)_:
--11 y(5)
+-11 s(5)
+-11 l(5)
 +1 x(5_25)
 <= 0
 
 c_u_strengthening(5_26)_:
--30 y(5)
+-30 s(5)
+-30 l(5)
 +1 x(5_26)
 <= 0
 
 c_u_strengthening(5_27)_:
--11 y(5)
+-11 s(5)
+-11 l(5)
 +1 x(5_27)
 <= 0
 
 c_u_strengthening(5_28)_:
--22 y(5)
+-22 s(5)
+-22 l(5)
 +1 x(5_28)
 <= 0
 
 c_u_strengthening(5_29)_:
--8 y(5)
+-8 s(5)
+-8 l(5)
 +1 x(5_29)
 <= 0
 
 c_u_strengthening(5_30)_:
--9 y(5)
+-9 s(5)
+-9 l(5)
 +1 x(5_30)
 <= 0
 
 c_u_strengthening(5_31)_:
--14 y(5)
+-14 s(5)
+-14 l(5)
 +1 x(5_31)
 <= 0
 
 c_u_strengthening(5_32)_:
--15 y(5)
+-15 s(5)
+-15 l(5)
 +1 x(5_32)
 <= 0
 
 c_u_strengthening(5_33)_:
--14 y(5)
+-14 s(5)
+-14 l(5)
 +1 x(5_33)
 <= 0
 
 c_u_strengthening(5_34)_:
--24 y(5)
+-24 s(5)
+-24 l(5)
 +1 x(5_34)
 <= 0
 
 c_u_strengthening(5_35)_:
--19 y(5)
+-19 s(5)
+-19 l(5)
 +1 x(5_35)
 <= 0
 
 c_u_strengthening(5_36)_:
--17 y(5)
+-17 s(5)
+-17 l(5)
 +1 x(5_36)
 <= 0
 
 c_u_strengthening(5_37)_:
--30 y(5)
+-30 s(5)
+-30 l(5)
 +1 x(5_37)
 <= 0
 
 c_u_strengthening(5_38)_:
--21 y(5)
+-21 s(5)
+-21 l(5)
 +1 x(5_38)
 <= 0
 
 c_u_strengthening(5_39)_:
--34 y(5)
+-34 s(5)
+-34 l(5)
 +1 x(5_39)
 <= 0
 
 c_u_strengthening(5_40)_:
--12 y(5)
+-12 s(5)
+-12 l(5)
 +1 x(5_40)
 <= 0
 
 c_u_strengthening(5_41)_:
--10 y(5)
+-10 s(5)
+-10 l(5)
 +1 x(5_41)
 <= 0
 
 c_u_strengthening(5_42)_:
--25 y(5)
+-25 s(5)
+-25 l(5)
 +1 x(5_42)
 <= 0
 
 c_u_strengthening(5_43)_:
--15 y(5)
+-15 s(5)
+-15 l(5)
 +1 x(5_43)
 <= 0
 
 c_u_strengthening(5_44)_:
--32 y(5)
+-32 s(5)
+-32 l(5)
 +1 x(5_44)
 <= 0
 
 c_u_strengthening(5_45)_:
--29 y(5)
+-29 s(5)
+-29 l(5)
 +1 x(5_45)
 <= 0
 
 c_u_strengthening(5_46)_:
--20 y(5)
+-20 s(5)
+-20 l(5)
 +1 x(5_46)
 <= 0
 
 c_u_strengthening(5_47)_:
--29 y(5)
+-29 s(5)
+-29 l(5)
 +1 x(5_47)
 <= 0
 
 c_u_strengthening(5_48)_:
--23 y(5)
+-23 s(5)
+-23 l(5)
 +1 x(5_48)
 <= 0
 
 c_u_strengthening(5_49)_:
--16 y(5)
+-16 s(5)
+-16 l(5)
 +1 x(5_49)
 <= 0
 
 c_u_strengthening(5_50)_:
--23 y(5)
+-23 s(5)
+-23 l(5)
 +1 x(5_50)
 <= 0
 
 c_u_strengthening(5_51)_:
--23 y(5)
+-23 s(5)
+-23 l(5)
 +1 x(5_51)
 <= 0
 
 c_u_strengthening(5_52)_:
--35 y(5)
+-35 s(5)
+-35 l(5)
 +1 x(5_52)
 <= 0
 
 c_u_strengthening(5_53)_:
--16 y(5)
+-16 s(5)
+-16 l(5)
 +1 x(5_53)
 <= 0
 
 c_u_strengthening(5_54)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_54)
 <= 0
 
 c_u_strengthening(5_55)_:
--17 y(5)
+-17 s(5)
+-17 l(5)
 +1 x(5_55)
 <= 0
 
 c_u_strengthening(5_56)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_56)
 <= 0
 
 c_u_strengthening(5_57)_:
--13 y(5)
+-13 s(5)
+-13 l(5)
 +1 x(5_57)
 <= 0
 
 c_u_strengthening(5_58)_:
--15 y(5)
+-15 s(5)
+-15 l(5)
 +1 x(5_58)
 <= 0
 
 c_u_strengthening(5_59)_:
--23 y(5)
+-23 s(5)
+-23 l(5)
 +1 x(5_59)
 <= 0
 
 c_u_strengthening(5_60)_:
--20 y(5)
+-20 s(5)
+-20 l(5)
 +1 x(5_60)
 <= 0
 
 c_u_strengthening(5_61)_:
--18 y(5)
+-18 s(5)
+-18 l(5)
 +1 x(5_61)
 <= 0
 
 c_u_strengthening(5_62)_:
--35 y(5)
+-35 s(5)
+-35 l(5)
 +1 x(5_62)
 <= 0
 
 c_u_strengthening(5_63)_:
--25 y(5)
+-25 s(5)
+-25 l(5)
 +1 x(5_63)
 <= 0
 
 c_u_strengthening(5_64)_:
--17 y(5)
+-17 s(5)
+-17 l(5)
 +1 x(5_64)
 <= 0
 
 c_u_strengthening(5_65)_:
--6 y(5)
+-6 s(5)
+-6 l(5)
 +1 x(5_65)
 <= 0
 
 c_u_strengthening(5_66)_:
--8 y(5)
+-8 s(5)
+-8 l(5)
 +1 x(5_66)
 <= 0
 
 c_u_strengthening(5_67)_:
--13 y(5)
+-13 s(5)
+-13 l(5)
 +1 x(5_67)
 <= 0
 
 c_u_strengthening(5_68)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_68)
 <= 0
 
 c_u_strengthening(5_69)_:
--9 y(5)
+-9 s(5)
+-9 l(5)
 +1 x(5_69)
 <= 0
 
 c_u_strengthening(5_70)_:
--32 y(5)
+-32 s(5)
+-32 l(5)
 +1 x(5_70)
 <= 0
 
 c_u_strengthening(5_71)_:
--16 y(5)
+-16 s(5)
+-16 l(5)
 +1 x(5_71)
 <= 0
 
 c_u_strengthening(5_72)_:
--7 y(5)
+-7 s(5)
+-7 l(5)
 +1 x(5_72)
 <= 0
 
 c_u_strengthening(5_73)_:
--27 y(5)
+-27 s(5)
+-27 l(5)
 +1 x(5_73)
 <= 0
 
 c_u_strengthening(5_74)_:
--13 y(5)
+-13 s(5)
+-13 l(5)
 +1 x(5_74)
 <= 0
 
 c_u_strengthening(5_75)_:
--28 y(5)
+-28 s(5)
+-28 l(5)
 +1 x(5_75)
 <= 0
 
 c_u_strengthening(5_76)_:
--13 y(5)
+-13 s(5)
+-13 l(5)
 +1 x(5_76)
 <= 0
 
 c_u_strengthening(5_77)_:
--12 y(5)
+-12 s(5)
+-12 l(5)
 +1 x(5_77)
 <= 0
 
 c_u_strengthening(5_78)_:
--33 y(5)
+-33 s(5)
+-33 l(5)
 +1 x(5_78)
 <= 0
 
 c_u_strengthening(5_79)_:
--31 y(5)
+-31 s(5)
+-31 l(5)
 +1 x(5_79)
 <= 0
 
 c_u_strengthening(6_0)_:
--29 y(6)
+-29 s(6)
+-29 l(6)
 +1 x(6_0)
 <= 0
 
 c_u_strengthening(6_1)_:
--19 y(6)
+-19 s(6)
+-19 l(6)
 +1 x(6_1)
 <= 0
 
 c_u_strengthening(6_2)_:
--5 y(6)
+-5 s(6)
+-5 l(6)
 +1 x(6_2)
 <= 0
 
 c_u_strengthening(6_3)_:
--28 y(6)
+-28 s(6)
+-28 l(6)
 +1 x(6_3)
 <= 0
 
 c_u_strengthening(6_4)_:
--6 y(6)
+-6 s(6)
+-6 l(6)
 +1 x(6_4)
 <= 0
 
 c_u_strengthening(6_5)_:
--16 y(6)
+-16 s(6)
+-16 l(6)
 +1 x(6_5)
 <= 0
 
 c_u_strengthening(6_6)_:
--18 y(6)
+-18 s(6)
+-18 l(6)
 +1 x(6_6)
 <= 0
 
 c_u_strengthening(6_7)_:
--5 y(6)
+-5 s(6)
+-5 l(6)
 +1 x(6_7)
 <= 0
 
 c_u_strengthening(6_8)_:
--31 y(6)
+-31 s(6)
+-31 l(6)
 +1 x(6_8)
 <= 0
 
 c_u_strengthening(6_9)_:
--31 y(6)
+-31 s(6)
+-31 l(6)
 +1 x(6_9)
 <= 0
 
 c_u_strengthening(6_10)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_10)
 <= 0
 
 c_u_strengthening(6_11)_:
--20 y(6)
+-20 s(6)
+-20 l(6)
 +1 x(6_11)
 <= 0
 
 c_u_strengthening(6_12)_:
--25 y(6)
+-25 s(6)
+-25 l(6)
 +1 x(6_12)
 <= 0
 
 c_u_strengthening(6_13)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_13)
 <= 0
 
 c_u_strengthening(6_14)_:
--22 y(6)
+-22 s(6)
+-22 l(6)
 +1 x(6_14)
 <= 0
 
 c_u_strengthening(6_15)_:
--15 y(6)
+-15 s(6)
+-15 l(6)
 +1 x(6_15)
 <= 0
 
 c_u_strengthening(6_16)_:
--15 y(6)
+-15 s(6)
+-15 l(6)
 +1 x(6_16)
 <= 0
 
 c_u_strengthening(6_17)_:
--28 y(6)
+-28 s(6)
+-28 l(6)
 +1 x(6_17)
 <= 0
 
 c_u_strengthening(6_18)_:
--25 y(6)
+-25 s(6)
+-25 l(6)
 +1 x(6_18)
 <= 0
 
 c_u_strengthening(6_19)_:
--35 y(6)
+-35 s(6)
+-35 l(6)
 +1 x(6_19)
 <= 0
 
 c_u_strengthening(6_20)_:
--25 y(6)
+-25 s(6)
+-25 l(6)
 +1 x(6_20)
 <= 0
 
 c_u_strengthening(6_21)_:
--5 y(6)
+-5 s(6)
+-5 l(6)
 +1 x(6_21)
 <= 0
 
 c_u_strengthening(6_22)_:
--8 y(6)
+-8 s(6)
+-8 l(6)
 +1 x(6_22)
 <= 0
 
 c_u_strengthening(6_23)_:
--30 y(6)
+-30 s(6)
+-30 l(6)
 +1 x(6_23)
 <= 0
 
 c_u_strengthening(6_24)_:
--12 y(6)
+-12 s(6)
+-12 l(6)
 +1 x(6_24)
 <= 0
 
 c_u_strengthening(6_25)_:
--11 y(6)
+-11 s(6)
+-11 l(6)
 +1 x(6_25)
 <= 0
 
 c_u_strengthening(6_26)_:
--30 y(6)
+-30 s(6)
+-30 l(6)
 +1 x(6_26)
 <= 0
 
 c_u_strengthening(6_27)_:
--11 y(6)
+-11 s(6)
+-11 l(6)
 +1 x(6_27)
 <= 0
 
 c_u_strengthening(6_28)_:
--22 y(6)
+-22 s(6)
+-22 l(6)
 +1 x(6_28)
 <= 0
 
 c_u_strengthening(6_29)_:
--8 y(6)
+-8 s(6)
+-8 l(6)
 +1 x(6_29)
 <= 0
 
 c_u_strengthening(6_30)_:
--9 y(6)
+-9 s(6)
+-9 l(6)
 +1 x(6_30)
 <= 0
 
 c_u_strengthening(6_31)_:
--14 y(6)
+-14 s(6)
+-14 l(6)
 +1 x(6_31)
 <= 0
 
 c_u_strengthening(6_32)_:
--15 y(6)
+-15 s(6)
+-15 l(6)
 +1 x(6_32)
 <= 0
 
 c_u_strengthening(6_33)_:
--14 y(6)
+-14 s(6)
+-14 l(6)
 +1 x(6_33)
 <= 0
 
 c_u_strengthening(6_34)_:
--24 y(6)
+-24 s(6)
+-24 l(6)
 +1 x(6_34)
 <= 0
 
 c_u_strengthening(6_35)_:
--19 y(6)
+-19 s(6)
+-19 l(6)
 +1 x(6_35)
 <= 0
 
 c_u_strengthening(6_36)_:
--17 y(6)
+-17 s(6)
+-17 l(6)
 +1 x(6_36)
 <= 0
 
 c_u_strengthening(6_37)_:
--30 y(6)
+-30 s(6)
+-30 l(6)
 +1 x(6_37)
 <= 0
 
 c_u_strengthening(6_38)_:
--21 y(6)
+-21 s(6)
+-21 l(6)
 +1 x(6_38)
 <= 0
 
 c_u_strengthening(6_39)_:
--34 y(6)
+-34 s(6)
+-34 l(6)
 +1 x(6_39)
 <= 0
 
 c_u_strengthening(6_40)_:
--12 y(6)
+-12 s(6)
+-12 l(6)
 +1 x(6_40)
 <= 0
 
 c_u_strengthening(6_41)_:
--10 y(6)
+-10 s(6)
+-10 l(6)
 +1 x(6_41)
 <= 0
 
 c_u_strengthening(6_42)_:
--25 y(6)
+-25 s(6)
+-25 l(6)
 +1 x(6_42)
 <= 0
 
 c_u_strengthening(6_43)_:
--15 y(6)
+-15 s(6)
+-15 l(6)
 +1 x(6_43)
 <= 0
 
 c_u_strengthening(6_44)_:
--32 y(6)
+-32 s(6)
+-32 l(6)
 +1 x(6_44)
 <= 0
 
 c_u_strengthening(6_45)_:
--29 y(6)
+-29 s(6)
+-29 l(6)
 +1 x(6_45)
 <= 0
 
 c_u_strengthening(6_46)_:
--20 y(6)
+-20 s(6)
+-20 l(6)
 +1 x(6_46)
 <= 0
 
 c_u_strengthening(6_47)_:
--29 y(6)
+-29 s(6)
+-29 l(6)
 +1 x(6_47)
 <= 0
 
 c_u_strengthening(6_48)_:
--23 y(6)
+-23 s(6)
+-23 l(6)
 +1 x(6_48)
 <= 0
 
 c_u_strengthening(6_49)_:
--16 y(6)
+-16 s(6)
+-16 l(6)
 +1 x(6_49)
 <= 0
 
 c_u_strengthening(6_50)_:
--23 y(6)
+-23 s(6)
+-23 l(6)
 +1 x(6_50)
 <= 0
 
 c_u_strengthening(6_51)_:
--23 y(6)
+-23 s(6)
+-23 l(6)
 +1 x(6_51)
 <= 0
 
 c_u_strengthening(6_52)_:
--35 y(6)
+-35 s(6)
+-35 l(6)
 +1 x(6_52)
 <= 0
 
 c_u_strengthening(6_53)_:
--16 y(6)
+-16 s(6)
+-16 l(6)
 +1 x(6_53)
 <= 0
 
 c_u_strengthening(6_54)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_54)
 <= 0
 
 c_u_strengthening(6_55)_:
--17 y(6)
+-17 s(6)
+-17 l(6)
 +1 x(6_55)
 <= 0
 
 c_u_strengthening(6_56)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_56)
 <= 0
 
 c_u_strengthening(6_57)_:
--13 y(6)
+-13 s(6)
+-13 l(6)
 +1 x(6_57)
 <= 0
 
 c_u_strengthening(6_58)_:
--15 y(6)
+-15 s(6)
+-15 l(6)
 +1 x(6_58)
 <= 0
 
 c_u_strengthening(6_59)_:
--23 y(6)
+-23 s(6)
+-23 l(6)
 +1 x(6_59)
 <= 0
 
 c_u_strengthening(6_60)_:
--20 y(6)
+-20 s(6)
+-20 l(6)
 +1 x(6_60)
 <= 0
 
 c_u_strengthening(6_61)_:
--18 y(6)
+-18 s(6)
+-18 l(6)
 +1 x(6_61)
 <= 0
 
 c_u_strengthening(6_62)_:
--35 y(6)
+-35 s(6)
+-35 l(6)
 +1 x(6_62)
 <= 0
 
 c_u_strengthening(6_63)_:
--25 y(6)
+-25 s(6)
+-25 l(6)
 +1 x(6_63)
 <= 0
 
 c_u_strengthening(6_64)_:
--17 y(6)
+-17 s(6)
+-17 l(6)
 +1 x(6_64)
 <= 0
 
 c_u_strengthening(6_65)_:
--6 y(6)
+-6 s(6)
+-6 l(6)
 +1 x(6_65)
 <= 0
 
 c_u_strengthening(6_66)_:
--8 y(6)
+-8 s(6)
+-8 l(6)
 +1 x(6_66)
 <= 0
 
 c_u_strengthening(6_67)_:
--13 y(6)
+-13 s(6)
+-13 l(6)
 +1 x(6_67)
 <= 0
 
 c_u_strengthening(6_68)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_68)
 <= 0
 
 c_u_strengthening(6_69)_:
--9 y(6)
+-9 s(6)
+-9 l(6)
 +1 x(6_69)
 <= 0
 
 c_u_strengthening(6_70)_:
--32 y(6)
+-32 s(6)
+-32 l(6)
 +1 x(6_70)
 <= 0
 
 c_u_strengthening(6_71)_:
--16 y(6)
+-16 s(6)
+-16 l(6)
 +1 x(6_71)
 <= 0
 
 c_u_strengthening(6_72)_:
--7 y(6)
+-7 s(6)
+-7 l(6)
 +1 x(6_72)
 <= 0
 
 c_u_strengthening(6_73)_:
--27 y(6)
+-27 s(6)
+-27 l(6)
 +1 x(6_73)
 <= 0
 
 c_u_strengthening(6_74)_:
--13 y(6)
+-13 s(6)
+-13 l(6)
 +1 x(6_74)
 <= 0
 
 c_u_strengthening(6_75)_:
--28 y(6)
+-28 s(6)
+-28 l(6)
 +1 x(6_75)
 <= 0
 
 c_u_strengthening(6_76)_:
--13 y(6)
+-13 s(6)
+-13 l(6)
 +1 x(6_76)
 <= 0
 
 c_u_strengthening(6_77)_:
--12 y(6)
+-12 s(6)
+-12 l(6)
 +1 x(6_77)
 <= 0
 
 c_u_strengthening(6_78)_:
--33 y(6)
+-33 s(6)
+-33 l(6)
 +1 x(6_78)
 <= 0
 
 c_u_strengthening(6_79)_:
--31 y(6)
+-31 s(6)
+-31 l(6)
 +1 x(6_79)
 <= 0
 
 c_u_strengthening(7_0)_:
--29 y(7)
+-29 s(7)
+-29 l(7)
 +1 x(7_0)
 <= 0
 
 c_u_strengthening(7_1)_:
--19 y(7)
+-19 s(7)
+-19 l(7)
 +1 x(7_1)
 <= 0
 
 c_u_strengthening(7_2)_:
--5 y(7)
+-5 s(7)
+-5 l(7)
 +1 x(7_2)
 <= 0
 
 c_u_strengthening(7_3)_:
--28 y(7)
+-28 s(7)
+-28 l(7)
 +1 x(7_3)
 <= 0
 
 c_u_strengthening(7_4)_:
--6 y(7)
+-6 s(7)
+-6 l(7)
 +1 x(7_4)
 <= 0
 
 c_u_strengthening(7_5)_:
--16 y(7)
+-16 s(7)
+-16 l(7)
 +1 x(7_5)
 <= 0
 
 c_u_strengthening(7_6)_:
--18 y(7)
+-18 s(7)
+-18 l(7)
 +1 x(7_6)
 <= 0
 
 c_u_strengthening(7_7)_:
--5 y(7)
+-5 s(7)
+-5 l(7)
 +1 x(7_7)
 <= 0
 
 c_u_strengthening(7_8)_:
--31 y(7)
+-31 s(7)
+-31 l(7)
 +1 x(7_8)
 <= 0
 
 c_u_strengthening(7_9)_:
--31 y(7)
+-31 s(7)
+-31 l(7)
 +1 x(7_9)
 <= 0
 
 c_u_strengthening(7_10)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_10)
 <= 0
 
 c_u_strengthening(7_11)_:
--20 y(7)
+-20 s(7)
+-20 l(7)
 +1 x(7_11)
 <= 0
 
 c_u_strengthening(7_12)_:
--25 y(7)
+-25 s(7)
+-25 l(7)
 +1 x(7_12)
 <= 0
 
 c_u_strengthening(7_13)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_13)
 <= 0
 
 c_u_strengthening(7_14)_:
--22 y(7)
+-22 s(7)
+-22 l(7)
 +1 x(7_14)
 <= 0
 
 c_u_strengthening(7_15)_:
--15 y(7)
+-15 s(7)
+-15 l(7)
 +1 x(7_15)
 <= 0
 
 c_u_strengthening(7_16)_:
--15 y(7)
+-15 s(7)
+-15 l(7)
 +1 x(7_16)
 <= 0
 
 c_u_strengthening(7_17)_:
--28 y(7)
+-28 s(7)
+-28 l(7)
 +1 x(7_17)
 <= 0
 
 c_u_strengthening(7_18)_:
--25 y(7)
+-25 s(7)
+-25 l(7)
 +1 x(7_18)
 <= 0
 
 c_u_strengthening(7_19)_:
--35 y(7)
+-35 s(7)
+-35 l(7)
 +1 x(7_19)
 <= 0
 
 c_u_strengthening(7_20)_:
--25 y(7)
+-25 s(7)
+-25 l(7)
 +1 x(7_20)
 <= 0
 
 c_u_strengthening(7_21)_:
--5 y(7)
+-5 s(7)
+-5 l(7)
 +1 x(7_21)
 <= 0
 
 c_u_strengthening(7_22)_:
--8 y(7)
+-8 s(7)
+-8 l(7)
 +1 x(7_22)
 <= 0
 
 c_u_strengthening(7_23)_:
--30 y(7)
+-30 s(7)
+-30 l(7)
 +1 x(7_23)
 <= 0
 
 c_u_strengthening(7_24)_:
--12 y(7)
+-12 s(7)
+-12 l(7)
 +1 x(7_24)
 <= 0
 
 c_u_strengthening(7_25)_:
--11 y(7)
+-11 s(7)
+-11 l(7)
 +1 x(7_25)
 <= 0
 
 c_u_strengthening(7_26)_:
--30 y(7)
+-30 s(7)
+-30 l(7)
 +1 x(7_26)
 <= 0
 
 c_u_strengthening(7_27)_:
--11 y(7)
+-11 s(7)
+-11 l(7)
 +1 x(7_27)
 <= 0
 
 c_u_strengthening(7_28)_:
--22 y(7)
+-22 s(7)
+-22 l(7)
 +1 x(7_28)
 <= 0
 
 c_u_strengthening(7_29)_:
--8 y(7)
+-8 s(7)
+-8 l(7)
 +1 x(7_29)
 <= 0
 
 c_u_strengthening(7_30)_:
--9 y(7)
+-9 s(7)
+-9 l(7)
 +1 x(7_30)
 <= 0
 
 c_u_strengthening(7_31)_:
--14 y(7)
+-14 s(7)
+-14 l(7)
 +1 x(7_31)
 <= 0
 
 c_u_strengthening(7_32)_:
--15 y(7)
+-15 s(7)
+-15 l(7)
 +1 x(7_32)
 <= 0
 
 c_u_strengthening(7_33)_:
--14 y(7)
+-14 s(7)
+-14 l(7)
 +1 x(7_33)
 <= 0
 
 c_u_strengthening(7_34)_:
--24 y(7)
+-24 s(7)
+-24 l(7)
 +1 x(7_34)
 <= 0
 
 c_u_strengthening(7_35)_:
--19 y(7)
+-19 s(7)
+-19 l(7)
 +1 x(7_35)
 <= 0
 
 c_u_strengthening(7_36)_:
--17 y(7)
+-17 s(7)
+-17 l(7)
 +1 x(7_36)
 <= 0
 
 c_u_strengthening(7_37)_:
--30 y(7)
+-30 s(7)
+-30 l(7)
 +1 x(7_37)
 <= 0
 
 c_u_strengthening(7_38)_:
--21 y(7)
+-21 s(7)
+-21 l(7)
 +1 x(7_38)
 <= 0
 
 c_u_strengthening(7_39)_:
--34 y(7)
+-34 s(7)
+-34 l(7)
 +1 x(7_39)
 <= 0
 
 c_u_strengthening(7_40)_:
--12 y(7)
+-12 s(7)
+-12 l(7)
 +1 x(7_40)
 <= 0
 
 c_u_strengthening(7_41)_:
--10 y(7)
+-10 s(7)
+-10 l(7)
 +1 x(7_41)
 <= 0
 
 c_u_strengthening(7_42)_:
--25 y(7)
+-25 s(7)
+-25 l(7)
 +1 x(7_42)
 <= 0
 
 c_u_strengthening(7_43)_:
--15 y(7)
+-15 s(7)
+-15 l(7)
 +1 x(7_43)
 <= 0
 
 c_u_strengthening(7_44)_:
--32 y(7)
+-32 s(7)
+-32 l(7)
 +1 x(7_44)
 <= 0
 
 c_u_strengthening(7_45)_:
--29 y(7)
+-29 s(7)
+-29 l(7)
 +1 x(7_45)
 <= 0
 
 c_u_strengthening(7_46)_:
--20 y(7)
+-20 s(7)
+-20 l(7)
 +1 x(7_46)
 <= 0
 
 c_u_strengthening(7_47)_:
--29 y(7)
+-29 s(7)
+-29 l(7)
 +1 x(7_47)
 <= 0
 
 c_u_strengthening(7_48)_:
--23 y(7)
+-23 s(7)
+-23 l(7)
 +1 x(7_48)
 <= 0
 
 c_u_strengthening(7_49)_:
--16 y(7)
+-16 s(7)
+-16 l(7)
 +1 x(7_49)
 <= 0
 
 c_u_strengthening(7_50)_:
--23 y(7)
+-23 s(7)
+-23 l(7)
 +1 x(7_50)
 <= 0
 
 c_u_strengthening(7_51)_:
--23 y(7)
+-23 s(7)
+-23 l(7)
 +1 x(7_51)
 <= 0
 
 c_u_strengthening(7_52)_:
--35 y(7)
+-35 s(7)
+-35 l(7)
 +1 x(7_52)
 <= 0
 
 c_u_strengthening(7_53)_:
--16 y(7)
+-16 s(7)
+-16 l(7)
 +1 x(7_53)
 <= 0
 
 c_u_strengthening(7_54)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_54)
 <= 0
 
 c_u_strengthening(7_55)_:
--17 y(7)
+-17 s(7)
+-17 l(7)
 +1 x(7_55)
 <= 0
 
 c_u_strengthening(7_56)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_56)
 <= 0
 
 c_u_strengthening(7_57)_:
--13 y(7)
+-13 s(7)
+-13 l(7)
 +1 x(7_57)
 <= 0
 
 c_u_strengthening(7_58)_:
--15 y(7)
+-15 s(7)
+-15 l(7)
 +1 x(7_58)
 <= 0
 
 c_u_strengthening(7_59)_:
--23 y(7)
+-23 s(7)
+-23 l(7)
 +1 x(7_59)
 <= 0
 
 c_u_strengthening(7_60)_:
--20 y(7)
+-20 s(7)
+-20 l(7)
 +1 x(7_60)
 <= 0
 
 c_u_strengthening(7_61)_:
--18 y(7)
+-18 s(7)
+-18 l(7)
 +1 x(7_61)
 <= 0
 
 c_u_strengthening(7_62)_:
--35 y(7)
+-35 s(7)
+-35 l(7)
 +1 x(7_62)
 <= 0
 
 c_u_strengthening(7_63)_:
--25 y(7)
+-25 s(7)
+-25 l(7)
 +1 x(7_63)
 <= 0
 
 c_u_strengthening(7_64)_:
--17 y(7)
+-17 s(7)
+-17 l(7)
 +1 x(7_64)
 <= 0
 
 c_u_strengthening(7_65)_:
--6 y(7)
+-6 s(7)
+-6 l(7)
 +1 x(7_65)
 <= 0
 
 c_u_strengthening(7_66)_:
--8 y(7)
+-8 s(7)
+-8 l(7)
 +1 x(7_66)
 <= 0
 
 c_u_strengthening(7_67)_:
--13 y(7)
+-13 s(7)
+-13 l(7)
 +1 x(7_67)
 <= 0
 
 c_u_strengthening(7_68)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_68)
 <= 0
 
 c_u_strengthening(7_69)_:
--9 y(7)
+-9 s(7)
+-9 l(7)
 +1 x(7_69)
 <= 0
 
 c_u_strengthening(7_70)_:
--32 y(7)
+-32 s(7)
+-32 l(7)
 +1 x(7_70)
 <= 0
 
 c_u_strengthening(7_71)_:
--16 y(7)
+-16 s(7)
+-16 l(7)
 +1 x(7_71)
 <= 0
 
 c_u_strengthening(7_72)_:
--7 y(7)
+-7 s(7)
+-7 l(7)
 +1 x(7_72)
 <= 0
 
 c_u_strengthening(7_73)_:
--27 y(7)
+-27 s(7)
+-27 l(7)
 +1 x(7_73)
 <= 0
 
 c_u_strengthening(7_74)_:
--13 y(7)
+-13 s(7)
+-13 l(7)
 +1 x(7_74)
 <= 0
 
 c_u_strengthening(7_75)_:
--28 y(7)
+-28 s(7)
+-28 l(7)
 +1 x(7_75)
 <= 0
 
 c_u_strengthening(7_76)_:
--13 y(7)
+-13 s(7)
+-13 l(7)
 +1 x(7_76)
 <= 0
 
 c_u_strengthening(7_77)_:
--12 y(7)
+-12 s(7)
+-12 l(7)
 +1 x(7_77)
 <= 0
 
 c_u_strengthening(7_78)_:
--33 y(7)
+-33 s(7)
+-33 l(7)
 +1 x(7_78)
 <= 0
 
 c_u_strengthening(7_79)_:
--31 y(7)
+-31 s(7)
+-31 l(7)
 +1 x(7_79)
 <= 0
 
 c_u_strengthening(8_0)_:
--29 y(8)
+-29 s(8)
+-29 l(8)
 +1 x(8_0)
 <= 0
 
 c_u_strengthening(8_1)_:
--19 y(8)
+-19 s(8)
+-19 l(8)
 +1 x(8_1)
 <= 0
 
 c_u_strengthening(8_2)_:
--5 y(8)
+-5 s(8)
+-5 l(8)
 +1 x(8_2)
 <= 0
 
 c_u_strengthening(8_3)_:
--28 y(8)
+-28 s(8)
+-28 l(8)
 +1 x(8_3)
 <= 0
 
 c_u_strengthening(8_4)_:
--6 y(8)
+-6 s(8)
+-6 l(8)
 +1 x(8_4)
 <= 0
 
 c_u_strengthening(8_5)_:
--16 y(8)
+-16 s(8)
+-16 l(8)
 +1 x(8_5)
 <= 0
 
 c_u_strengthening(8_6)_:
--18 y(8)
+-18 s(8)
+-18 l(8)
 +1 x(8_6)
 <= 0
 
 c_u_strengthening(8_7)_:
--5 y(8)
+-5 s(8)
+-5 l(8)
 +1 x(8_7)
 <= 0
 
 c_u_strengthening(8_8)_:
--31 y(8)
+-31 s(8)
+-31 l(8)
 +1 x(8_8)
 <= 0
 
 c_u_strengthening(8_9)_:
--31 y(8)
+-31 s(8)
+-31 l(8)
 +1 x(8_9)
 <= 0
 
 c_u_strengthening(8_10)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_10)
 <= 0
 
 c_u_strengthening(8_11)_:
--20 y(8)
+-20 s(8)
+-20 l(8)
 +1 x(8_11)
 <= 0
 
 c_u_strengthening(8_12)_:
--25 y(8)
+-25 s(8)
+-25 l(8)
 +1 x(8_12)
 <= 0
 
 c_u_strengthening(8_13)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_13)
 <= 0
 
 c_u_strengthening(8_14)_:
--22 y(8)
+-22 s(8)
+-22 l(8)
 +1 x(8_14)
 <= 0
 
 c_u_strengthening(8_15)_:
--15 y(8)
+-15 s(8)
+-15 l(8)
 +1 x(8_15)
 <= 0
 
 c_u_strengthening(8_16)_:
--15 y(8)
+-15 s(8)
+-15 l(8)
 +1 x(8_16)
 <= 0
 
 c_u_strengthening(8_17)_:
--28 y(8)
+-28 s(8)
+-28 l(8)
 +1 x(8_17)
 <= 0
 
 c_u_strengthening(8_18)_:
--25 y(8)
+-25 s(8)
+-25 l(8)
 +1 x(8_18)
 <= 0
 
 c_u_strengthening(8_19)_:
--35 y(8)
+-35 s(8)
+-35 l(8)
 +1 x(8_19)
 <= 0
 
 c_u_strengthening(8_20)_:
--25 y(8)
+-25 s(8)
+-25 l(8)
 +1 x(8_20)
 <= 0
 
 c_u_strengthening(8_21)_:
--5 y(8)
+-5 s(8)
+-5 l(8)
 +1 x(8_21)
 <= 0
 
 c_u_strengthening(8_22)_:
--8 y(8)
+-8 s(8)
+-8 l(8)
 +1 x(8_22)
 <= 0
 
 c_u_strengthening(8_23)_:
--30 y(8)
+-30 s(8)
+-30 l(8)
 +1 x(8_23)
 <= 0
 
 c_u_strengthening(8_24)_:
--12 y(8)
+-12 s(8)
+-12 l(8)
 +1 x(8_24)
 <= 0
 
 c_u_strengthening(8_25)_:
--11 y(8)
+-11 s(8)
+-11 l(8)
 +1 x(8_25)
 <= 0
 
 c_u_strengthening(8_26)_:
--30 y(8)
+-30 s(8)
+-30 l(8)
 +1 x(8_26)
 <= 0
 
 c_u_strengthening(8_27)_:
--11 y(8)
+-11 s(8)
+-11 l(8)
 +1 x(8_27)
 <= 0
 
 c_u_strengthening(8_28)_:
--22 y(8)
+-22 s(8)
+-22 l(8)
 +1 x(8_28)
 <= 0
 
 c_u_strengthening(8_29)_:
--8 y(8)
+-8 s(8)
+-8 l(8)
 +1 x(8_29)
 <= 0
 
 c_u_strengthening(8_30)_:
--9 y(8)
+-9 s(8)
+-9 l(8)
 +1 x(8_30)
 <= 0
 
 c_u_strengthening(8_31)_:
--14 y(8)
+-14 s(8)
+-14 l(8)
 +1 x(8_31)
 <= 0
 
 c_u_strengthening(8_32)_:
--15 y(8)
+-15 s(8)
+-15 l(8)
 +1 x(8_32)
 <= 0
 
 c_u_strengthening(8_33)_:
--14 y(8)
+-14 s(8)
+-14 l(8)
 +1 x(8_33)
 <= 0
 
 c_u_strengthening(8_34)_:
--24 y(8)
+-24 s(8)
+-24 l(8)
 +1 x(8_34)
 <= 0
 
 c_u_strengthening(8_35)_:
--19 y(8)
+-19 s(8)
+-19 l(8)
 +1 x(8_35)
 <= 0
 
 c_u_strengthening(8_36)_:
--17 y(8)
+-17 s(8)
+-17 l(8)
 +1 x(8_36)
 <= 0
 
 c_u_strengthening(8_37)_:
--30 y(8)
+-30 s(8)
+-30 l(8)
 +1 x(8_37)
 <= 0
 
 c_u_strengthening(8_38)_:
--21 y(8)
+-21 s(8)
+-21 l(8)
 +1 x(8_38)
 <= 0
 
 c_u_strengthening(8_39)_:
--34 y(8)
+-34 s(8)
+-34 l(8)
 +1 x(8_39)
 <= 0
 
 c_u_strengthening(8_40)_:
--12 y(8)
+-12 s(8)
+-12 l(8)
 +1 x(8_40)
 <= 0
 
 c_u_strengthening(8_41)_:
--10 y(8)
+-10 s(8)
+-10 l(8)
 +1 x(8_41)
 <= 0
 
 c_u_strengthening(8_42)_:
--25 y(8)
+-25 s(8)
+-25 l(8)
 +1 x(8_42)
 <= 0
 
 c_u_strengthening(8_43)_:
--15 y(8)
+-15 s(8)
+-15 l(8)
 +1 x(8_43)
 <= 0
 
 c_u_strengthening(8_44)_:
--32 y(8)
+-32 s(8)
+-32 l(8)
 +1 x(8_44)
 <= 0
 
 c_u_strengthening(8_45)_:
--29 y(8)
+-29 s(8)
+-29 l(8)
 +1 x(8_45)
 <= 0
 
 c_u_strengthening(8_46)_:
--20 y(8)
+-20 s(8)
+-20 l(8)
 +1 x(8_46)
 <= 0
 
 c_u_strengthening(8_47)_:
--29 y(8)
+-29 s(8)
+-29 l(8)
 +1 x(8_47)
 <= 0
 
 c_u_strengthening(8_48)_:
--23 y(8)
+-23 s(8)
+-23 l(8)
 +1 x(8_48)
 <= 0
 
 c_u_strengthening(8_49)_:
--16 y(8)
+-16 s(8)
+-16 l(8)
 +1 x(8_49)
 <= 0
 
 c_u_strengthening(8_50)_:
--23 y(8)
+-23 s(8)
+-23 l(8)
 +1 x(8_50)
 <= 0
 
 c_u_strengthening(8_51)_:
--23 y(8)
+-23 s(8)
+-23 l(8)
 +1 x(8_51)
 <= 0
 
 c_u_strengthening(8_52)_:
--35 y(8)
+-35 s(8)
+-35 l(8)
 +1 x(8_52)
 <= 0
 
 c_u_strengthening(8_53)_:
--16 y(8)
+-16 s(8)
+-16 l(8)
 +1 x(8_53)
 <= 0
 
 c_u_strengthening(8_54)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_54)
 <= 0
 
 c_u_strengthening(8_55)_:
--17 y(8)
+-17 s(8)
+-17 l(8)
 +1 x(8_55)
 <= 0
 
 c_u_strengthening(8_56)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_56)
 <= 0
 
 c_u_strengthening(8_57)_:
--13 y(8)
+-13 s(8)
+-13 l(8)
 +1 x(8_57)
 <= 0
 
 c_u_strengthening(8_58)_:
--15 y(8)
+-15 s(8)
+-15 l(8)
 +1 x(8_58)
 <= 0
 
 c_u_strengthening(8_59)_:
--23 y(8)
+-23 s(8)
+-23 l(8)
 +1 x(8_59)
 <= 0
 
 c_u_strengthening(8_60)_:
--20 y(8)
+-20 s(8)
+-20 l(8)
 +1 x(8_60)
 <= 0
 
 c_u_strengthening(8_61)_:
--18 y(8)
+-18 s(8)
+-18 l(8)
 +1 x(8_61)
 <= 0
 
 c_u_strengthening(8_62)_:
--35 y(8)
+-35 s(8)
+-35 l(8)
 +1 x(8_62)
 <= 0
 
 c_u_strengthening(8_63)_:
--25 y(8)
+-25 s(8)
+-25 l(8)
 +1 x(8_63)
 <= 0
 
 c_u_strengthening(8_64)_:
--17 y(8)
+-17 s(8)
+-17 l(8)
 +1 x(8_64)
 <= 0
 
 c_u_strengthening(8_65)_:
--6 y(8)
+-6 s(8)
+-6 l(8)
 +1 x(8_65)
 <= 0
 
 c_u_strengthening(8_66)_:
--8 y(8)
+-8 s(8)
+-8 l(8)
 +1 x(8_66)
 <= 0
 
 c_u_strengthening(8_67)_:
--13 y(8)
+-13 s(8)
+-13 l(8)
 +1 x(8_67)
 <= 0
 
 c_u_strengthening(8_68)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_68)
 <= 0
 
 c_u_strengthening(8_69)_:
--9 y(8)
+-9 s(8)
+-9 l(8)
 +1 x(8_69)
 <= 0
 
 c_u_strengthening(8_70)_:
--32 y(8)
+-32 s(8)
+-32 l(8)
 +1 x(8_70)
 <= 0
 
 c_u_strengthening(8_71)_:
--16 y(8)
+-16 s(8)
+-16 l(8)
 +1 x(8_71)
 <= 0
 
 c_u_strengthening(8_72)_:
--7 y(8)
+-7 s(8)
+-7 l(8)
 +1 x(8_72)
 <= 0
 
 c_u_strengthening(8_73)_:
--27 y(8)
+-27 s(8)
+-27 l(8)
 +1 x(8_73)
 <= 0
 
 c_u_strengthening(8_74)_:
--13 y(8)
+-13 s(8)
+-13 l(8)
 +1 x(8_74)
 <= 0
 
 c_u_strengthening(8_75)_:
--28 y(8)
+-28 s(8)
+-28 l(8)
 +1 x(8_75)
 <= 0
 
 c_u_strengthening(8_76)_:
--13 y(8)
+-13 s(8)
+-13 l(8)
 +1 x(8_76)
 <= 0
 
 c_u_strengthening(8_77)_:
--12 y(8)
+-12 s(8)
+-12 l(8)
 +1 x(8_77)
 <= 0
 
 c_u_strengthening(8_78)_:
--33 y(8)
+-33 s(8)
+-33 l(8)
 +1 x(8_78)
 <= 0
 
 c_u_strengthening(8_79)_:
--31 y(8)
+-31 s(8)
+-31 l(8)
 +1 x(8_79)
 <= 0
 
 c_u_strengthening(9_0)_:
--29 y(9)
+-29 s(9)
+-29 l(9)
 +1 x(9_0)
 <= 0
 
 c_u_strengthening(9_1)_:
--19 y(9)
+-19 s(9)
+-19 l(9)
 +1 x(9_1)
 <= 0
 
 c_u_strengthening(9_2)_:
--5 y(9)
+-5 s(9)
+-5 l(9)
 +1 x(9_2)
 <= 0
 
 c_u_strengthening(9_3)_:
--28 y(9)
+-28 s(9)
+-28 l(9)
 +1 x(9_3)
 <= 0
 
 c_u_strengthening(9_4)_:
--6 y(9)
+-6 s(9)
+-6 l(9)
 +1 x(9_4)
 <= 0
 
 c_u_strengthening(9_5)_:
--16 y(9)
+-16 s(9)
+-16 l(9)
 +1 x(9_5)
 <= 0
 
 c_u_strengthening(9_6)_:
--18 y(9)
+-18 s(9)
+-18 l(9)
 +1 x(9_6)
 <= 0
 
 c_u_strengthening(9_7)_:
--5 y(9)
+-5 s(9)
+-5 l(9)
 +1 x(9_7)
 <= 0
 
 c_u_strengthening(9_8)_:
--31 y(9)
+-31 s(9)
+-31 l(9)
 +1 x(9_8)
 <= 0
 
 c_u_strengthening(9_9)_:
--31 y(9)
+-31 s(9)
+-31 l(9)
 +1 x(9_9)
 <= 0
 
 c_u_strengthening(9_10)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_10)
 <= 0
 
 c_u_strengthening(9_11)_:
--20 y(9)
+-20 s(9)
+-20 l(9)
 +1 x(9_11)
 <= 0
 
 c_u_strengthening(9_12)_:
--25 y(9)
+-25 s(9)
+-25 l(9)
 +1 x(9_12)
 <= 0
 
 c_u_strengthening(9_13)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_13)
 <= 0
 
 c_u_strengthening(9_14)_:
--22 y(9)
+-22 s(9)
+-22 l(9)
 +1 x(9_14)
 <= 0
 
 c_u_strengthening(9_15)_:
--15 y(9)
+-15 s(9)
+-15 l(9)
 +1 x(9_15)
 <= 0
 
 c_u_strengthening(9_16)_:
--15 y(9)
+-15 s(9)
+-15 l(9)
 +1 x(9_16)
 <= 0
 
 c_u_strengthening(9_17)_:
--28 y(9)
+-28 s(9)
+-28 l(9)
 +1 x(9_17)
 <= 0
 
 c_u_strengthening(9_18)_:
--25 y(9)
+-25 s(9)
+-25 l(9)
 +1 x(9_18)
 <= 0
 
 c_u_strengthening(9_19)_:
--35 y(9)
+-35 s(9)
+-35 l(9)
 +1 x(9_19)
 <= 0
 
 c_u_strengthening(9_20)_:
--25 y(9)
+-25 s(9)
+-25 l(9)
 +1 x(9_20)
 <= 0
 
 c_u_strengthening(9_21)_:
--5 y(9)
+-5 s(9)
+-5 l(9)
 +1 x(9_21)
 <= 0
 
 c_u_strengthening(9_22)_:
--8 y(9)
+-8 s(9)
+-8 l(9)
 +1 x(9_22)
 <= 0
 
 c_u_strengthening(9_23)_:
--30 y(9)
+-30 s(9)
+-30 l(9)
 +1 x(9_23)
 <= 0
 
 c_u_strengthening(9_24)_:
--12 y(9)
+-12 s(9)
+-12 l(9)
 +1 x(9_24)
 <= 0
 
 c_u_strengthening(9_25)_:
--11 y(9)
+-11 s(9)
+-11 l(9)
 +1 x(9_25)
 <= 0
 
 c_u_strengthening(9_26)_:
--30 y(9)
+-30 s(9)
+-30 l(9)
 +1 x(9_26)
 <= 0
 
 c_u_strengthening(9_27)_:
--11 y(9)
+-11 s(9)
+-11 l(9)
 +1 x(9_27)
 <= 0
 
 c_u_strengthening(9_28)_:
--22 y(9)
+-22 s(9)
+-22 l(9)
 +1 x(9_28)
 <= 0
 
 c_u_strengthening(9_29)_:
--8 y(9)
+-8 s(9)
+-8 l(9)
 +1 x(9_29)
 <= 0
 
 c_u_strengthening(9_30)_:
--9 y(9)
+-9 s(9)
+-9 l(9)
 +1 x(9_30)
 <= 0
 
 c_u_strengthening(9_31)_:
--14 y(9)
+-14 s(9)
+-14 l(9)
 +1 x(9_31)
 <= 0
 
 c_u_strengthening(9_32)_:
--15 y(9)
+-15 s(9)
+-15 l(9)
 +1 x(9_32)
 <= 0
 
 c_u_strengthening(9_33)_:
--14 y(9)
+-14 s(9)
+-14 l(9)
 +1 x(9_33)
 <= 0
 
 c_u_strengthening(9_34)_:
--24 y(9)
+-24 s(9)
+-24 l(9)
 +1 x(9_34)
 <= 0
 
 c_u_strengthening(9_35)_:
--19 y(9)
+-19 s(9)
+-19 l(9)
 +1 x(9_35)
 <= 0
 
 c_u_strengthening(9_36)_:
--17 y(9)
+-17 s(9)
+-17 l(9)
 +1 x(9_36)
 <= 0
 
 c_u_strengthening(9_37)_:
--30 y(9)
+-30 s(9)
+-30 l(9)
 +1 x(9_37)
 <= 0
 
 c_u_strengthening(9_38)_:
--21 y(9)
+-21 s(9)
+-21 l(9)
 +1 x(9_38)
 <= 0
 
 c_u_strengthening(9_39)_:
--34 y(9)
+-34 s(9)
+-34 l(9)
 +1 x(9_39)
 <= 0
 
 c_u_strengthening(9_40)_:
--12 y(9)
+-12 s(9)
+-12 l(9)
 +1 x(9_40)
 <= 0
 
 c_u_strengthening(9_41)_:
--10 y(9)
+-10 s(9)
+-10 l(9)
 +1 x(9_41)
 <= 0
 
 c_u_strengthening(9_42)_:
--25 y(9)
+-25 s(9)
+-25 l(9)
 +1 x(9_42)
 <= 0
 
 c_u_strengthening(9_43)_:
--15 y(9)
+-15 s(9)
+-15 l(9)
 +1 x(9_43)
 <= 0
 
 c_u_strengthening(9_44)_:
--32 y(9)
+-32 s(9)
+-32 l(9)
 +1 x(9_44)
 <= 0
 
 c_u_strengthening(9_45)_:
--29 y(9)
+-29 s(9)
+-29 l(9)
 +1 x(9_45)
 <= 0
 
 c_u_strengthening(9_46)_:
--20 y(9)
+-20 s(9)
+-20 l(9)
 +1 x(9_46)
 <= 0
 
 c_u_strengthening(9_47)_:
--29 y(9)
+-29 s(9)
+-29 l(9)
 +1 x(9_47)
 <= 0
 
 c_u_strengthening(9_48)_:
--23 y(9)
+-23 s(9)
+-23 l(9)
 +1 x(9_48)
 <= 0
 
 c_u_strengthening(9_49)_:
--16 y(9)
+-16 s(9)
+-16 l(9)
 +1 x(9_49)
 <= 0
 
 c_u_strengthening(9_50)_:
--23 y(9)
+-23 s(9)
+-23 l(9)
 +1 x(9_50)
 <= 0
 
 c_u_strengthening(9_51)_:
--23 y(9)
+-23 s(9)
+-23 l(9)
 +1 x(9_51)
 <= 0
 
 c_u_strengthening(9_52)_:
--35 y(9)
+-35 s(9)
+-35 l(9)
 +1 x(9_52)
 <= 0
 
 c_u_strengthening(9_53)_:
--16 y(9)
+-16 s(9)
+-16 l(9)
 +1 x(9_53)
 <= 0
 
 c_u_strengthening(9_54)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_54)
 <= 0
 
 c_u_strengthening(9_55)_:
--17 y(9)
+-17 s(9)
+-17 l(9)
 +1 x(9_55)
 <= 0
 
 c_u_strengthening(9_56)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_56)
 <= 0
 
 c_u_strengthening(9_57)_:
--13 y(9)
+-13 s(9)
+-13 l(9)
 +1 x(9_57)
 <= 0
 
 c_u_strengthening(9_58)_:
--15 y(9)
+-15 s(9)
+-15 l(9)
 +1 x(9_58)
 <= 0
 
 c_u_strengthening(9_59)_:
--23 y(9)
+-23 s(9)
+-23 l(9)
 +1 x(9_59)
 <= 0
 
 c_u_strengthening(9_60)_:
--20 y(9)
+-20 s(9)
+-20 l(9)
 +1 x(9_60)
 <= 0
 
 c_u_strengthening(9_61)_:
--18 y(9)
+-18 s(9)
+-18 l(9)
 +1 x(9_61)
 <= 0
 
 c_u_strengthening(9_62)_:
--35 y(9)
+-35 s(9)
+-35 l(9)
 +1 x(9_62)
 <= 0
 
 c_u_strengthening(9_63)_:
--25 y(9)
+-25 s(9)
+-25 l(9)
 +1 x(9_63)
 <= 0
 
 c_u_strengthening(9_64)_:
--17 y(9)
+-17 s(9)
+-17 l(9)
 +1 x(9_64)
 <= 0
 
 c_u_strengthening(9_65)_:
--6 y(9)
+-6 s(9)
+-6 l(9)
 +1 x(9_65)
 <= 0
 
 c_u_strengthening(9_66)_:
--8 y(9)
+-8 s(9)
+-8 l(9)
 +1 x(9_66)
 <= 0
 
 c_u_strengthening(9_67)_:
--13 y(9)
+-13 s(9)
+-13 l(9)
 +1 x(9_67)
 <= 0
 
 c_u_strengthening(9_68)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_68)
 <= 0
 
 c_u_strengthening(9_69)_:
--9 y(9)
+-9 s(9)
+-9 l(9)
 +1 x(9_69)
 <= 0
 
 c_u_strengthening(9_70)_:
--32 y(9)
+-32 s(9)
+-32 l(9)
 +1 x(9_70)
 <= 0
 
 c_u_strengthening(9_71)_:
--16 y(9)
+-16 s(9)
+-16 l(9)
 +1 x(9_71)
 <= 0
 
 c_u_strengthening(9_72)_:
--7 y(9)
+-7 s(9)
+-7 l(9)
 +1 x(9_72)
 <= 0
 
 c_u_strengthening(9_73)_:
--27 y(9)
+-27 s(9)
+-27 l(9)
 +1 x(9_73)
 <= 0
 
 c_u_strengthening(9_74)_:
--13 y(9)
+-13 s(9)
+-13 l(9)
 +1 x(9_74)
 <= 0
 
 c_u_strengthening(9_75)_:
--28 y(9)
+-28 s(9)
+-28 l(9)
 +1 x(9_75)
 <= 0
 
 c_u_strengthening(9_76)_:
--13 y(9)
+-13 s(9)
+-13 l(9)
 +1 x(9_76)
 <= 0
 
 c_u_strengthening(9_77)_:
--12 y(9)
+-12 s(9)
+-12 l(9)
 +1 x(9_77)
 <= 0
 
 c_u_strengthening(9_78)_:
--33 y(9)
+-33 s(9)
+-33 l(9)
 +1 x(9_78)
 <= 0
 
 c_u_strengthening(9_79)_:
--31 y(9)
+-31 s(9)
+-31 l(9)
 +1 x(9_79)
 <= 0
 
 c_u_strengthening(10_0)_:
--29 y(10)
+-29 s(10)
+-29 l(10)
 +1 x(10_0)
 <= 0
 
 c_u_strengthening(10_1)_:
--19 y(10)
+-19 s(10)
+-19 l(10)
 +1 x(10_1)
 <= 0
 
 c_u_strengthening(10_2)_:
--5 y(10)
+-5 s(10)
+-5 l(10)
 +1 x(10_2)
 <= 0
 
 c_u_strengthening(10_3)_:
--28 y(10)
+-28 s(10)
+-28 l(10)
 +1 x(10_3)
 <= 0
 
 c_u_strengthening(10_4)_:
--6 y(10)
+-6 s(10)
+-6 l(10)
 +1 x(10_4)
 <= 0
 
 c_u_strengthening(10_5)_:
--16 y(10)
+-16 s(10)
+-16 l(10)
 +1 x(10_5)
 <= 0
 
 c_u_strengthening(10_6)_:
--18 y(10)
+-18 s(10)
+-18 l(10)
 +1 x(10_6)
 <= 0
 
 c_u_strengthening(10_7)_:
--5 y(10)
+-5 s(10)
+-5 l(10)
 +1 x(10_7)
 <= 0
 
 c_u_strengthening(10_8)_:
--31 y(10)
+-31 s(10)
+-31 l(10)
 +1 x(10_8)
 <= 0
 
 c_u_strengthening(10_9)_:
--31 y(10)
+-31 s(10)
+-31 l(10)
 +1 x(10_9)
 <= 0
 
 c_u_strengthening(10_10)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_10)
 <= 0
 
 c_u_strengthening(10_11)_:
--20 y(10)
+-20 s(10)
+-20 l(10)
 +1 x(10_11)
 <= 0
 
 c_u_strengthening(10_12)_:
--25 y(10)
+-25 s(10)
+-25 l(10)
 +1 x(10_12)
 <= 0
 
 c_u_strengthening(10_13)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_13)
 <= 0
 
 c_u_strengthening(10_14)_:
--22 y(10)
+-22 s(10)
+-22 l(10)
 +1 x(10_14)
 <= 0
 
 c_u_strengthening(10_15)_:
--15 y(10)
+-15 s(10)
+-15 l(10)
 +1 x(10_15)
 <= 0
 
 c_u_strengthening(10_16)_:
--15 y(10)
+-15 s(10)
+-15 l(10)
 +1 x(10_16)
 <= 0
 
 c_u_strengthening(10_17)_:
--28 y(10)
+-28 s(10)
+-28 l(10)
 +1 x(10_17)
 <= 0
 
 c_u_strengthening(10_18)_:
--25 y(10)
+-25 s(10)
+-25 l(10)
 +1 x(10_18)
 <= 0
 
 c_u_strengthening(10_19)_:
--35 y(10)
+-35 s(10)
+-35 l(10)
 +1 x(10_19)
 <= 0
 
 c_u_strengthening(10_20)_:
--25 y(10)
+-25 s(10)
+-25 l(10)
 +1 x(10_20)
 <= 0
 
 c_u_strengthening(10_21)_:
--5 y(10)
+-5 s(10)
+-5 l(10)
 +1 x(10_21)
 <= 0
 
 c_u_strengthening(10_22)_:
--8 y(10)
+-8 s(10)
+-8 l(10)
 +1 x(10_22)
 <= 0
 
 c_u_strengthening(10_23)_:
--30 y(10)
+-30 s(10)
+-30 l(10)
 +1 x(10_23)
 <= 0
 
 c_u_strengthening(10_24)_:
--12 y(10)
+-12 s(10)
+-12 l(10)
 +1 x(10_24)
 <= 0
 
 c_u_strengthening(10_25)_:
--11 y(10)
+-11 s(10)
+-11 l(10)
 +1 x(10_25)
 <= 0
 
 c_u_strengthening(10_26)_:
--30 y(10)
+-30 s(10)
+-30 l(10)
 +1 x(10_26)
 <= 0
 
 c_u_strengthening(10_27)_:
--11 y(10)
+-11 s(10)
+-11 l(10)
 +1 x(10_27)
 <= 0
 
 c_u_strengthening(10_28)_:
--22 y(10)
+-22 s(10)
+-22 l(10)
 +1 x(10_28)
 <= 0
 
 c_u_strengthening(10_29)_:
--8 y(10)
+-8 s(10)
+-8 l(10)
 +1 x(10_29)
 <= 0
 
 c_u_strengthening(10_30)_:
--9 y(10)
+-9 s(10)
+-9 l(10)
 +1 x(10_30)
 <= 0
 
 c_u_strengthening(10_31)_:
--14 y(10)
+-14 s(10)
+-14 l(10)
 +1 x(10_31)
 <= 0
 
 c_u_strengthening(10_32)_:
--15 y(10)
+-15 s(10)
+-15 l(10)
 +1 x(10_32)
 <= 0
 
 c_u_strengthening(10_33)_:
--14 y(10)
+-14 s(10)
+-14 l(10)
 +1 x(10_33)
 <= 0
 
 c_u_strengthening(10_34)_:
--24 y(10)
+-24 s(10)
+-24 l(10)
 +1 x(10_34)
 <= 0
 
 c_u_strengthening(10_35)_:
--19 y(10)
+-19 s(10)
+-19 l(10)
 +1 x(10_35)
 <= 0
 
 c_u_strengthening(10_36)_:
--17 y(10)
+-17 s(10)
+-17 l(10)
 +1 x(10_36)
 <= 0
 
 c_u_strengthening(10_37)_:
--30 y(10)
+-30 s(10)
+-30 l(10)
 +1 x(10_37)
 <= 0
 
 c_u_strengthening(10_38)_:
--21 y(10)
+-21 s(10)
+-21 l(10)
 +1 x(10_38)
 <= 0
 
 c_u_strengthening(10_39)_:
--34 y(10)
+-34 s(10)
+-34 l(10)
 +1 x(10_39)
 <= 0
 
 c_u_strengthening(10_40)_:
--12 y(10)
+-12 s(10)
+-12 l(10)
 +1 x(10_40)
 <= 0
 
 c_u_strengthening(10_41)_:
--10 y(10)
+-10 s(10)
+-10 l(10)
 +1 x(10_41)
 <= 0
 
 c_u_strengthening(10_42)_:
--25 y(10)
+-25 s(10)
+-25 l(10)
 +1 x(10_42)
 <= 0
 
 c_u_strengthening(10_43)_:
--15 y(10)
+-15 s(10)
+-15 l(10)
 +1 x(10_43)
 <= 0
 
 c_u_strengthening(10_44)_:
--32 y(10)
+-32 s(10)
+-32 l(10)
 +1 x(10_44)
 <= 0
 
 c_u_strengthening(10_45)_:
--29 y(10)
+-29 s(10)
+-29 l(10)
 +1 x(10_45)
 <= 0
 
 c_u_strengthening(10_46)_:
--20 y(10)
+-20 s(10)
+-20 l(10)
 +1 x(10_46)
 <= 0
 
 c_u_strengthening(10_47)_:
--29 y(10)
+-29 s(10)
+-29 l(10)
 +1 x(10_47)
 <= 0
 
 c_u_strengthening(10_48)_:
--23 y(10)
+-23 s(10)
+-23 l(10)
 +1 x(10_48)
 <= 0
 
 c_u_strengthening(10_49)_:
--16 y(10)
+-16 s(10)
+-16 l(10)
 +1 x(10_49)
 <= 0
 
 c_u_strengthening(10_50)_:
--23 y(10)
+-23 s(10)
+-23 l(10)
 +1 x(10_50)
 <= 0
 
 c_u_strengthening(10_51)_:
--23 y(10)
+-23 s(10)
+-23 l(10)
 +1 x(10_51)
 <= 0
 
 c_u_strengthening(10_52)_:
--35 y(10)
+-35 s(10)
+-35 l(10)
 +1 x(10_52)
 <= 0
 
 c_u_strengthening(10_53)_:
--16 y(10)
+-16 s(10)
+-16 l(10)
 +1 x(10_53)
 <= 0
 
 c_u_strengthening(10_54)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_54)
 <= 0
 
 c_u_strengthening(10_55)_:
--17 y(10)
+-17 s(10)
+-17 l(10)
 +1 x(10_55)
 <= 0
 
 c_u_strengthening(10_56)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_56)
 <= 0
 
 c_u_strengthening(10_57)_:
--13 y(10)
+-13 s(10)
+-13 l(10)
 +1 x(10_57)
 <= 0
 
 c_u_strengthening(10_58)_:
--15 y(10)
+-15 s(10)
+-15 l(10)
 +1 x(10_58)
 <= 0
 
 c_u_strengthening(10_59)_:
--23 y(10)
+-23 s(10)
+-23 l(10)
 +1 x(10_59)
 <= 0
 
 c_u_strengthening(10_60)_:
--20 y(10)
+-20 s(10)
+-20 l(10)
 +1 x(10_60)
 <= 0
 
 c_u_strengthening(10_61)_:
--18 y(10)
+-18 s(10)
+-18 l(10)
 +1 x(10_61)
 <= 0
 
 c_u_strengthening(10_62)_:
--35 y(10)
+-35 s(10)
+-35 l(10)
 +1 x(10_62)
 <= 0
 
 c_u_strengthening(10_63)_:
--25 y(10)
+-25 s(10)
+-25 l(10)
 +1 x(10_63)
 <= 0
 
 c_u_strengthening(10_64)_:
--17 y(10)
+-17 s(10)
+-17 l(10)
 +1 x(10_64)
 <= 0
 
 c_u_strengthening(10_65)_:
--6 y(10)
+-6 s(10)
+-6 l(10)
 +1 x(10_65)
 <= 0
 
 c_u_strengthening(10_66)_:
--8 y(10)
+-8 s(10)
+-8 l(10)
 +1 x(10_66)
 <= 0
 
 c_u_strengthening(10_67)_:
--13 y(10)
+-13 s(10)
+-13 l(10)
 +1 x(10_67)
 <= 0
 
 c_u_strengthening(10_68)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_68)
 <= 0
 
 c_u_strengthening(10_69)_:
--9 y(10)
+-9 s(10)
+-9 l(10)
 +1 x(10_69)
 <= 0
 
 c_u_strengthening(10_70)_:
--32 y(10)
+-32 s(10)
+-32 l(10)
 +1 x(10_70)
 <= 0
 
 c_u_strengthening(10_71)_:
--16 y(10)
+-16 s(10)
+-16 l(10)
 +1 x(10_71)
 <= 0
 
 c_u_strengthening(10_72)_:
--7 y(10)
+-7 s(10)
+-7 l(10)
 +1 x(10_72)
 <= 0
 
 c_u_strengthening(10_73)_:
--27 y(10)
+-27 s(10)
+-27 l(10)
 +1 x(10_73)
 <= 0
 
 c_u_strengthening(10_74)_:
--13 y(10)
+-13 s(10)
+-13 l(10)
 +1 x(10_74)
 <= 0
 
 c_u_strengthening(10_75)_:
--28 y(10)
+-28 s(10)
+-28 l(10)
 +1 x(10_75)
 <= 0
 
 c_u_strengthening(10_76)_:
--13 y(10)
+-13 s(10)
+-13 l(10)
 +1 x(10_76)
 <= 0
 
 c_u_strengthening(10_77)_:
--12 y(10)
+-12 s(10)
+-12 l(10)
 +1 x(10_77)
 <= 0
 
 c_u_strengthening(10_78)_:
--33 y(10)
+-33 s(10)
+-33 l(10)
 +1 x(10_78)
 <= 0
 
 c_u_strengthening(10_79)_:
--31 y(10)
+-31 s(10)
+-31 l(10)
 +1 x(10_79)
 <= 0
 
 c_u_strengthening(11_0)_:
--29 y(11)
+-29 s(11)
+-29 l(11)
 +1 x(11_0)
 <= 0
 
 c_u_strengthening(11_1)_:
--19 y(11)
+-19 s(11)
+-19 l(11)
 +1 x(11_1)
 <= 0
 
 c_u_strengthening(11_2)_:
--5 y(11)
+-5 s(11)
+-5 l(11)
 +1 x(11_2)
 <= 0
 
 c_u_strengthening(11_3)_:
--28 y(11)
+-28 s(11)
+-28 l(11)
 +1 x(11_3)
 <= 0
 
 c_u_strengthening(11_4)_:
--6 y(11)
+-6 s(11)
+-6 l(11)
 +1 x(11_4)
 <= 0
 
 c_u_strengthening(11_5)_:
--16 y(11)
+-16 s(11)
+-16 l(11)
 +1 x(11_5)
 <= 0
 
 c_u_strengthening(11_6)_:
--18 y(11)
+-18 s(11)
+-18 l(11)
 +1 x(11_6)
 <= 0
 
 c_u_strengthening(11_7)_:
--5 y(11)
+-5 s(11)
+-5 l(11)
 +1 x(11_7)
 <= 0
 
 c_u_strengthening(11_8)_:
--31 y(11)
+-31 s(11)
+-31 l(11)
 +1 x(11_8)
 <= 0
 
 c_u_strengthening(11_9)_:
--31 y(11)
+-31 s(11)
+-31 l(11)
 +1 x(11_9)
 <= 0
 
 c_u_strengthening(11_10)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_10)
 <= 0
 
 c_u_strengthening(11_11)_:
--20 y(11)
+-20 s(11)
+-20 l(11)
 +1 x(11_11)
 <= 0
 
 c_u_strengthening(11_12)_:
--25 y(11)
+-25 s(11)
+-25 l(11)
 +1 x(11_12)
 <= 0
 
 c_u_strengthening(11_13)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_13)
 <= 0
 
 c_u_strengthening(11_14)_:
--22 y(11)
+-22 s(11)
+-22 l(11)
 +1 x(11_14)
 <= 0
 
 c_u_strengthening(11_15)_:
--15 y(11)
+-15 s(11)
+-15 l(11)
 +1 x(11_15)
 <= 0
 
 c_u_strengthening(11_16)_:
--15 y(11)
+-15 s(11)
+-15 l(11)
 +1 x(11_16)
 <= 0
 
 c_u_strengthening(11_17)_:
--28 y(11)
+-28 s(11)
+-28 l(11)
 +1 x(11_17)
 <= 0
 
 c_u_strengthening(11_18)_:
--25 y(11)
+-25 s(11)
+-25 l(11)
 +1 x(11_18)
 <= 0
 
 c_u_strengthening(11_19)_:
--35 y(11)
+-35 s(11)
+-35 l(11)
 +1 x(11_19)
 <= 0
 
 c_u_strengthening(11_20)_:
--25 y(11)
+-25 s(11)
+-25 l(11)
 +1 x(11_20)
 <= 0
 
 c_u_strengthening(11_21)_:
--5 y(11)
+-5 s(11)
+-5 l(11)
 +1 x(11_21)
 <= 0
 
 c_u_strengthening(11_22)_:
--8 y(11)
+-8 s(11)
+-8 l(11)
 +1 x(11_22)
 <= 0
 
 c_u_strengthening(11_23)_:
--30 y(11)
+-30 s(11)
+-30 l(11)
 +1 x(11_23)
 <= 0
 
 c_u_strengthening(11_24)_:
--12 y(11)
+-12 s(11)
+-12 l(11)
 +1 x(11_24)
 <= 0
 
 c_u_strengthening(11_25)_:
--11 y(11)
+-11 s(11)
+-11 l(11)
 +1 x(11_25)
 <= 0
 
 c_u_strengthening(11_26)_:
--30 y(11)
+-30 s(11)
+-30 l(11)
 +1 x(11_26)
 <= 0
 
 c_u_strengthening(11_27)_:
--11 y(11)
+-11 s(11)
+-11 l(11)
 +1 x(11_27)
 <= 0
 
 c_u_strengthening(11_28)_:
--22 y(11)
+-22 s(11)
+-22 l(11)
 +1 x(11_28)
 <= 0
 
 c_u_strengthening(11_29)_:
--8 y(11)
+-8 s(11)
+-8 l(11)
 +1 x(11_29)
 <= 0
 
 c_u_strengthening(11_30)_:
--9 y(11)
+-9 s(11)
+-9 l(11)
 +1 x(11_30)
 <= 0
 
 c_u_strengthening(11_31)_:
--14 y(11)
+-14 s(11)
+-14 l(11)
 +1 x(11_31)
 <= 0
 
 c_u_strengthening(11_32)_:
--15 y(11)
+-15 s(11)
+-15 l(11)
 +1 x(11_32)
 <= 0
 
 c_u_strengthening(11_33)_:
--14 y(11)
+-14 s(11)
+-14 l(11)
 +1 x(11_33)
 <= 0
 
 c_u_strengthening(11_34)_:
--24 y(11)
+-24 s(11)
+-24 l(11)
 +1 x(11_34)
 <= 0
 
 c_u_strengthening(11_35)_:
--19 y(11)
+-19 s(11)
+-19 l(11)
 +1 x(11_35)
 <= 0
 
 c_u_strengthening(11_36)_:
--17 y(11)
+-17 s(11)
+-17 l(11)
 +1 x(11_36)
 <= 0
 
 c_u_strengthening(11_37)_:
--30 y(11)
+-30 s(11)
+-30 l(11)
 +1 x(11_37)
 <= 0
 
 c_u_strengthening(11_38)_:
--21 y(11)
+-21 s(11)
+-21 l(11)
 +1 x(11_38)
 <= 0
 
 c_u_strengthening(11_39)_:
--34 y(11)
+-34 s(11)
+-34 l(11)
 +1 x(11_39)
 <= 0
 
 c_u_strengthening(11_40)_:
--12 y(11)
+-12 s(11)
+-12 l(11)
 +1 x(11_40)
 <= 0
 
 c_u_strengthening(11_41)_:
--10 y(11)
+-10 s(11)
+-10 l(11)
 +1 x(11_41)
 <= 0
 
 c_u_strengthening(11_42)_:
--25 y(11)
+-25 s(11)
+-25 l(11)
 +1 x(11_42)
 <= 0
 
 c_u_strengthening(11_43)_:
--15 y(11)
+-15 s(11)
+-15 l(11)
 +1 x(11_43)
 <= 0
 
 c_u_strengthening(11_44)_:
--32 y(11)
+-32 s(11)
+-32 l(11)
 +1 x(11_44)
 <= 0
 
 c_u_strengthening(11_45)_:
--29 y(11)
+-29 s(11)
+-29 l(11)
 +1 x(11_45)
 <= 0
 
 c_u_strengthening(11_46)_:
--20 y(11)
+-20 s(11)
+-20 l(11)
 +1 x(11_46)
 <= 0
 
 c_u_strengthening(11_47)_:
--29 y(11)
+-29 s(11)
+-29 l(11)
 +1 x(11_47)
 <= 0
 
 c_u_strengthening(11_48)_:
--23 y(11)
+-23 s(11)
+-23 l(11)
 +1 x(11_48)
 <= 0
 
 c_u_strengthening(11_49)_:
--16 y(11)
+-16 s(11)
+-16 l(11)
 +1 x(11_49)
 <= 0
 
 c_u_strengthening(11_50)_:
--23 y(11)
+-23 s(11)
+-23 l(11)
 +1 x(11_50)
 <= 0
 
 c_u_strengthening(11_51)_:
--23 y(11)
+-23 s(11)
+-23 l(11)
 +1 x(11_51)
 <= 0
 
 c_u_strengthening(11_52)_:
--35 y(11)
+-35 s(11)
+-35 l(11)
 +1 x(11_52)
 <= 0
 
 c_u_strengthening(11_53)_:
--16 y(11)
+-16 s(11)
+-16 l(11)
 +1 x(11_53)
 <= 0
 
 c_u_strengthening(11_54)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_54)
 <= 0
 
 c_u_strengthening(11_55)_:
--17 y(11)
+-17 s(11)
+-17 l(11)
 +1 x(11_55)
 <= 0
 
 c_u_strengthening(11_56)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_56)
 <= 0
 
 c_u_strengthening(11_57)_:
--13 y(11)
+-13 s(11)
+-13 l(11)
 +1 x(11_57)
 <= 0
 
 c_u_strengthening(11_58)_:
--15 y(11)
+-15 s(11)
+-15 l(11)
 +1 x(11_58)
 <= 0
 
 c_u_strengthening(11_59)_:
--23 y(11)
+-23 s(11)
+-23 l(11)
 +1 x(11_59)
 <= 0
 
 c_u_strengthening(11_60)_:
--20 y(11)
+-20 s(11)
+-20 l(11)
 +1 x(11_60)
 <= 0
 
 c_u_strengthening(11_61)_:
--18 y(11)
+-18 s(11)
+-18 l(11)
 +1 x(11_61)
 <= 0
 
 c_u_strengthening(11_62)_:
--35 y(11)
+-35 s(11)
+-35 l(11)
 +1 x(11_62)
 <= 0
 
 c_u_strengthening(11_63)_:
--25 y(11)
+-25 s(11)
+-25 l(11)
 +1 x(11_63)
 <= 0
 
 c_u_strengthening(11_64)_:
--17 y(11)
+-17 s(11)
+-17 l(11)
 +1 x(11_64)
 <= 0
 
 c_u_strengthening(11_65)_:
--6 y(11)
+-6 s(11)
+-6 l(11)
 +1 x(11_65)
 <= 0
 
 c_u_strengthening(11_66)_:
--8 y(11)
+-8 s(11)
+-8 l(11)
 +1 x(11_66)
 <= 0
 
 c_u_strengthening(11_67)_:
--13 y(11)
+-13 s(11)
+-13 l(11)
 +1 x(11_67)
 <= 0
 
 c_u_strengthening(11_68)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_68)
 <= 0
 
 c_u_strengthening(11_69)_:
--9 y(11)
+-9 s(11)
+-9 l(11)
 +1 x(11_69)
 <= 0
 
 c_u_strengthening(11_70)_:
--32 y(11)
+-32 s(11)
+-32 l(11)
 +1 x(11_70)
 <= 0
 
 c_u_strengthening(11_71)_:
--16 y(11)
+-16 s(11)
+-16 l(11)
 +1 x(11_71)
 <= 0
 
 c_u_strengthening(11_72)_:
--7 y(11)
+-7 s(11)
+-7 l(11)
 +1 x(11_72)
 <= 0
 
 c_u_strengthening(11_73)_:
--27 y(11)
+-27 s(11)
+-27 l(11)
 +1 x(11_73)
 <= 0
 
 c_u_strengthening(11_74)_:
--13 y(11)
+-13 s(11)
+-13 l(11)
 +1 x(11_74)
 <= 0
 
 c_u_strengthening(11_75)_:
--28 y(11)
+-28 s(11)
+-28 l(11)
 +1 x(11_75)
 <= 0
 
 c_u_strengthening(11_76)_:
--13 y(11)
+-13 s(11)
+-13 l(11)
 +1 x(11_76)
 <= 0
 
 c_u_strengthening(11_77)_:
--12 y(11)
+-12 s(11)
+-12 l(11)
 +1 x(11_77)
 <= 0
 
 c_u_strengthening(11_78)_:
--33 y(11)
+-33 s(11)
+-33 l(11)
 +1 x(11_78)
 <= 0
 
 c_u_strengthening(11_79)_:
--31 y(11)
+-31 s(11)
+-31 l(11)
 +1 x(11_79)
 <= 0
 
 c_u_strengthening(12_0)_:
--29 y(12)
+-29 s(12)
+-29 l(12)
 +1 x(12_0)
 <= 0
 
 c_u_strengthening(12_1)_:
--19 y(12)
+-19 s(12)
+-19 l(12)
 +1 x(12_1)
 <= 0
 
 c_u_strengthening(12_2)_:
--5 y(12)
+-5 s(12)
+-5 l(12)
 +1 x(12_2)
 <= 0
 
 c_u_strengthening(12_3)_:
--28 y(12)
+-28 s(12)
+-28 l(12)
 +1 x(12_3)
 <= 0
 
 c_u_strengthening(12_4)_:
--6 y(12)
+-6 s(12)
+-6 l(12)
 +1 x(12_4)
 <= 0
 
 c_u_strengthening(12_5)_:
--16 y(12)
+-16 s(12)
+-16 l(12)
 +1 x(12_5)
 <= 0
 
 c_u_strengthening(12_6)_:
--18 y(12)
+-18 s(12)
+-18 l(12)
 +1 x(12_6)
 <= 0
 
 c_u_strengthening(12_7)_:
--5 y(12)
+-5 s(12)
+-5 l(12)
 +1 x(12_7)
 <= 0
 
 c_u_strengthening(12_8)_:
--31 y(12)
+-31 s(12)
+-31 l(12)
 +1 x(12_8)
 <= 0
 
 c_u_strengthening(12_9)_:
--31 y(12)
+-31 s(12)
+-31 l(12)
 +1 x(12_9)
 <= 0
 
 c_u_strengthening(12_10)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_10)
 <= 0
 
 c_u_strengthening(12_11)_:
--20 y(12)
+-20 s(12)
+-20 l(12)
 +1 x(12_11)
 <= 0
 
 c_u_strengthening(12_12)_:
--25 y(12)
+-25 s(12)
+-25 l(12)
 +1 x(12_12)
 <= 0
 
 c_u_strengthening(12_13)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_13)
 <= 0
 
 c_u_strengthening(12_14)_:
--22 y(12)
+-22 s(12)
+-22 l(12)
 +1 x(12_14)
 <= 0
 
 c_u_strengthening(12_15)_:
--15 y(12)
+-15 s(12)
+-15 l(12)
 +1 x(12_15)
 <= 0
 
 c_u_strengthening(12_16)_:
--15 y(12)
+-15 s(12)
+-15 l(12)
 +1 x(12_16)
 <= 0
 
 c_u_strengthening(12_17)_:
--28 y(12)
+-28 s(12)
+-28 l(12)
 +1 x(12_17)
 <= 0
 
 c_u_strengthening(12_18)_:
--25 y(12)
+-25 s(12)
+-25 l(12)
 +1 x(12_18)
 <= 0
 
 c_u_strengthening(12_19)_:
--35 y(12)
+-35 s(12)
+-35 l(12)
 +1 x(12_19)
 <= 0
 
 c_u_strengthening(12_20)_:
--25 y(12)
+-25 s(12)
+-25 l(12)
 +1 x(12_20)
 <= 0
 
 c_u_strengthening(12_21)_:
--5 y(12)
+-5 s(12)
+-5 l(12)
 +1 x(12_21)
 <= 0
 
 c_u_strengthening(12_22)_:
--8 y(12)
+-8 s(12)
+-8 l(12)
 +1 x(12_22)
 <= 0
 
 c_u_strengthening(12_23)_:
--30 y(12)
+-30 s(12)
+-30 l(12)
 +1 x(12_23)
 <= 0
 
 c_u_strengthening(12_24)_:
--12 y(12)
+-12 s(12)
+-12 l(12)
 +1 x(12_24)
 <= 0
 
 c_u_strengthening(12_25)_:
--11 y(12)
+-11 s(12)
+-11 l(12)
 +1 x(12_25)
 <= 0
 
 c_u_strengthening(12_26)_:
--30 y(12)
+-30 s(12)
+-30 l(12)
 +1 x(12_26)
 <= 0
 
 c_u_strengthening(12_27)_:
--11 y(12)
+-11 s(12)
+-11 l(12)
 +1 x(12_27)
 <= 0
 
 c_u_strengthening(12_28)_:
--22 y(12)
+-22 s(12)
+-22 l(12)
 +1 x(12_28)
 <= 0
 
 c_u_strengthening(12_29)_:
--8 y(12)
+-8 s(12)
+-8 l(12)
 +1 x(12_29)
 <= 0
 
 c_u_strengthening(12_30)_:
--9 y(12)
+-9 s(12)
+-9 l(12)
 +1 x(12_30)
 <= 0
 
 c_u_strengthening(12_31)_:
--14 y(12)
+-14 s(12)
+-14 l(12)
 +1 x(12_31)
 <= 0
 
 c_u_strengthening(12_32)_:
--15 y(12)
+-15 s(12)
+-15 l(12)
 +1 x(12_32)
 <= 0
 
 c_u_strengthening(12_33)_:
--14 y(12)
+-14 s(12)
+-14 l(12)
 +1 x(12_33)
 <= 0
 
 c_u_strengthening(12_34)_:
--24 y(12)
+-24 s(12)
+-24 l(12)
 +1 x(12_34)
 <= 0
 
 c_u_strengthening(12_35)_:
--19 y(12)
+-19 s(12)
+-19 l(12)
 +1 x(12_35)
 <= 0
 
 c_u_strengthening(12_36)_:
--17 y(12)
+-17 s(12)
+-17 l(12)
 +1 x(12_36)
 <= 0
 
 c_u_strengthening(12_37)_:
--30 y(12)
+-30 s(12)
+-30 l(12)
 +1 x(12_37)
 <= 0
 
 c_u_strengthening(12_38)_:
--21 y(12)
+-21 s(12)
+-21 l(12)
 +1 x(12_38)
 <= 0
 
 c_u_strengthening(12_39)_:
--34 y(12)
+-34 s(12)
+-34 l(12)
 +1 x(12_39)
 <= 0
 
 c_u_strengthening(12_40)_:
--12 y(12)
+-12 s(12)
+-12 l(12)
 +1 x(12_40)
 <= 0
 
 c_u_strengthening(12_41)_:
--10 y(12)
+-10 s(12)
+-10 l(12)
 +1 x(12_41)
 <= 0
 
 c_u_strengthening(12_42)_:
--25 y(12)
+-25 s(12)
+-25 l(12)
 +1 x(12_42)
 <= 0
 
 c_u_strengthening(12_43)_:
--15 y(12)
+-15 s(12)
+-15 l(12)
 +1 x(12_43)
 <= 0
 
 c_u_strengthening(12_44)_:
--32 y(12)
+-32 s(12)
+-32 l(12)
 +1 x(12_44)
 <= 0
 
 c_u_strengthening(12_45)_:
--29 y(12)
+-29 s(12)
+-29 l(12)
 +1 x(12_45)
 <= 0
 
 c_u_strengthening(12_46)_:
--20 y(12)
+-20 s(12)
+-20 l(12)
 +1 x(12_46)
 <= 0
 
 c_u_strengthening(12_47)_:
--29 y(12)
+-29 s(12)
+-29 l(12)
 +1 x(12_47)
 <= 0
 
 c_u_strengthening(12_48)_:
--23 y(12)
+-23 s(12)
+-23 l(12)
 +1 x(12_48)
 <= 0
 
 c_u_strengthening(12_49)_:
--16 y(12)
+-16 s(12)
+-16 l(12)
 +1 x(12_49)
 <= 0
 
 c_u_strengthening(12_50)_:
--23 y(12)
+-23 s(12)
+-23 l(12)
 +1 x(12_50)
 <= 0
 
 c_u_strengthening(12_51)_:
--23 y(12)
+-23 s(12)
+-23 l(12)
 +1 x(12_51)
 <= 0
 
 c_u_strengthening(12_52)_:
--35 y(12)
+-35 s(12)
+-35 l(12)
 +1 x(12_52)
 <= 0
 
 c_u_strengthening(12_53)_:
--16 y(12)
+-16 s(12)
+-16 l(12)
 +1 x(12_53)
 <= 0
 
 c_u_strengthening(12_54)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_54)
 <= 0
 
 c_u_strengthening(12_55)_:
--17 y(12)
+-17 s(12)
+-17 l(12)
 +1 x(12_55)
 <= 0
 
 c_u_strengthening(12_56)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_56)
 <= 0
 
 c_u_strengthening(12_57)_:
--13 y(12)
+-13 s(12)
+-13 l(12)
 +1 x(12_57)
 <= 0
 
 c_u_strengthening(12_58)_:
--15 y(12)
+-15 s(12)
+-15 l(12)
 +1 x(12_58)
 <= 0
 
 c_u_strengthening(12_59)_:
--23 y(12)
+-23 s(12)
+-23 l(12)
 +1 x(12_59)
 <= 0
 
 c_u_strengthening(12_60)_:
--20 y(12)
+-20 s(12)
+-20 l(12)
 +1 x(12_60)
 <= 0
 
 c_u_strengthening(12_61)_:
--18 y(12)
+-18 s(12)
+-18 l(12)
 +1 x(12_61)
 <= 0
 
 c_u_strengthening(12_62)_:
--35 y(12)
+-35 s(12)
+-35 l(12)
 +1 x(12_62)
 <= 0
 
 c_u_strengthening(12_63)_:
--25 y(12)
+-25 s(12)
+-25 l(12)
 +1 x(12_63)
 <= 0
 
 c_u_strengthening(12_64)_:
--17 y(12)
+-17 s(12)
+-17 l(12)
 +1 x(12_64)
 <= 0
 
 c_u_strengthening(12_65)_:
--6 y(12)
+-6 s(12)
+-6 l(12)
 +1 x(12_65)
 <= 0
 
 c_u_strengthening(12_66)_:
--8 y(12)
+-8 s(12)
+-8 l(12)
 +1 x(12_66)
 <= 0
 
 c_u_strengthening(12_67)_:
--13 y(12)
+-13 s(12)
+-13 l(12)
 +1 x(12_67)
 <= 0
 
 c_u_strengthening(12_68)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_68)
 <= 0
 
 c_u_strengthening(12_69)_:
--9 y(12)
+-9 s(12)
+-9 l(12)
 +1 x(12_69)
 <= 0
 
 c_u_strengthening(12_70)_:
--32 y(12)
+-32 s(12)
+-32 l(12)
 +1 x(12_70)
 <= 0
 
 c_u_strengthening(12_71)_:
--16 y(12)
+-16 s(12)
+-16 l(12)
 +1 x(12_71)
 <= 0
 
 c_u_strengthening(12_72)_:
--7 y(12)
+-7 s(12)
+-7 l(12)
 +1 x(12_72)
 <= 0
 
 c_u_strengthening(12_73)_:
--27 y(12)
+-27 s(12)
+-27 l(12)
 +1 x(12_73)
 <= 0
 
 c_u_strengthening(12_74)_:
--13 y(12)
+-13 s(12)
+-13 l(12)
 +1 x(12_74)
 <= 0
 
 c_u_strengthening(12_75)_:
--28 y(12)
+-28 s(12)
+-28 l(12)
 +1 x(12_75)
 <= 0
 
 c_u_strengthening(12_76)_:
--13 y(12)
+-13 s(12)
+-13 l(12)
 +1 x(12_76)
 <= 0
 
 c_u_strengthening(12_77)_:
--12 y(12)
+-12 s(12)
+-12 l(12)
 +1 x(12_77)
 <= 0
 
 c_u_strengthening(12_78)_:
--33 y(12)
+-33 s(12)
+-33 l(12)
 +1 x(12_78)
 <= 0
 
 c_u_strengthening(12_79)_:
--31 y(12)
+-31 s(12)
+-31 l(12)
 +1 x(12_79)
 <= 0
 
 c_u_strengthening(13_0)_:
--29 y(13)
+-29 s(13)
+-29 l(13)
 +1 x(13_0)
 <= 0
 
 c_u_strengthening(13_1)_:
--19 y(13)
+-19 s(13)
+-19 l(13)
 +1 x(13_1)
 <= 0
 
 c_u_strengthening(13_2)_:
--5 y(13)
+-5 s(13)
+-5 l(13)
 +1 x(13_2)
 <= 0
 
 c_u_strengthening(13_3)_:
--28 y(13)
+-28 s(13)
+-28 l(13)
 +1 x(13_3)
 <= 0
 
 c_u_strengthening(13_4)_:
--6 y(13)
+-6 s(13)
+-6 l(13)
 +1 x(13_4)
 <= 0
 
 c_u_strengthening(13_5)_:
--16 y(13)
+-16 s(13)
+-16 l(13)
 +1 x(13_5)
 <= 0
 
 c_u_strengthening(13_6)_:
--18 y(13)
+-18 s(13)
+-18 l(13)
 +1 x(13_6)
 <= 0
 
 c_u_strengthening(13_7)_:
--5 y(13)
+-5 s(13)
+-5 l(13)
 +1 x(13_7)
 <= 0
 
 c_u_strengthening(13_8)_:
--31 y(13)
+-31 s(13)
+-31 l(13)
 +1 x(13_8)
 <= 0
 
 c_u_strengthening(13_9)_:
--31 y(13)
+-31 s(13)
+-31 l(13)
 +1 x(13_9)
 <= 0
 
 c_u_strengthening(13_10)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_10)
 <= 0
 
 c_u_strengthening(13_11)_:
--20 y(13)
+-20 s(13)
+-20 l(13)
 +1 x(13_11)
 <= 0
 
 c_u_strengthening(13_12)_:
--25 y(13)
+-25 s(13)
+-25 l(13)
 +1 x(13_12)
 <= 0
 
 c_u_strengthening(13_13)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_13)
 <= 0
 
 c_u_strengthening(13_14)_:
--22 y(13)
+-22 s(13)
+-22 l(13)
 +1 x(13_14)
 <= 0
 
 c_u_strengthening(13_15)_:
--15 y(13)
+-15 s(13)
+-15 l(13)
 +1 x(13_15)
 <= 0
 
 c_u_strengthening(13_16)_:
--15 y(13)
+-15 s(13)
+-15 l(13)
 +1 x(13_16)
 <= 0
 
 c_u_strengthening(13_17)_:
--28 y(13)
+-28 s(13)
+-28 l(13)
 +1 x(13_17)
 <= 0
 
 c_u_strengthening(13_18)_:
--25 y(13)
+-25 s(13)
+-25 l(13)
 +1 x(13_18)
 <= 0
 
 c_u_strengthening(13_19)_:
--35 y(13)
+-35 s(13)
+-35 l(13)
 +1 x(13_19)
 <= 0
 
 c_u_strengthening(13_20)_:
--25 y(13)
+-25 s(13)
+-25 l(13)
 +1 x(13_20)
 <= 0
 
 c_u_strengthening(13_21)_:
--5 y(13)
+-5 s(13)
+-5 l(13)
 +1 x(13_21)
 <= 0
 
 c_u_strengthening(13_22)_:
--8 y(13)
+-8 s(13)
+-8 l(13)
 +1 x(13_22)
 <= 0
 
 c_u_strengthening(13_23)_:
--30 y(13)
+-30 s(13)
+-30 l(13)
 +1 x(13_23)
 <= 0
 
 c_u_strengthening(13_24)_:
--12 y(13)
+-12 s(13)
+-12 l(13)
 +1 x(13_24)
 <= 0
 
 c_u_strengthening(13_25)_:
--11 y(13)
+-11 s(13)
+-11 l(13)
 +1 x(13_25)
 <= 0
 
 c_u_strengthening(13_26)_:
--30 y(13)
+-30 s(13)
+-30 l(13)
 +1 x(13_26)
 <= 0
 
 c_u_strengthening(13_27)_:
--11 y(13)
+-11 s(13)
+-11 l(13)
 +1 x(13_27)
 <= 0
 
 c_u_strengthening(13_28)_:
--22 y(13)
+-22 s(13)
+-22 l(13)
 +1 x(13_28)
 <= 0
 
 c_u_strengthening(13_29)_:
--8 y(13)
+-8 s(13)
+-8 l(13)
 +1 x(13_29)
 <= 0
 
 c_u_strengthening(13_30)_:
--9 y(13)
+-9 s(13)
+-9 l(13)
 +1 x(13_30)
 <= 0
 
 c_u_strengthening(13_31)_:
--14 y(13)
+-14 s(13)
+-14 l(13)
 +1 x(13_31)
 <= 0
 
 c_u_strengthening(13_32)_:
--15 y(13)
+-15 s(13)
+-15 l(13)
 +1 x(13_32)
 <= 0
 
 c_u_strengthening(13_33)_:
--14 y(13)
+-14 s(13)
+-14 l(13)
 +1 x(13_33)
 <= 0
 
 c_u_strengthening(13_34)_:
--24 y(13)
+-24 s(13)
+-24 l(13)
 +1 x(13_34)
 <= 0
 
 c_u_strengthening(13_35)_:
--19 y(13)
+-19 s(13)
+-19 l(13)
 +1 x(13_35)
 <= 0
 
 c_u_strengthening(13_36)_:
--17 y(13)
+-17 s(13)
+-17 l(13)
 +1 x(13_36)
 <= 0
 
 c_u_strengthening(13_37)_:
--30 y(13)
+-30 s(13)
+-30 l(13)
 +1 x(13_37)
 <= 0
 
 c_u_strengthening(13_38)_:
--21 y(13)
+-21 s(13)
+-21 l(13)
 +1 x(13_38)
 <= 0
 
 c_u_strengthening(13_39)_:
--34 y(13)
+-34 s(13)
+-34 l(13)
 +1 x(13_39)
 <= 0
 
 c_u_strengthening(13_40)_:
--12 y(13)
+-12 s(13)
+-12 l(13)
 +1 x(13_40)
 <= 0
 
 c_u_strengthening(13_41)_:
--10 y(13)
+-10 s(13)
+-10 l(13)
 +1 x(13_41)
 <= 0
 
 c_u_strengthening(13_42)_:
--25 y(13)
+-25 s(13)
+-25 l(13)
 +1 x(13_42)
 <= 0
 
 c_u_strengthening(13_43)_:
--15 y(13)
+-15 s(13)
+-15 l(13)
 +1 x(13_43)
 <= 0
 
 c_u_strengthening(13_44)_:
--32 y(13)
+-32 s(13)
+-32 l(13)
 +1 x(13_44)
 <= 0
 
 c_u_strengthening(13_45)_:
--29 y(13)
+-29 s(13)
+-29 l(13)
 +1 x(13_45)
 <= 0
 
 c_u_strengthening(13_46)_:
--20 y(13)
+-20 s(13)
+-20 l(13)
 +1 x(13_46)
 <= 0
 
 c_u_strengthening(13_47)_:
--29 y(13)
+-29 s(13)
+-29 l(13)
 +1 x(13_47)
 <= 0
 
 c_u_strengthening(13_48)_:
--23 y(13)
+-23 s(13)
+-23 l(13)
 +1 x(13_48)
 <= 0
 
 c_u_strengthening(13_49)_:
--16 y(13)
+-16 s(13)
+-16 l(13)
 +1 x(13_49)
 <= 0
 
 c_u_strengthening(13_50)_:
--23 y(13)
+-23 s(13)
+-23 l(13)
 +1 x(13_50)
 <= 0
 
 c_u_strengthening(13_51)_:
--23 y(13)
+-23 s(13)
+-23 l(13)
 +1 x(13_51)
 <= 0
 
 c_u_strengthening(13_52)_:
--35 y(13)
+-35 s(13)
+-35 l(13)
 +1 x(13_52)
 <= 0
 
 c_u_strengthening(13_53)_:
--16 y(13)
+-16 s(13)
+-16 l(13)
 +1 x(13_53)
 <= 0
 
 c_u_strengthening(13_54)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_54)
 <= 0
 
 c_u_strengthening(13_55)_:
--17 y(13)
+-17 s(13)
+-17 l(13)
 +1 x(13_55)
 <= 0
 
 c_u_strengthening(13_56)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_56)
 <= 0
 
 c_u_strengthening(13_57)_:
--13 y(13)
+-13 s(13)
+-13 l(13)
 +1 x(13_57)
 <= 0
 
 c_u_strengthening(13_58)_:
--15 y(13)
+-15 s(13)
+-15 l(13)
 +1 x(13_58)
 <= 0
 
 c_u_strengthening(13_59)_:
--23 y(13)
+-23 s(13)
+-23 l(13)
 +1 x(13_59)
 <= 0
 
 c_u_strengthening(13_60)_:
--20 y(13)
+-20 s(13)
+-20 l(13)
 +1 x(13_60)
 <= 0
 
 c_u_strengthening(13_61)_:
--18 y(13)
+-18 s(13)
+-18 l(13)
 +1 x(13_61)
 <= 0
 
 c_u_strengthening(13_62)_:
--35 y(13)
+-35 s(13)
+-35 l(13)
 +1 x(13_62)
 <= 0
 
 c_u_strengthening(13_63)_:
--25 y(13)
+-25 s(13)
+-25 l(13)
 +1 x(13_63)
 <= 0
 
 c_u_strengthening(13_64)_:
--17 y(13)
+-17 s(13)
+-17 l(13)
 +1 x(13_64)
 <= 0
 
 c_u_strengthening(13_65)_:
--6 y(13)
+-6 s(13)
+-6 l(13)
 +1 x(13_65)
 <= 0
 
 c_u_strengthening(13_66)_:
--8 y(13)
+-8 s(13)
+-8 l(13)
 +1 x(13_66)
 <= 0
 
 c_u_strengthening(13_67)_:
--13 y(13)
+-13 s(13)
+-13 l(13)
 +1 x(13_67)
 <= 0
 
 c_u_strengthening(13_68)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_68)
 <= 0
 
 c_u_strengthening(13_69)_:
--9 y(13)
+-9 s(13)
+-9 l(13)
 +1 x(13_69)
 <= 0
 
 c_u_strengthening(13_70)_:
--32 y(13)
+-32 s(13)
+-32 l(13)
 +1 x(13_70)
 <= 0
 
 c_u_strengthening(13_71)_:
--16 y(13)
+-16 s(13)
+-16 l(13)
 +1 x(13_71)
 <= 0
 
 c_u_strengthening(13_72)_:
--7 y(13)
+-7 s(13)
+-7 l(13)
 +1 x(13_72)
 <= 0
 
 c_u_strengthening(13_73)_:
--27 y(13)
+-27 s(13)
+-27 l(13)
 +1 x(13_73)
 <= 0
 
 c_u_strengthening(13_74)_:
--13 y(13)
+-13 s(13)
+-13 l(13)
 +1 x(13_74)
 <= 0
 
 c_u_strengthening(13_75)_:
--28 y(13)
+-28 s(13)
+-28 l(13)
 +1 x(13_75)
 <= 0
 
 c_u_strengthening(13_76)_:
--13 y(13)
+-13 s(13)
+-13 l(13)
 +1 x(13_76)
 <= 0
 
 c_u_strengthening(13_77)_:
--12 y(13)
+-12 s(13)
+-12 l(13)
 +1 x(13_77)
 <= 0
 
 c_u_strengthening(13_78)_:
--33 y(13)
+-33 s(13)
+-33 l(13)
 +1 x(13_78)
 <= 0
 
 c_u_strengthening(13_79)_:
--31 y(13)
+-31 s(13)
+-31 l(13)
 +1 x(13_79)
 <= 0
 
 c_u_strengthening(14_0)_:
--29 y(14)
+-29 s(14)
+-29 l(14)
 +1 x(14_0)
 <= 0
 
 c_u_strengthening(14_1)_:
--19 y(14)
+-19 s(14)
+-19 l(14)
 +1 x(14_1)
 <= 0
 
 c_u_strengthening(14_2)_:
--5 y(14)
+-5 s(14)
+-5 l(14)
 +1 x(14_2)
 <= 0
 
 c_u_strengthening(14_3)_:
--28 y(14)
+-28 s(14)
+-28 l(14)
 +1 x(14_3)
 <= 0
 
 c_u_strengthening(14_4)_:
--6 y(14)
+-6 s(14)
+-6 l(14)
 +1 x(14_4)
 <= 0
 
 c_u_strengthening(14_5)_:
--16 y(14)
+-16 s(14)
+-16 l(14)
 +1 x(14_5)
 <= 0
 
 c_u_strengthening(14_6)_:
--18 y(14)
+-18 s(14)
+-18 l(14)
 +1 x(14_6)
 <= 0
 
 c_u_strengthening(14_7)_:
--5 y(14)
+-5 s(14)
+-5 l(14)
 +1 x(14_7)
 <= 0
 
 c_u_strengthening(14_8)_:
--31 y(14)
+-31 s(14)
+-31 l(14)
 +1 x(14_8)
 <= 0
 
 c_u_strengthening(14_9)_:
--31 y(14)
+-31 s(14)
+-31 l(14)
 +1 x(14_9)
 <= 0
 
 c_u_strengthening(14_10)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_10)
 <= 0
 
 c_u_strengthening(14_11)_:
--20 y(14)
+-20 s(14)
+-20 l(14)
 +1 x(14_11)
 <= 0
 
 c_u_strengthening(14_12)_:
--25 y(14)
+-25 s(14)
+-25 l(14)
 +1 x(14_12)
 <= 0
 
 c_u_strengthening(14_13)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_13)
 <= 0
 
 c_u_strengthening(14_14)_:
--22 y(14)
+-22 s(14)
+-22 l(14)
 +1 x(14_14)
 <= 0
 
 c_u_strengthening(14_15)_:
--15 y(14)
+-15 s(14)
+-15 l(14)
 +1 x(14_15)
 <= 0
 
 c_u_strengthening(14_16)_:
--15 y(14)
+-15 s(14)
+-15 l(14)
 +1 x(14_16)
 <= 0
 
 c_u_strengthening(14_17)_:
--28 y(14)
+-28 s(14)
+-28 l(14)
 +1 x(14_17)
 <= 0
 
 c_u_strengthening(14_18)_:
--25 y(14)
+-25 s(14)
+-25 l(14)
 +1 x(14_18)
 <= 0
 
 c_u_strengthening(14_19)_:
--35 y(14)
+-35 s(14)
+-35 l(14)
 +1 x(14_19)
 <= 0
 
 c_u_strengthening(14_20)_:
--25 y(14)
+-25 s(14)
+-25 l(14)
 +1 x(14_20)
 <= 0
 
 c_u_strengthening(14_21)_:
--5 y(14)
+-5 s(14)
+-5 l(14)
 +1 x(14_21)
 <= 0
 
 c_u_strengthening(14_22)_:
--8 y(14)
+-8 s(14)
+-8 l(14)
 +1 x(14_22)
 <= 0
 
 c_u_strengthening(14_23)_:
--30 y(14)
+-30 s(14)
+-30 l(14)
 +1 x(14_23)
 <= 0
 
 c_u_strengthening(14_24)_:
--12 y(14)
+-12 s(14)
+-12 l(14)
 +1 x(14_24)
 <= 0
 
 c_u_strengthening(14_25)_:
--11 y(14)
+-11 s(14)
+-11 l(14)
 +1 x(14_25)
 <= 0
 
 c_u_strengthening(14_26)_:
--30 y(14)
+-30 s(14)
+-30 l(14)
 +1 x(14_26)
 <= 0
 
 c_u_strengthening(14_27)_:
--11 y(14)
+-11 s(14)
+-11 l(14)
 +1 x(14_27)
 <= 0
 
 c_u_strengthening(14_28)_:
--22 y(14)
+-22 s(14)
+-22 l(14)
 +1 x(14_28)
 <= 0
 
 c_u_strengthening(14_29)_:
--8 y(14)
+-8 s(14)
+-8 l(14)
 +1 x(14_29)
 <= 0
 
 c_u_strengthening(14_30)_:
--9 y(14)
+-9 s(14)
+-9 l(14)
 +1 x(14_30)
 <= 0
 
 c_u_strengthening(14_31)_:
--14 y(14)
+-14 s(14)
+-14 l(14)
 +1 x(14_31)
 <= 0
 
 c_u_strengthening(14_32)_:
--15 y(14)
+-15 s(14)
+-15 l(14)
 +1 x(14_32)
 <= 0
 
 c_u_strengthening(14_33)_:
--14 y(14)
+-14 s(14)
+-14 l(14)
 +1 x(14_33)
 <= 0
 
 c_u_strengthening(14_34)_:
--24 y(14)
+-24 s(14)
+-24 l(14)
 +1 x(14_34)
 <= 0
 
 c_u_strengthening(14_35)_:
--19 y(14)
+-19 s(14)
+-19 l(14)
 +1 x(14_35)
 <= 0
 
 c_u_strengthening(14_36)_:
--17 y(14)
+-17 s(14)
+-17 l(14)
 +1 x(14_36)
 <= 0
 
 c_u_strengthening(14_37)_:
--30 y(14)
+-30 s(14)
+-30 l(14)
 +1 x(14_37)
 <= 0
 
 c_u_strengthening(14_38)_:
--21 y(14)
+-21 s(14)
+-21 l(14)
 +1 x(14_38)
 <= 0
 
 c_u_strengthening(14_39)_:
--34 y(14)
+-34 s(14)
+-34 l(14)
 +1 x(14_39)
 <= 0
 
 c_u_strengthening(14_40)_:
--12 y(14)
+-12 s(14)
+-12 l(14)
 +1 x(14_40)
 <= 0
 
 c_u_strengthening(14_41)_:
--10 y(14)
+-10 s(14)
+-10 l(14)
 +1 x(14_41)
 <= 0
 
 c_u_strengthening(14_42)_:
--25 y(14)
+-25 s(14)
+-25 l(14)
 +1 x(14_42)
 <= 0
 
 c_u_strengthening(14_43)_:
--15 y(14)
+-15 s(14)
+-15 l(14)
 +1 x(14_43)
 <= 0
 
 c_u_strengthening(14_44)_:
--32 y(14)
+-32 s(14)
+-32 l(14)
 +1 x(14_44)
 <= 0
 
 c_u_strengthening(14_45)_:
--29 y(14)
+-29 s(14)
+-29 l(14)
 +1 x(14_45)
 <= 0
 
 c_u_strengthening(14_46)_:
--20 y(14)
+-20 s(14)
+-20 l(14)
 +1 x(14_46)
 <= 0
 
 c_u_strengthening(14_47)_:
--29 y(14)
+-29 s(14)
+-29 l(14)
 +1 x(14_47)
 <= 0
 
 c_u_strengthening(14_48)_:
--23 y(14)
+-23 s(14)
+-23 l(14)
 +1 x(14_48)
 <= 0
 
 c_u_strengthening(14_49)_:
--16 y(14)
+-16 s(14)
+-16 l(14)
 +1 x(14_49)
 <= 0
 
 c_u_strengthening(14_50)_:
--23 y(14)
+-23 s(14)
+-23 l(14)
 +1 x(14_50)
 <= 0
 
 c_u_strengthening(14_51)_:
--23 y(14)
+-23 s(14)
+-23 l(14)
 +1 x(14_51)
 <= 0
 
 c_u_strengthening(14_52)_:
--35 y(14)
+-35 s(14)
+-35 l(14)
 +1 x(14_52)
 <= 0
 
 c_u_strengthening(14_53)_:
--16 y(14)
+-16 s(14)
+-16 l(14)
 +1 x(14_53)
 <= 0
 
 c_u_strengthening(14_54)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_54)
 <= 0
 
 c_u_strengthening(14_55)_:
--17 y(14)
+-17 s(14)
+-17 l(14)
 +1 x(14_55)
 <= 0
 
 c_u_strengthening(14_56)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_56)
 <= 0
 
 c_u_strengthening(14_57)_:
--13 y(14)
+-13 s(14)
+-13 l(14)
 +1 x(14_57)
 <= 0
 
 c_u_strengthening(14_58)_:
--15 y(14)
+-15 s(14)
+-15 l(14)
 +1 x(14_58)
 <= 0
 
 c_u_strengthening(14_59)_:
--23 y(14)
+-23 s(14)
+-23 l(14)
 +1 x(14_59)
 <= 0
 
 c_u_strengthening(14_60)_:
--20 y(14)
+-20 s(14)
+-20 l(14)
 +1 x(14_60)
 <= 0
 
 c_u_strengthening(14_61)_:
--18 y(14)
+-18 s(14)
+-18 l(14)
 +1 x(14_61)
 <= 0
 
 c_u_strengthening(14_62)_:
--35 y(14)
+-35 s(14)
+-35 l(14)
 +1 x(14_62)
 <= 0
 
 c_u_strengthening(14_63)_:
--25 y(14)
+-25 s(14)
+-25 l(14)
 +1 x(14_63)
 <= 0
 
 c_u_strengthening(14_64)_:
--17 y(14)
+-17 s(14)
+-17 l(14)
 +1 x(14_64)
 <= 0
 
 c_u_strengthening(14_65)_:
--6 y(14)
+-6 s(14)
+-6 l(14)
 +1 x(14_65)
 <= 0
 
 c_u_strengthening(14_66)_:
--8 y(14)
+-8 s(14)
+-8 l(14)
 +1 x(14_66)
 <= 0
 
 c_u_strengthening(14_67)_:
--13 y(14)
+-13 s(14)
+-13 l(14)
 +1 x(14_67)
 <= 0
 
 c_u_strengthening(14_68)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_68)
 <= 0
 
 c_u_strengthening(14_69)_:
--9 y(14)
+-9 s(14)
+-9 l(14)
 +1 x(14_69)
 <= 0
 
 c_u_strengthening(14_70)_:
--32 y(14)
+-32 s(14)
+-32 l(14)
 +1 x(14_70)
 <= 0
 
 c_u_strengthening(14_71)_:
--16 y(14)
+-16 s(14)
+-16 l(14)
 +1 x(14_71)
 <= 0
 
 c_u_strengthening(14_72)_:
--7 y(14)
+-7 s(14)
+-7 l(14)
 +1 x(14_72)
 <= 0
 
 c_u_strengthening(14_73)_:
--27 y(14)
+-27 s(14)
+-27 l(14)
 +1 x(14_73)
 <= 0
 
 c_u_strengthening(14_74)_:
--13 y(14)
+-13 s(14)
+-13 l(14)
 +1 x(14_74)
 <= 0
 
 c_u_strengthening(14_75)_:
--28 y(14)
+-28 s(14)
+-28 l(14)
 +1 x(14_75)
 <= 0
 
 c_u_strengthening(14_76)_:
--13 y(14)
+-13 s(14)
+-13 l(14)
 +1 x(14_76)
 <= 0
 
 c_u_strengthening(14_77)_:
--12 y(14)
+-12 s(14)
+-12 l(14)
 +1 x(14_77)
 <= 0
 
 c_u_strengthening(14_78)_:
--33 y(14)
+-33 s(14)
+-33 l(14)
 +1 x(14_78)
 <= 0
 
 c_u_strengthening(14_79)_:
--31 y(14)
+-31 s(14)
+-31 l(14)
 +1 x(14_79)
 <= 0
 
 c_u_strengthening(15_0)_:
--29 y(15)
+-29 s(15)
+-29 l(15)
 +1 x(15_0)
 <= 0
 
 c_u_strengthening(15_1)_:
--19 y(15)
+-19 s(15)
+-19 l(15)
 +1 x(15_1)
 <= 0
 
 c_u_strengthening(15_2)_:
--5 y(15)
+-5 s(15)
+-5 l(15)
 +1 x(15_2)
 <= 0
 
 c_u_strengthening(15_3)_:
--28 y(15)
+-28 s(15)
+-28 l(15)
 +1 x(15_3)
 <= 0
 
 c_u_strengthening(15_4)_:
--6 y(15)
+-6 s(15)
+-6 l(15)
 +1 x(15_4)
 <= 0
 
 c_u_strengthening(15_5)_:
--16 y(15)
+-16 s(15)
+-16 l(15)
 +1 x(15_5)
 <= 0
 
 c_u_strengthening(15_6)_:
--18 y(15)
+-18 s(15)
+-18 l(15)
 +1 x(15_6)
 <= 0
 
 c_u_strengthening(15_7)_:
--5 y(15)
+-5 s(15)
+-5 l(15)
 +1 x(15_7)
 <= 0
 
 c_u_strengthening(15_8)_:
--31 y(15)
+-31 s(15)
+-31 l(15)
 +1 x(15_8)
 <= 0
 
 c_u_strengthening(15_9)_:
--31 y(15)
+-31 s(15)
+-31 l(15)
 +1 x(15_9)
 <= 0
 
 c_u_strengthening(15_10)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_10)
 <= 0
 
 c_u_strengthening(15_11)_:
--20 y(15)
+-20 s(15)
+-20 l(15)
 +1 x(15_11)
 <= 0
 
 c_u_strengthening(15_12)_:
--25 y(15)
+-25 s(15)
+-25 l(15)
 +1 x(15_12)
 <= 0
 
 c_u_strengthening(15_13)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_13)
 <= 0
 
 c_u_strengthening(15_14)_:
--22 y(15)
+-22 s(15)
+-22 l(15)
 +1 x(15_14)
 <= 0
 
 c_u_strengthening(15_15)_:
--15 y(15)
+-15 s(15)
+-15 l(15)
 +1 x(15_15)
 <= 0
 
 c_u_strengthening(15_16)_:
--15 y(15)
+-15 s(15)
+-15 l(15)
 +1 x(15_16)
 <= 0
 
 c_u_strengthening(15_17)_:
--28 y(15)
+-28 s(15)
+-28 l(15)
 +1 x(15_17)
 <= 0
 
 c_u_strengthening(15_18)_:
--25 y(15)
+-25 s(15)
+-25 l(15)
 +1 x(15_18)
 <= 0
 
 c_u_strengthening(15_19)_:
--35 y(15)
+-35 s(15)
+-35 l(15)
 +1 x(15_19)
 <= 0
 
 c_u_strengthening(15_20)_:
--25 y(15)
+-25 s(15)
+-25 l(15)
 +1 x(15_20)
 <= 0
 
 c_u_strengthening(15_21)_:
--5 y(15)
+-5 s(15)
+-5 l(15)
 +1 x(15_21)
 <= 0
 
 c_u_strengthening(15_22)_:
--8 y(15)
+-8 s(15)
+-8 l(15)
 +1 x(15_22)
 <= 0
 
 c_u_strengthening(15_23)_:
--30 y(15)
+-30 s(15)
+-30 l(15)
 +1 x(15_23)
 <= 0
 
 c_u_strengthening(15_24)_:
--12 y(15)
+-12 s(15)
+-12 l(15)
 +1 x(15_24)
 <= 0
 
 c_u_strengthening(15_25)_:
--11 y(15)
+-11 s(15)
+-11 l(15)
 +1 x(15_25)
 <= 0
 
 c_u_strengthening(15_26)_:
--30 y(15)
+-30 s(15)
+-30 l(15)
 +1 x(15_26)
 <= 0
 
 c_u_strengthening(15_27)_:
--11 y(15)
+-11 s(15)
+-11 l(15)
 +1 x(15_27)
 <= 0
 
 c_u_strengthening(15_28)_:
--22 y(15)
+-22 s(15)
+-22 l(15)
 +1 x(15_28)
 <= 0
 
 c_u_strengthening(15_29)_:
--8 y(15)
+-8 s(15)
+-8 l(15)
 +1 x(15_29)
 <= 0
 
 c_u_strengthening(15_30)_:
--9 y(15)
+-9 s(15)
+-9 l(15)
 +1 x(15_30)
 <= 0
 
 c_u_strengthening(15_31)_:
--14 y(15)
+-14 s(15)
+-14 l(15)
 +1 x(15_31)
 <= 0
 
 c_u_strengthening(15_32)_:
--15 y(15)
+-15 s(15)
+-15 l(15)
 +1 x(15_32)
 <= 0
 
 c_u_strengthening(15_33)_:
--14 y(15)
+-14 s(15)
+-14 l(15)
 +1 x(15_33)
 <= 0
 
 c_u_strengthening(15_34)_:
--24 y(15)
+-24 s(15)
+-24 l(15)
 +1 x(15_34)
 <= 0
 
 c_u_strengthening(15_35)_:
--19 y(15)
+-19 s(15)
+-19 l(15)
 +1 x(15_35)
 <= 0
 
 c_u_strengthening(15_36)_:
--17 y(15)
+-17 s(15)
+-17 l(15)
 +1 x(15_36)
 <= 0
 
 c_u_strengthening(15_37)_:
--30 y(15)
+-30 s(15)
+-30 l(15)
 +1 x(15_37)
 <= 0
 
 c_u_strengthening(15_38)_:
--21 y(15)
+-21 s(15)
+-21 l(15)
 +1 x(15_38)
 <= 0
 
 c_u_strengthening(15_39)_:
--34 y(15)
+-34 s(15)
+-34 l(15)
 +1 x(15_39)
 <= 0
 
 c_u_strengthening(15_40)_:
--12 y(15)
+-12 s(15)
+-12 l(15)
 +1 x(15_40)
 <= 0
 
 c_u_strengthening(15_41)_:
--10 y(15)
+-10 s(15)
+-10 l(15)
 +1 x(15_41)
 <= 0
 
 c_u_strengthening(15_42)_:
--25 y(15)
+-25 s(15)
+-25 l(15)
 +1 x(15_42)
 <= 0
 
 c_u_strengthening(15_43)_:
--15 y(15)
+-15 s(15)
+-15 l(15)
 +1 x(15_43)
 <= 0
 
 c_u_strengthening(15_44)_:
--32 y(15)
+-32 s(15)
+-32 l(15)
 +1 x(15_44)
 <= 0
 
 c_u_strengthening(15_45)_:
--29 y(15)
+-29 s(15)
+-29 l(15)
 +1 x(15_45)
 <= 0
 
 c_u_strengthening(15_46)_:
--20 y(15)
+-20 s(15)
+-20 l(15)
 +1 x(15_46)
 <= 0
 
 c_u_strengthening(15_47)_:
--29 y(15)
+-29 s(15)
+-29 l(15)
 +1 x(15_47)
 <= 0
 
 c_u_strengthening(15_48)_:
--23 y(15)
+-23 s(15)
+-23 l(15)
 +1 x(15_48)
 <= 0
 
 c_u_strengthening(15_49)_:
--16 y(15)
+-16 s(15)
+-16 l(15)
 +1 x(15_49)
 <= 0
 
 c_u_strengthening(15_50)_:
--23 y(15)
+-23 s(15)
+-23 l(15)
 +1 x(15_50)
 <= 0
 
 c_u_strengthening(15_51)_:
--23 y(15)
+-23 s(15)
+-23 l(15)
 +1 x(15_51)
 <= 0
 
 c_u_strengthening(15_52)_:
--35 y(15)
+-35 s(15)
+-35 l(15)
 +1 x(15_52)
 <= 0
 
 c_u_strengthening(15_53)_:
--16 y(15)
+-16 s(15)
+-16 l(15)
 +1 x(15_53)
 <= 0
 
 c_u_strengthening(15_54)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_54)
 <= 0
 
 c_u_strengthening(15_55)_:
--17 y(15)
+-17 s(15)
+-17 l(15)
 +1 x(15_55)
 <= 0
 
 c_u_strengthening(15_56)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_56)
 <= 0
 
 c_u_strengthening(15_57)_:
--13 y(15)
+-13 s(15)
+-13 l(15)
 +1 x(15_57)
 <= 0
 
 c_u_strengthening(15_58)_:
--15 y(15)
+-15 s(15)
+-15 l(15)
 +1 x(15_58)
 <= 0
 
 c_u_strengthening(15_59)_:
--23 y(15)
+-23 s(15)
+-23 l(15)
 +1 x(15_59)
 <= 0
 
 c_u_strengthening(15_60)_:
--20 y(15)
+-20 s(15)
+-20 l(15)
 +1 x(15_60)
 <= 0
 
 c_u_strengthening(15_61)_:
--18 y(15)
+-18 s(15)
+-18 l(15)
 +1 x(15_61)
 <= 0
 
 c_u_strengthening(15_62)_:
--35 y(15)
+-35 s(15)
+-35 l(15)
 +1 x(15_62)
 <= 0
 
 c_u_strengthening(15_63)_:
--25 y(15)
+-25 s(15)
+-25 l(15)
 +1 x(15_63)
 <= 0
 
 c_u_strengthening(15_64)_:
--17 y(15)
+-17 s(15)
+-17 l(15)
 +1 x(15_64)
 <= 0
 
 c_u_strengthening(15_65)_:
--6 y(15)
+-6 s(15)
+-6 l(15)
 +1 x(15_65)
 <= 0
 
 c_u_strengthening(15_66)_:
--8 y(15)
+-8 s(15)
+-8 l(15)
 +1 x(15_66)
 <= 0
 
 c_u_strengthening(15_67)_:
--13 y(15)
+-13 s(15)
+-13 l(15)
 +1 x(15_67)
 <= 0
 
 c_u_strengthening(15_68)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_68)
 <= 0
 
 c_u_strengthening(15_69)_:
--9 y(15)
+-9 s(15)
+-9 l(15)
 +1 x(15_69)
 <= 0
 
 c_u_strengthening(15_70)_:
--32 y(15)
+-32 s(15)
+-32 l(15)
 +1 x(15_70)
 <= 0
 
 c_u_strengthening(15_71)_:
--16 y(15)
+-16 s(15)
+-16 l(15)
 +1 x(15_71)
 <= 0
 
 c_u_strengthening(15_72)_:
--7 y(15)
+-7 s(15)
+-7 l(15)
 +1 x(15_72)
 <= 0
 
 c_u_strengthening(15_73)_:
--27 y(15)
+-27 s(15)
+-27 l(15)
 +1 x(15_73)
 <= 0
 
 c_u_strengthening(15_74)_:
--13 y(15)
+-13 s(15)
+-13 l(15)
 +1 x(15_74)
 <= 0
 
 c_u_strengthening(15_75)_:
--28 y(15)
+-28 s(15)
+-28 l(15)
 +1 x(15_75)
 <= 0
 
 c_u_strengthening(15_76)_:
--13 y(15)
+-13 s(15)
+-13 l(15)
 +1 x(15_76)
 <= 0
 
 c_u_strengthening(15_77)_:
--12 y(15)
+-12 s(15)
+-12 l(15)
 +1 x(15_77)
 <= 0
 
 c_u_strengthening(15_78)_:
--33 y(15)
+-33 s(15)
+-33 l(15)
 +1 x(15_78)
 <= 0
 
 c_u_strengthening(15_79)_:
--31 y(15)
+-31 s(15)
+-31 l(15)
 +1 x(15_79)
 <= 0
 
 c_u_strengthening(16_0)_:
--29 y(16)
+-29 s(16)
+-29 l(16)
 +1 x(16_0)
 <= 0
 
 c_u_strengthening(16_1)_:
--19 y(16)
+-19 s(16)
+-19 l(16)
 +1 x(16_1)
 <= 0
 
 c_u_strengthening(16_2)_:
--5 y(16)
+-5 s(16)
+-5 l(16)
 +1 x(16_2)
 <= 0
 
 c_u_strengthening(16_3)_:
--28 y(16)
+-28 s(16)
+-28 l(16)
 +1 x(16_3)
 <= 0
 
 c_u_strengthening(16_4)_:
--6 y(16)
+-6 s(16)
+-6 l(16)
 +1 x(16_4)
 <= 0
 
 c_u_strengthening(16_5)_:
--16 y(16)
+-16 s(16)
+-16 l(16)
 +1 x(16_5)
 <= 0
 
 c_u_strengthening(16_6)_:
--18 y(16)
+-18 s(16)
+-18 l(16)
 +1 x(16_6)
 <= 0
 
 c_u_strengthening(16_7)_:
--5 y(16)
+-5 s(16)
+-5 l(16)
 +1 x(16_7)
 <= 0
 
 c_u_strengthening(16_8)_:
--31 y(16)
+-31 s(16)
+-31 l(16)
 +1 x(16_8)
 <= 0
 
 c_u_strengthening(16_9)_:
--31 y(16)
+-31 s(16)
+-31 l(16)
 +1 x(16_9)
 <= 0
 
 c_u_strengthening(16_10)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_10)
 <= 0
 
 c_u_strengthening(16_11)_:
--20 y(16)
+-20 s(16)
+-20 l(16)
 +1 x(16_11)
 <= 0
 
 c_u_strengthening(16_12)_:
--25 y(16)
+-25 s(16)
+-25 l(16)
 +1 x(16_12)
 <= 0
 
 c_u_strengthening(16_13)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_13)
 <= 0
 
 c_u_strengthening(16_14)_:
--22 y(16)
+-22 s(16)
+-22 l(16)
 +1 x(16_14)
 <= 0
 
 c_u_strengthening(16_15)_:
--15 y(16)
+-15 s(16)
+-15 l(16)
 +1 x(16_15)
 <= 0
 
 c_u_strengthening(16_16)_:
--15 y(16)
+-15 s(16)
+-15 l(16)
 +1 x(16_16)
 <= 0
 
 c_u_strengthening(16_17)_:
--28 y(16)
+-28 s(16)
+-28 l(16)
 +1 x(16_17)
 <= 0
 
 c_u_strengthening(16_18)_:
--25 y(16)
+-25 s(16)
+-25 l(16)
 +1 x(16_18)
 <= 0
 
 c_u_strengthening(16_19)_:
--35 y(16)
+-35 s(16)
+-35 l(16)
 +1 x(16_19)
 <= 0
 
 c_u_strengthening(16_20)_:
--25 y(16)
+-25 s(16)
+-25 l(16)
 +1 x(16_20)
 <= 0
 
 c_u_strengthening(16_21)_:
--5 y(16)
+-5 s(16)
+-5 l(16)
 +1 x(16_21)
 <= 0
 
 c_u_strengthening(16_22)_:
--8 y(16)
+-8 s(16)
+-8 l(16)
 +1 x(16_22)
 <= 0
 
 c_u_strengthening(16_23)_:
--30 y(16)
+-30 s(16)
+-30 l(16)
 +1 x(16_23)
 <= 0
 
 c_u_strengthening(16_24)_:
--12 y(16)
+-12 s(16)
+-12 l(16)
 +1 x(16_24)
 <= 0
 
 c_u_strengthening(16_25)_:
--11 y(16)
+-11 s(16)
+-11 l(16)
 +1 x(16_25)
 <= 0
 
 c_u_strengthening(16_26)_:
--30 y(16)
+-30 s(16)
+-30 l(16)
 +1 x(16_26)
 <= 0
 
 c_u_strengthening(16_27)_:
--11 y(16)
+-11 s(16)
+-11 l(16)
 +1 x(16_27)
 <= 0
 
 c_u_strengthening(16_28)_:
--22 y(16)
+-22 s(16)
+-22 l(16)
 +1 x(16_28)
 <= 0
 
 c_u_strengthening(16_29)_:
--8 y(16)
+-8 s(16)
+-8 l(16)
 +1 x(16_29)
 <= 0
 
 c_u_strengthening(16_30)_:
--9 y(16)
+-9 s(16)
+-9 l(16)
 +1 x(16_30)
 <= 0
 
 c_u_strengthening(16_31)_:
--14 y(16)
+-14 s(16)
+-14 l(16)
 +1 x(16_31)
 <= 0
 
 c_u_strengthening(16_32)_:
--15 y(16)
+-15 s(16)
+-15 l(16)
 +1 x(16_32)
 <= 0
 
 c_u_strengthening(16_33)_:
--14 y(16)
+-14 s(16)
+-14 l(16)
 +1 x(16_33)
 <= 0
 
 c_u_strengthening(16_34)_:
--24 y(16)
+-24 s(16)
+-24 l(16)
 +1 x(16_34)
 <= 0
 
 c_u_strengthening(16_35)_:
--19 y(16)
+-19 s(16)
+-19 l(16)
 +1 x(16_35)
 <= 0
 
 c_u_strengthening(16_36)_:
--17 y(16)
+-17 s(16)
+-17 l(16)
 +1 x(16_36)
 <= 0
 
 c_u_strengthening(16_37)_:
--30 y(16)
+-30 s(16)
+-30 l(16)
 +1 x(16_37)
 <= 0
 
 c_u_strengthening(16_38)_:
--21 y(16)
+-21 s(16)
+-21 l(16)
 +1 x(16_38)
 <= 0
 
 c_u_strengthening(16_39)_:
--34 y(16)
+-34 s(16)
+-34 l(16)
 +1 x(16_39)
 <= 0
 
 c_u_strengthening(16_40)_:
--12 y(16)
+-12 s(16)
+-12 l(16)
 +1 x(16_40)
 <= 0
 
 c_u_strengthening(16_41)_:
--10 y(16)
+-10 s(16)
+-10 l(16)
 +1 x(16_41)
 <= 0
 
 c_u_strengthening(16_42)_:
--25 y(16)
+-25 s(16)
+-25 l(16)
 +1 x(16_42)
 <= 0
 
 c_u_strengthening(16_43)_:
--15 y(16)
+-15 s(16)
+-15 l(16)
 +1 x(16_43)
 <= 0
 
 c_u_strengthening(16_44)_:
--32 y(16)
+-32 s(16)
+-32 l(16)
 +1 x(16_44)
 <= 0
 
 c_u_strengthening(16_45)_:
--29 y(16)
+-29 s(16)
+-29 l(16)
 +1 x(16_45)
 <= 0
 
 c_u_strengthening(16_46)_:
--20 y(16)
+-20 s(16)
+-20 l(16)
 +1 x(16_46)
 <= 0
 
 c_u_strengthening(16_47)_:
--29 y(16)
+-29 s(16)
+-29 l(16)
 +1 x(16_47)
 <= 0
 
 c_u_strengthening(16_48)_:
--23 y(16)
+-23 s(16)
+-23 l(16)
 +1 x(16_48)
 <= 0
 
 c_u_strengthening(16_49)_:
--16 y(16)
+-16 s(16)
+-16 l(16)
 +1 x(16_49)
 <= 0
 
 c_u_strengthening(16_50)_:
--23 y(16)
+-23 s(16)
+-23 l(16)
 +1 x(16_50)
 <= 0
 
 c_u_strengthening(16_51)_:
--23 y(16)
+-23 s(16)
+-23 l(16)
 +1 x(16_51)
 <= 0
 
 c_u_strengthening(16_52)_:
--35 y(16)
+-35 s(16)
+-35 l(16)
 +1 x(16_52)
 <= 0
 
 c_u_strengthening(16_53)_:
--16 y(16)
+-16 s(16)
+-16 l(16)
 +1 x(16_53)
 <= 0
 
 c_u_strengthening(16_54)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_54)
 <= 0
 
 c_u_strengthening(16_55)_:
--17 y(16)
+-17 s(16)
+-17 l(16)
 +1 x(16_55)
 <= 0
 
 c_u_strengthening(16_56)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_56)
 <= 0
 
 c_u_strengthening(16_57)_:
--13 y(16)
+-13 s(16)
+-13 l(16)
 +1 x(16_57)
 <= 0
 
 c_u_strengthening(16_58)_:
--15 y(16)
+-15 s(16)
+-15 l(16)
 +1 x(16_58)
 <= 0
 
 c_u_strengthening(16_59)_:
--23 y(16)
+-23 s(16)
+-23 l(16)
 +1 x(16_59)
 <= 0
 
 c_u_strengthening(16_60)_:
--20 y(16)
+-20 s(16)
+-20 l(16)
 +1 x(16_60)
 <= 0
 
 c_u_strengthening(16_61)_:
--18 y(16)
+-18 s(16)
+-18 l(16)
 +1 x(16_61)
 <= 0
 
 c_u_strengthening(16_62)_:
--35 y(16)
+-35 s(16)
+-35 l(16)
 +1 x(16_62)
 <= 0
 
 c_u_strengthening(16_63)_:
--25 y(16)
+-25 s(16)
+-25 l(16)
 +1 x(16_63)
 <= 0
 
 c_u_strengthening(16_64)_:
--17 y(16)
+-17 s(16)
+-17 l(16)
 +1 x(16_64)
 <= 0
 
 c_u_strengthening(16_65)_:
--6 y(16)
+-6 s(16)
+-6 l(16)
 +1 x(16_65)
 <= 0
 
 c_u_strengthening(16_66)_:
--8 y(16)
+-8 s(16)
+-8 l(16)
 +1 x(16_66)
 <= 0
 
 c_u_strengthening(16_67)_:
--13 y(16)
+-13 s(16)
+-13 l(16)
 +1 x(16_67)
 <= 0
 
 c_u_strengthening(16_68)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_68)
 <= 0
 
 c_u_strengthening(16_69)_:
--9 y(16)
+-9 s(16)
+-9 l(16)
 +1 x(16_69)
 <= 0
 
 c_u_strengthening(16_70)_:
--32 y(16)
+-32 s(16)
+-32 l(16)
 +1 x(16_70)
 <= 0
 
 c_u_strengthening(16_71)_:
--16 y(16)
+-16 s(16)
+-16 l(16)
 +1 x(16_71)
 <= 0
 
 c_u_strengthening(16_72)_:
--7 y(16)
+-7 s(16)
+-7 l(16)
 +1 x(16_72)
 <= 0
 
 c_u_strengthening(16_73)_:
--27 y(16)
+-27 s(16)
+-27 l(16)
 +1 x(16_73)
 <= 0
 
 c_u_strengthening(16_74)_:
--13 y(16)
+-13 s(16)
+-13 l(16)
 +1 x(16_74)
 <= 0
 
 c_u_strengthening(16_75)_:
--28 y(16)
+-28 s(16)
+-28 l(16)
 +1 x(16_75)
 <= 0
 
 c_u_strengthening(16_76)_:
--13 y(16)
+-13 s(16)
+-13 l(16)
 +1 x(16_76)
 <= 0
 
 c_u_strengthening(16_77)_:
--12 y(16)
+-12 s(16)
+-12 l(16)
 +1 x(16_77)
 <= 0
 
 c_u_strengthening(16_78)_:
--33 y(16)
+-33 s(16)
+-33 l(16)
 +1 x(16_78)
 <= 0
 
 c_u_strengthening(16_79)_:
--31 y(16)
+-31 s(16)
+-31 l(16)
 +1 x(16_79)
 <= 0
 
 c_u_strengthening(17_0)_:
--29 y(17)
+-29 s(17)
+-29 l(17)
 +1 x(17_0)
 <= 0
 
 c_u_strengthening(17_1)_:
--19 y(17)
+-19 s(17)
+-19 l(17)
 +1 x(17_1)
 <= 0
 
 c_u_strengthening(17_2)_:
--5 y(17)
+-5 s(17)
+-5 l(17)
 +1 x(17_2)
 <= 0
 
 c_u_strengthening(17_3)_:
--28 y(17)
+-28 s(17)
+-28 l(17)
 +1 x(17_3)
 <= 0
 
 c_u_strengthening(17_4)_:
--6 y(17)
+-6 s(17)
+-6 l(17)
 +1 x(17_4)
 <= 0
 
 c_u_strengthening(17_5)_:
--16 y(17)
+-16 s(17)
+-16 l(17)
 +1 x(17_5)
 <= 0
 
 c_u_strengthening(17_6)_:
--18 y(17)
+-18 s(17)
+-18 l(17)
 +1 x(17_6)
 <= 0
 
 c_u_strengthening(17_7)_:
--5 y(17)
+-5 s(17)
+-5 l(17)
 +1 x(17_7)
 <= 0
 
 c_u_strengthening(17_8)_:
--31 y(17)
+-31 s(17)
+-31 l(17)
 +1 x(17_8)
 <= 0
 
 c_u_strengthening(17_9)_:
--31 y(17)
+-31 s(17)
+-31 l(17)
 +1 x(17_9)
 <= 0
 
 c_u_strengthening(17_10)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_10)
 <= 0
 
 c_u_strengthening(17_11)_:
--20 y(17)
+-20 s(17)
+-20 l(17)
 +1 x(17_11)
 <= 0
 
 c_u_strengthening(17_12)_:
--25 y(17)
+-25 s(17)
+-25 l(17)
 +1 x(17_12)
 <= 0
 
 c_u_strengthening(17_13)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_13)
 <= 0
 
 c_u_strengthening(17_14)_:
--22 y(17)
+-22 s(17)
+-22 l(17)
 +1 x(17_14)
 <= 0
 
 c_u_strengthening(17_15)_:
--15 y(17)
+-15 s(17)
+-15 l(17)
 +1 x(17_15)
 <= 0
 
 c_u_strengthening(17_16)_:
--15 y(17)
+-15 s(17)
+-15 l(17)
 +1 x(17_16)
 <= 0
 
 c_u_strengthening(17_17)_:
--28 y(17)
+-28 s(17)
+-28 l(17)
 +1 x(17_17)
 <= 0
 
 c_u_strengthening(17_18)_:
--25 y(17)
+-25 s(17)
+-25 l(17)
 +1 x(17_18)
 <= 0
 
 c_u_strengthening(17_19)_:
--35 y(17)
+-35 s(17)
+-35 l(17)
 +1 x(17_19)
 <= 0
 
 c_u_strengthening(17_20)_:
--25 y(17)
+-25 s(17)
+-25 l(17)
 +1 x(17_20)
 <= 0
 
 c_u_strengthening(17_21)_:
--5 y(17)
+-5 s(17)
+-5 l(17)
 +1 x(17_21)
 <= 0
 
 c_u_strengthening(17_22)_:
--8 y(17)
+-8 s(17)
+-8 l(17)
 +1 x(17_22)
 <= 0
 
 c_u_strengthening(17_23)_:
--30 y(17)
+-30 s(17)
+-30 l(17)
 +1 x(17_23)
 <= 0
 
 c_u_strengthening(17_24)_:
--12 y(17)
+-12 s(17)
+-12 l(17)
 +1 x(17_24)
 <= 0
 
 c_u_strengthening(17_25)_:
--11 y(17)
+-11 s(17)
+-11 l(17)
 +1 x(17_25)
 <= 0
 
 c_u_strengthening(17_26)_:
--30 y(17)
+-30 s(17)
+-30 l(17)
 +1 x(17_26)
 <= 0
 
 c_u_strengthening(17_27)_:
--11 y(17)
+-11 s(17)
+-11 l(17)
 +1 x(17_27)
 <= 0
 
 c_u_strengthening(17_28)_:
--22 y(17)
+-22 s(17)
+-22 l(17)
 +1 x(17_28)
 <= 0
 
 c_u_strengthening(17_29)_:
--8 y(17)
+-8 s(17)
+-8 l(17)
 +1 x(17_29)
 <= 0
 
 c_u_strengthening(17_30)_:
--9 y(17)
+-9 s(17)
+-9 l(17)
 +1 x(17_30)
 <= 0
 
 c_u_strengthening(17_31)_:
--14 y(17)
+-14 s(17)
+-14 l(17)
 +1 x(17_31)
 <= 0
 
 c_u_strengthening(17_32)_:
--15 y(17)
+-15 s(17)
+-15 l(17)
 +1 x(17_32)
 <= 0
 
 c_u_strengthening(17_33)_:
--14 y(17)
+-14 s(17)
+-14 l(17)
 +1 x(17_33)
 <= 0
 
 c_u_strengthening(17_34)_:
--24 y(17)
+-24 s(17)
+-24 l(17)
 +1 x(17_34)
 <= 0
 
 c_u_strengthening(17_35)_:
--19 y(17)
+-19 s(17)
+-19 l(17)
 +1 x(17_35)
 <= 0
 
 c_u_strengthening(17_36)_:
--17 y(17)
+-17 s(17)
+-17 l(17)
 +1 x(17_36)
 <= 0
 
 c_u_strengthening(17_37)_:
--30 y(17)
+-30 s(17)
+-30 l(17)
 +1 x(17_37)
 <= 0
 
 c_u_strengthening(17_38)_:
--21 y(17)
+-21 s(17)
+-21 l(17)
 +1 x(17_38)
 <= 0
 
 c_u_strengthening(17_39)_:
--34 y(17)
+-34 s(17)
+-34 l(17)
 +1 x(17_39)
 <= 0
 
 c_u_strengthening(17_40)_:
--12 y(17)
+-12 s(17)
+-12 l(17)
 +1 x(17_40)
 <= 0
 
 c_u_strengthening(17_41)_:
--10 y(17)
+-10 s(17)
+-10 l(17)
 +1 x(17_41)
 <= 0
 
 c_u_strengthening(17_42)_:
--25 y(17)
+-25 s(17)
+-25 l(17)
 +1 x(17_42)
 <= 0
 
 c_u_strengthening(17_43)_:
--15 y(17)
+-15 s(17)
+-15 l(17)
 +1 x(17_43)
 <= 0
 
 c_u_strengthening(17_44)_:
--32 y(17)
+-32 s(17)
+-32 l(17)
 +1 x(17_44)
 <= 0
 
 c_u_strengthening(17_45)_:
--29 y(17)
+-29 s(17)
+-29 l(17)
 +1 x(17_45)
 <= 0
 
 c_u_strengthening(17_46)_:
--20 y(17)
+-20 s(17)
+-20 l(17)
 +1 x(17_46)
 <= 0
 
 c_u_strengthening(17_47)_:
--29 y(17)
+-29 s(17)
+-29 l(17)
 +1 x(17_47)
 <= 0
 
 c_u_strengthening(17_48)_:
--23 y(17)
+-23 s(17)
+-23 l(17)
 +1 x(17_48)
 <= 0
 
 c_u_strengthening(17_49)_:
--16 y(17)
+-16 s(17)
+-16 l(17)
 +1 x(17_49)
 <= 0
 
 c_u_strengthening(17_50)_:
--23 y(17)
+-23 s(17)
+-23 l(17)
 +1 x(17_50)
 <= 0
 
 c_u_strengthening(17_51)_:
--23 y(17)
+-23 s(17)
+-23 l(17)
 +1 x(17_51)
 <= 0
 
 c_u_strengthening(17_52)_:
--35 y(17)
+-35 s(17)
+-35 l(17)
 +1 x(17_52)
 <= 0
 
 c_u_strengthening(17_53)_:
--16 y(17)
+-16 s(17)
+-16 l(17)
 +1 x(17_53)
 <= 0
 
 c_u_strengthening(17_54)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_54)
 <= 0
 
 c_u_strengthening(17_55)_:
--17 y(17)
+-17 s(17)
+-17 l(17)
 +1 x(17_55)
 <= 0
 
 c_u_strengthening(17_56)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_56)
 <= 0
 
 c_u_strengthening(17_57)_:
--13 y(17)
+-13 s(17)
+-13 l(17)
 +1 x(17_57)
 <= 0
 
 c_u_strengthening(17_58)_:
--15 y(17)
+-15 s(17)
+-15 l(17)
 +1 x(17_58)
 <= 0
 
 c_u_strengthening(17_59)_:
--23 y(17)
+-23 s(17)
+-23 l(17)
 +1 x(17_59)
 <= 0
 
 c_u_strengthening(17_60)_:
--20 y(17)
+-20 s(17)
+-20 l(17)
 +1 x(17_60)
 <= 0
 
 c_u_strengthening(17_61)_:
--18 y(17)
+-18 s(17)
+-18 l(17)
 +1 x(17_61)
 <= 0
 
 c_u_strengthening(17_62)_:
--35 y(17)
+-35 s(17)
+-35 l(17)
 +1 x(17_62)
 <= 0
 
 c_u_strengthening(17_63)_:
--25 y(17)
+-25 s(17)
+-25 l(17)
 +1 x(17_63)
 <= 0
 
 c_u_strengthening(17_64)_:
--17 y(17)
+-17 s(17)
+-17 l(17)
 +1 x(17_64)
 <= 0
 
 c_u_strengthening(17_65)_:
--6 y(17)
+-6 s(17)
+-6 l(17)
 +1 x(17_65)
 <= 0
 
 c_u_strengthening(17_66)_:
--8 y(17)
+-8 s(17)
+-8 l(17)
 +1 x(17_66)
 <= 0
 
 c_u_strengthening(17_67)_:
--13 y(17)
+-13 s(17)
+-13 l(17)
 +1 x(17_67)
 <= 0
 
 c_u_strengthening(17_68)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_68)
 <= 0
 
 c_u_strengthening(17_69)_:
--9 y(17)
+-9 s(17)
+-9 l(17)
 +1 x(17_69)
 <= 0
 
 c_u_strengthening(17_70)_:
--32 y(17)
+-32 s(17)
+-32 l(17)
 +1 x(17_70)
 <= 0
 
 c_u_strengthening(17_71)_:
--16 y(17)
+-16 s(17)
+-16 l(17)
 +1 x(17_71)
 <= 0
 
 c_u_strengthening(17_72)_:
--7 y(17)
+-7 s(17)
+-7 l(17)
 +1 x(17_72)
 <= 0
 
 c_u_strengthening(17_73)_:
--27 y(17)
+-27 s(17)
+-27 l(17)
 +1 x(17_73)
 <= 0
 
 c_u_strengthening(17_74)_:
--13 y(17)
+-13 s(17)
+-13 l(17)
 +1 x(17_74)
 <= 0
 
 c_u_strengthening(17_75)_:
--28 y(17)
+-28 s(17)
+-28 l(17)
 +1 x(17_75)
 <= 0
 
 c_u_strengthening(17_76)_:
--13 y(17)
+-13 s(17)
+-13 l(17)
 +1 x(17_76)
 <= 0
 
 c_u_strengthening(17_77)_:
--12 y(17)
+-12 s(17)
+-12 l(17)
 +1 x(17_77)
 <= 0
 
 c_u_strengthening(17_78)_:
--33 y(17)
+-33 s(17)
+-33 l(17)
 +1 x(17_78)
 <= 0
 
 c_u_strengthening(17_79)_:
--31 y(17)
+-31 s(17)
+-31 l(17)
 +1 x(17_79)
 <= 0
 
 c_u_strengthening(18_0)_:
--29 y(18)
+-29 s(18)
+-29 l(18)
 +1 x(18_0)
 <= 0
 
 c_u_strengthening(18_1)_:
--19 y(18)
+-19 s(18)
+-19 l(18)
 +1 x(18_1)
 <= 0
 
 c_u_strengthening(18_2)_:
--5 y(18)
+-5 s(18)
+-5 l(18)
 +1 x(18_2)
 <= 0
 
 c_u_strengthening(18_3)_:
--28 y(18)
+-28 s(18)
+-28 l(18)
 +1 x(18_3)
 <= 0
 
 c_u_strengthening(18_4)_:
--6 y(18)
+-6 s(18)
+-6 l(18)
 +1 x(18_4)
 <= 0
 
 c_u_strengthening(18_5)_:
--16 y(18)
+-16 s(18)
+-16 l(18)
 +1 x(18_5)
 <= 0
 
 c_u_strengthening(18_6)_:
--18 y(18)
+-18 s(18)
+-18 l(18)
 +1 x(18_6)
 <= 0
 
 c_u_strengthening(18_7)_:
--5 y(18)
+-5 s(18)
+-5 l(18)
 +1 x(18_7)
 <= 0
 
 c_u_strengthening(18_8)_:
--31 y(18)
+-31 s(18)
+-31 l(18)
 +1 x(18_8)
 <= 0
 
 c_u_strengthening(18_9)_:
--31 y(18)
+-31 s(18)
+-31 l(18)
 +1 x(18_9)
 <= 0
 
 c_u_strengthening(18_10)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_10)
 <= 0
 
 c_u_strengthening(18_11)_:
--20 y(18)
+-20 s(18)
+-20 l(18)
 +1 x(18_11)
 <= 0
 
 c_u_strengthening(18_12)_:
--25 y(18)
+-25 s(18)
+-25 l(18)
 +1 x(18_12)
 <= 0
 
 c_u_strengthening(18_13)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_13)
 <= 0
 
 c_u_strengthening(18_14)_:
--22 y(18)
+-22 s(18)
+-22 l(18)
 +1 x(18_14)
 <= 0
 
 c_u_strengthening(18_15)_:
--15 y(18)
+-15 s(18)
+-15 l(18)
 +1 x(18_15)
 <= 0
 
 c_u_strengthening(18_16)_:
--15 y(18)
+-15 s(18)
+-15 l(18)
 +1 x(18_16)
 <= 0
 
 c_u_strengthening(18_17)_:
--28 y(18)
+-28 s(18)
+-28 l(18)
 +1 x(18_17)
 <= 0
 
 c_u_strengthening(18_18)_:
--25 y(18)
+-25 s(18)
+-25 l(18)
 +1 x(18_18)
 <= 0
 
 c_u_strengthening(18_19)_:
--35 y(18)
+-35 s(18)
+-35 l(18)
 +1 x(18_19)
 <= 0
 
 c_u_strengthening(18_20)_:
--25 y(18)
+-25 s(18)
+-25 l(18)
 +1 x(18_20)
 <= 0
 
 c_u_strengthening(18_21)_:
--5 y(18)
+-5 s(18)
+-5 l(18)
 +1 x(18_21)
 <= 0
 
 c_u_strengthening(18_22)_:
--8 y(18)
+-8 s(18)
+-8 l(18)
 +1 x(18_22)
 <= 0
 
 c_u_strengthening(18_23)_:
--30 y(18)
+-30 s(18)
+-30 l(18)
 +1 x(18_23)
 <= 0
 
 c_u_strengthening(18_24)_:
--12 y(18)
+-12 s(18)
+-12 l(18)
 +1 x(18_24)
 <= 0
 
 c_u_strengthening(18_25)_:
--11 y(18)
+-11 s(18)
+-11 l(18)
 +1 x(18_25)
 <= 0
 
 c_u_strengthening(18_26)_:
--30 y(18)
+-30 s(18)
+-30 l(18)
 +1 x(18_26)
 <= 0
 
 c_u_strengthening(18_27)_:
--11 y(18)
+-11 s(18)
+-11 l(18)
 +1 x(18_27)
 <= 0
 
 c_u_strengthening(18_28)_:
--22 y(18)
+-22 s(18)
+-22 l(18)
 +1 x(18_28)
 <= 0
 
 c_u_strengthening(18_29)_:
--8 y(18)
+-8 s(18)
+-8 l(18)
 +1 x(18_29)
 <= 0
 
 c_u_strengthening(18_30)_:
--9 y(18)
+-9 s(18)
+-9 l(18)
 +1 x(18_30)
 <= 0
 
 c_u_strengthening(18_31)_:
--14 y(18)
+-14 s(18)
+-14 l(18)
 +1 x(18_31)
 <= 0
 
 c_u_strengthening(18_32)_:
--15 y(18)
+-15 s(18)
+-15 l(18)
 +1 x(18_32)
 <= 0
 
 c_u_strengthening(18_33)_:
--14 y(18)
+-14 s(18)
+-14 l(18)
 +1 x(18_33)
 <= 0
 
 c_u_strengthening(18_34)_:
--24 y(18)
+-24 s(18)
+-24 l(18)
 +1 x(18_34)
 <= 0
 
 c_u_strengthening(18_35)_:
--19 y(18)
+-19 s(18)
+-19 l(18)
 +1 x(18_35)
 <= 0
 
 c_u_strengthening(18_36)_:
--17 y(18)
+-17 s(18)
+-17 l(18)
 +1 x(18_36)
 <= 0
 
 c_u_strengthening(18_37)_:
--30 y(18)
+-30 s(18)
+-30 l(18)
 +1 x(18_37)
 <= 0
 
 c_u_strengthening(18_38)_:
--21 y(18)
+-21 s(18)
+-21 l(18)
 +1 x(18_38)
 <= 0
 
 c_u_strengthening(18_39)_:
--34 y(18)
+-34 s(18)
+-34 l(18)
 +1 x(18_39)
 <= 0
 
 c_u_strengthening(18_40)_:
--12 y(18)
+-12 s(18)
+-12 l(18)
 +1 x(18_40)
 <= 0
 
 c_u_strengthening(18_41)_:
--10 y(18)
+-10 s(18)
+-10 l(18)
 +1 x(18_41)
 <= 0
 
 c_u_strengthening(18_42)_:
--25 y(18)
+-25 s(18)
+-25 l(18)
 +1 x(18_42)
 <= 0
 
 c_u_strengthening(18_43)_:
--15 y(18)
+-15 s(18)
+-15 l(18)
 +1 x(18_43)
 <= 0
 
 c_u_strengthening(18_44)_:
--32 y(18)
+-32 s(18)
+-32 l(18)
 +1 x(18_44)
 <= 0
 
 c_u_strengthening(18_45)_:
--29 y(18)
+-29 s(18)
+-29 l(18)
 +1 x(18_45)
 <= 0
 
 c_u_strengthening(18_46)_:
--20 y(18)
+-20 s(18)
+-20 l(18)
 +1 x(18_46)
 <= 0
 
 c_u_strengthening(18_47)_:
--29 y(18)
+-29 s(18)
+-29 l(18)
 +1 x(18_47)
 <= 0
 
 c_u_strengthening(18_48)_:
--23 y(18)
+-23 s(18)
+-23 l(18)
 +1 x(18_48)
 <= 0
 
 c_u_strengthening(18_49)_:
--16 y(18)
+-16 s(18)
+-16 l(18)
 +1 x(18_49)
 <= 0
 
 c_u_strengthening(18_50)_:
--23 y(18)
+-23 s(18)
+-23 l(18)
 +1 x(18_50)
 <= 0
 
 c_u_strengthening(18_51)_:
--23 y(18)
+-23 s(18)
+-23 l(18)
 +1 x(18_51)
 <= 0
 
 c_u_strengthening(18_52)_:
--35 y(18)
+-35 s(18)
+-35 l(18)
 +1 x(18_52)
 <= 0
 
 c_u_strengthening(18_53)_:
--16 y(18)
+-16 s(18)
+-16 l(18)
 +1 x(18_53)
 <= 0
 
 c_u_strengthening(18_54)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_54)
 <= 0
 
 c_u_strengthening(18_55)_:
--17 y(18)
+-17 s(18)
+-17 l(18)
 +1 x(18_55)
 <= 0
 
 c_u_strengthening(18_56)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_56)
 <= 0
 
 c_u_strengthening(18_57)_:
--13 y(18)
+-13 s(18)
+-13 l(18)
 +1 x(18_57)
 <= 0
 
 c_u_strengthening(18_58)_:
--15 y(18)
+-15 s(18)
+-15 l(18)
 +1 x(18_58)
 <= 0
 
 c_u_strengthening(18_59)_:
--23 y(18)
+-23 s(18)
+-23 l(18)
 +1 x(18_59)
 <= 0
 
 c_u_strengthening(18_60)_:
--20 y(18)
+-20 s(18)
+-20 l(18)
 +1 x(18_60)
 <= 0
 
 c_u_strengthening(18_61)_:
--18 y(18)
+-18 s(18)
+-18 l(18)
 +1 x(18_61)
 <= 0
 
 c_u_strengthening(18_62)_:
--35 y(18)
+-35 s(18)
+-35 l(18)
 +1 x(18_62)
 <= 0
 
 c_u_strengthening(18_63)_:
--25 y(18)
+-25 s(18)
+-25 l(18)
 +1 x(18_63)
 <= 0
 
 c_u_strengthening(18_64)_:
--17 y(18)
+-17 s(18)
+-17 l(18)
 +1 x(18_64)
 <= 0
 
 c_u_strengthening(18_65)_:
--6 y(18)
+-6 s(18)
+-6 l(18)
 +1 x(18_65)
 <= 0
 
 c_u_strengthening(18_66)_:
--8 y(18)
+-8 s(18)
+-8 l(18)
 +1 x(18_66)
 <= 0
 
 c_u_strengthening(18_67)_:
--13 y(18)
+-13 s(18)
+-13 l(18)
 +1 x(18_67)
 <= 0
 
 c_u_strengthening(18_68)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_68)
 <= 0
 
 c_u_strengthening(18_69)_:
--9 y(18)
+-9 s(18)
+-9 l(18)
 +1 x(18_69)
 <= 0
 
 c_u_strengthening(18_70)_:
--32 y(18)
+-32 s(18)
+-32 l(18)
 +1 x(18_70)
 <= 0
 
 c_u_strengthening(18_71)_:
--16 y(18)
+-16 s(18)
+-16 l(18)
 +1 x(18_71)
 <= 0
 
 c_u_strengthening(18_72)_:
--7 y(18)
+-7 s(18)
+-7 l(18)
 +1 x(18_72)
 <= 0
 
 c_u_strengthening(18_73)_:
--27 y(18)
+-27 s(18)
+-27 l(18)
 +1 x(18_73)
 <= 0
 
 c_u_strengthening(18_74)_:
--13 y(18)
+-13 s(18)
+-13 l(18)
 +1 x(18_74)
 <= 0
 
 c_u_strengthening(18_75)_:
--28 y(18)
+-28 s(18)
+-28 l(18)
 +1 x(18_75)
 <= 0
 
 c_u_strengthening(18_76)_:
--13 y(18)
+-13 s(18)
+-13 l(18)
 +1 x(18_76)
 <= 0
 
 c_u_strengthening(18_77)_:
--12 y(18)
+-12 s(18)
+-12 l(18)
 +1 x(18_77)
 <= 0
 
 c_u_strengthening(18_78)_:
--33 y(18)
+-33 s(18)
+-33 l(18)
 +1 x(18_78)
 <= 0
 
 c_u_strengthening(18_79)_:
--31 y(18)
+-31 s(18)
+-31 l(18)
 +1 x(18_79)
 <= 0
 
 c_u_strengthening(19_0)_:
--29 y(19)
+-29 s(19)
+-29 l(19)
 +1 x(19_0)
 <= 0
 
 c_u_strengthening(19_1)_:
--19 y(19)
+-19 s(19)
+-19 l(19)
 +1 x(19_1)
 <= 0
 
 c_u_strengthening(19_2)_:
--5 y(19)
+-5 s(19)
+-5 l(19)
 +1 x(19_2)
 <= 0
 
 c_u_strengthening(19_3)_:
--28 y(19)
+-28 s(19)
+-28 l(19)
 +1 x(19_3)
 <= 0
 
 c_u_strengthening(19_4)_:
--6 y(19)
+-6 s(19)
+-6 l(19)
 +1 x(19_4)
 <= 0
 
 c_u_strengthening(19_5)_:
--16 y(19)
+-16 s(19)
+-16 l(19)
 +1 x(19_5)
 <= 0
 
 c_u_strengthening(19_6)_:
--18 y(19)
+-18 s(19)
+-18 l(19)
 +1 x(19_6)
 <= 0
 
 c_u_strengthening(19_7)_:
--5 y(19)
+-5 s(19)
+-5 l(19)
 +1 x(19_7)
 <= 0
 
 c_u_strengthening(19_8)_:
--31 y(19)
+-31 s(19)
+-31 l(19)
 +1 x(19_8)
 <= 0
 
 c_u_strengthening(19_9)_:
--31 y(19)
+-31 s(19)
+-31 l(19)
 +1 x(19_9)
 <= 0
 
 c_u_strengthening(19_10)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_10)
 <= 0
 
 c_u_strengthening(19_11)_:
--20 y(19)
+-20 s(19)
+-20 l(19)
 +1 x(19_11)
 <= 0
 
 c_u_strengthening(19_12)_:
--25 y(19)
+-25 s(19)
+-25 l(19)
 +1 x(19_12)
 <= 0
 
 c_u_strengthening(19_13)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_13)
 <= 0
 
 c_u_strengthening(19_14)_:
--22 y(19)
+-22 s(19)
+-22 l(19)
 +1 x(19_14)
 <= 0
 
 c_u_strengthening(19_15)_:
--15 y(19)
+-15 s(19)
+-15 l(19)
 +1 x(19_15)
 <= 0
 
 c_u_strengthening(19_16)_:
--15 y(19)
+-15 s(19)
+-15 l(19)
 +1 x(19_16)
 <= 0
 
 c_u_strengthening(19_17)_:
--28 y(19)
+-28 s(19)
+-28 l(19)
 +1 x(19_17)
 <= 0
 
 c_u_strengthening(19_18)_:
--25 y(19)
+-25 s(19)
+-25 l(19)
 +1 x(19_18)
 <= 0
 
 c_u_strengthening(19_19)_:
--35 y(19)
+-35 s(19)
+-35 l(19)
 +1 x(19_19)
 <= 0
 
 c_u_strengthening(19_20)_:
--25 y(19)
+-25 s(19)
+-25 l(19)
 +1 x(19_20)
 <= 0
 
 c_u_strengthening(19_21)_:
--5 y(19)
+-5 s(19)
+-5 l(19)
 +1 x(19_21)
 <= 0
 
 c_u_strengthening(19_22)_:
--8 y(19)
+-8 s(19)
+-8 l(19)
 +1 x(19_22)
 <= 0
 
 c_u_strengthening(19_23)_:
--30 y(19)
+-30 s(19)
+-30 l(19)
 +1 x(19_23)
 <= 0
 
 c_u_strengthening(19_24)_:
--12 y(19)
+-12 s(19)
+-12 l(19)
 +1 x(19_24)
 <= 0
 
 c_u_strengthening(19_25)_:
--11 y(19)
+-11 s(19)
+-11 l(19)
 +1 x(19_25)
 <= 0
 
 c_u_strengthening(19_26)_:
--30 y(19)
+-30 s(19)
+-30 l(19)
 +1 x(19_26)
 <= 0
 
 c_u_strengthening(19_27)_:
--11 y(19)
+-11 s(19)
+-11 l(19)
 +1 x(19_27)
 <= 0
 
 c_u_strengthening(19_28)_:
--22 y(19)
+-22 s(19)
+-22 l(19)
 +1 x(19_28)
 <= 0
 
 c_u_strengthening(19_29)_:
--8 y(19)
+-8 s(19)
+-8 l(19)
 +1 x(19_29)
 <= 0
 
 c_u_strengthening(19_30)_:
--9 y(19)
+-9 s(19)
+-9 l(19)
 +1 x(19_30)
 <= 0
 
 c_u_strengthening(19_31)_:
--14 y(19)
+-14 s(19)
+-14 l(19)
 +1 x(19_31)
 <= 0
 
 c_u_strengthening(19_32)_:
--15 y(19)
+-15 s(19)
+-15 l(19)
 +1 x(19_32)
 <= 0
 
 c_u_strengthening(19_33)_:
--14 y(19)
+-14 s(19)
+-14 l(19)
 +1 x(19_33)
 <= 0
 
 c_u_strengthening(19_34)_:
--24 y(19)
+-24 s(19)
+-24 l(19)
 +1 x(19_34)
 <= 0
 
 c_u_strengthening(19_35)_:
--19 y(19)
+-19 s(19)
+-19 l(19)
 +1 x(19_35)
 <= 0
 
 c_u_strengthening(19_36)_:
--17 y(19)
+-17 s(19)
+-17 l(19)
 +1 x(19_36)
 <= 0
 
 c_u_strengthening(19_37)_:
--30 y(19)
+-30 s(19)
+-30 l(19)
 +1 x(19_37)
 <= 0
 
 c_u_strengthening(19_38)_:
--21 y(19)
+-21 s(19)
+-21 l(19)
 +1 x(19_38)
 <= 0
 
 c_u_strengthening(19_39)_:
--34 y(19)
+-34 s(19)
+-34 l(19)
 +1 x(19_39)
 <= 0
 
 c_u_strengthening(19_40)_:
--12 y(19)
+-12 s(19)
+-12 l(19)
 +1 x(19_40)
 <= 0
 
 c_u_strengthening(19_41)_:
--10 y(19)
+-10 s(19)
+-10 l(19)
 +1 x(19_41)
 <= 0
 
 c_u_strengthening(19_42)_:
--25 y(19)
+-25 s(19)
+-25 l(19)
 +1 x(19_42)
 <= 0
 
 c_u_strengthening(19_43)_:
--15 y(19)
+-15 s(19)
+-15 l(19)
 +1 x(19_43)
 <= 0
 
 c_u_strengthening(19_44)_:
--32 y(19)
+-32 s(19)
+-32 l(19)
 +1 x(19_44)
 <= 0
 
 c_u_strengthening(19_45)_:
--29 y(19)
+-29 s(19)
+-29 l(19)
 +1 x(19_45)
 <= 0
 
 c_u_strengthening(19_46)_:
--20 y(19)
+-20 s(19)
+-20 l(19)
 +1 x(19_46)
 <= 0
 
 c_u_strengthening(19_47)_:
--29 y(19)
+-29 s(19)
+-29 l(19)
 +1 x(19_47)
 <= 0
 
 c_u_strengthening(19_48)_:
--23 y(19)
+-23 s(19)
+-23 l(19)
 +1 x(19_48)
 <= 0
 
 c_u_strengthening(19_49)_:
--16 y(19)
+-16 s(19)
+-16 l(19)
 +1 x(19_49)
 <= 0
 
 c_u_strengthening(19_50)_:
--23 y(19)
+-23 s(19)
+-23 l(19)
 +1 x(19_50)
 <= 0
 
 c_u_strengthening(19_51)_:
--23 y(19)
+-23 s(19)
+-23 l(19)
 +1 x(19_51)
 <= 0
 
 c_u_strengthening(19_52)_:
--35 y(19)
+-35 s(19)
+-35 l(19)
 +1 x(19_52)
 <= 0
 
 c_u_strengthening(19_53)_:
--16 y(19)
+-16 s(19)
+-16 l(19)
 +1 x(19_53)
 <= 0
 
 c_u_strengthening(19_54)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_54)
 <= 0
 
 c_u_strengthening(19_55)_:
--17 y(19)
+-17 s(19)
+-17 l(19)
 +1 x(19_55)
 <= 0
 
 c_u_strengthening(19_56)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_56)
 <= 0
 
 c_u_strengthening(19_57)_:
--13 y(19)
+-13 s(19)
+-13 l(19)
 +1 x(19_57)
 <= 0
 
 c_u_strengthening(19_58)_:
--15 y(19)
+-15 s(19)
+-15 l(19)
 +1 x(19_58)
 <= 0
 
 c_u_strengthening(19_59)_:
--23 y(19)
+-23 s(19)
+-23 l(19)
 +1 x(19_59)
 <= 0
 
 c_u_strengthening(19_60)_:
--20 y(19)
+-20 s(19)
+-20 l(19)
 +1 x(19_60)
 <= 0
 
 c_u_strengthening(19_61)_:
--18 y(19)
+-18 s(19)
+-18 l(19)
 +1 x(19_61)
 <= 0
 
 c_u_strengthening(19_62)_:
--35 y(19)
+-35 s(19)
+-35 l(19)
 +1 x(19_62)
 <= 0
 
 c_u_strengthening(19_63)_:
--25 y(19)
+-25 s(19)
+-25 l(19)
 +1 x(19_63)
 <= 0
 
 c_u_strengthening(19_64)_:
--17 y(19)
+-17 s(19)
+-17 l(19)
 +1 x(19_64)
 <= 0
 
 c_u_strengthening(19_65)_:
--6 y(19)
+-6 s(19)
+-6 l(19)
 +1 x(19_65)
 <= 0
 
 c_u_strengthening(19_66)_:
--8 y(19)
+-8 s(19)
+-8 l(19)
 +1 x(19_66)
 <= 0
 
 c_u_strengthening(19_67)_:
--13 y(19)
+-13 s(19)
+-13 l(19)
 +1 x(19_67)
 <= 0
 
 c_u_strengthening(19_68)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_68)
 <= 0
 
 c_u_strengthening(19_69)_:
--9 y(19)
+-9 s(19)
+-9 l(19)
 +1 x(19_69)
 <= 0
 
 c_u_strengthening(19_70)_:
--32 y(19)
+-32 s(19)
+-32 l(19)
 +1 x(19_70)
 <= 0
 
 c_u_strengthening(19_71)_:
--16 y(19)
+-16 s(19)
+-16 l(19)
 +1 x(19_71)
 <= 0
 
 c_u_strengthening(19_72)_:
--7 y(19)
+-7 s(19)
+-7 l(19)
 +1 x(19_72)
 <= 0
 
 c_u_strengthening(19_73)_:
--27 y(19)
+-27 s(19)
+-27 l(19)
 +1 x(19_73)
 <= 0
 
 c_u_strengthening(19_74)_:
--13 y(19)
+-13 s(19)
+-13 l(19)
 +1 x(19_74)
 <= 0
 
 c_u_strengthening(19_75)_:
--28 y(19)
+-28 s(19)
+-28 l(19)
 +1 x(19_75)
 <= 0
 
 c_u_strengthening(19_76)_:
--13 y(19)
+-13 s(19)
+-13 l(19)
 +1 x(19_76)
 <= 0
 
 c_u_strengthening(19_77)_:
--12 y(19)
+-12 s(19)
+-12 l(19)
 +1 x(19_77)
 <= 0
 
 c_u_strengthening(19_78)_:
--33 y(19)
+-33 s(19)
+-33 l(19)
 +1 x(19_78)
 <= 0
 
 c_u_strengthening(19_79)_:
--31 y(19)
+-31 s(19)
+-31 l(19)
 +1 x(19_79)
 <= 0
 
 bounds
-   0 <= y(0) <= 1
-   0 <= y(1) <= 1
-   0 <= y(2) <= 1
-   0 <= y(3) <= 1
-   0 <= y(4) <= 1
-   0 <= y(5) <= 1
-   0 <= y(6) <= 1
-   0 <= y(7) <= 1
-   0 <= y(8) <= 1
-   0 <= y(9) <= 1
-   0 <= y(10) <= 1
-   0 <= y(11) <= 1
-   0 <= y(12) <= 1
-   0 <= y(13) <= 1
-   0 <= y(14) <= 1
-   0 <= y(15) <= 1
-   0 <= y(16) <= 1
-   0 <= y(17) <= 1
-   0 <= y(18) <= 1
-   0 <= y(19) <= 1
+   0 <= s(0) <= 1
+   0 <= s(1) <= 1
+   0 <= s(2) <= 1
+   0 <= s(3) <= 1
+   0 <= s(4) <= 1
+   0 <= s(5) <= 1
+   0 <= s(6) <= 1
+   0 <= s(7) <= 1
+   0 <= s(8) <= 1
+   0 <= s(9) <= 1
+   0 <= s(10) <= 1
+   0 <= s(11) <= 1
+   0 <= s(12) <= 1
+   0 <= s(13) <= 1
+   0 <= s(14) <= 1
+   0 <= s(15) <= 1
+   0 <= s(16) <= 1
+   0 <= s(17) <= 1
+   0 <= s(18) <= 1
+   0 <= s(19) <= 1
+   0 <= l(0) <= 1
+   0 <= l(1) <= 1
+   0 <= l(2) <= 1
+   0 <= l(3) <= 1
+   0 <= l(4) <= 1
+   0 <= l(5) <= 1
+   0 <= l(6) <= 1
+   0 <= l(7) <= 1
+   0 <= l(8) <= 1
+   0 <= l(9) <= 1
+   0 <= l(10) <= 1
+   0 <= l(11) <= 1
+   0 <= l(12) <= 1
+   0 <= l(13) <= 1
+   0 <= l(14) <= 1
+   0 <= l(15) <= 1
+   0 <= l(16) <= 1
+   0 <= l(17) <= 1
+   0 <= l(18) <= 1
+   0 <= l(19) <= 1
    0 <= x(0_0) <= +inf
    0 <= x(0_1) <= +inf
    0 <= x(0_2) <= +inf

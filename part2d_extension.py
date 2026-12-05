@@ -113,8 +113,8 @@ def subgradient_method_extension(inst, max_iterations, tolerance, step):
 
 # Initialize Experiments
 
-families = ["L"]
-seeds = [801]#, 802, 803]
+families = ["S", "L"]
+seeds = [801, 802, 803]
 ratios = [2, 4, 8]
 
 max_iterations = 5000
@@ -154,29 +154,9 @@ for fam in families:
             best_w, best_lambda, iterations = subgradient_method_extension(inst, max_iterations, tolerance, step)
 
             # --------------------------------------
-            # 2. LP relaxation of CFL
-
-            cfl_lp = build_cfl_track_c(inst, relax=True)
-            z_lp_cfl, _, _ = solve(cfl_lp)
-
-            # --------------------------------------
-            # 3. LP relaxation of CFL+
-
-            cfl_plus_lp = build_cfl_track_c(inst, relax=True, strengthen=True)
-            z_lp_cfl_plus, _, _ = solve(cfl_plus_lp)
-
-            # --------------------------------------
-            # 4. Integer optimum of CFL
-
-            cfl_ip = build_cfl_track_c(inst)
-            z_ip, _, time = solve(cfl_ip)
-
-            # --------------------------------------
             # 5. Calculate percentage gaps
 
-            gap_w = calculate_gap(z_ip, best_w)
-            gap_cfl = calculate_gap(z_ip, z_lp_cfl)
-            gap_cfl_plus = calculate_gap(z_ip, z_lp_cfl_plus)
+            #gap_w = calculate_gap(z_ip, best_w)
 
             # --------------------------------------
             # 6. Save results
@@ -186,20 +166,12 @@ for fam in families:
                 "Seed": seed,
                 "Ratio": ratio,
                 "Subgradient Bound": best_w,
-                "LP Bound (CFL)": z_lp_cfl,
-                "LP Bound (CFL+)": z_lp_cfl_plus,
-                "Integer Optimum": z_ip,
-                "Gap Subgradient (%)": gap_w,
-                "Gap CFL (%)": gap_cfl,
-                "Gap CFL+ (%)": gap_cfl_plus,
+                #"Gap Subgradient (%)": gap_w,
                 "Subgradient Iterations": iterations
             })
 
             print(f"Subgradient bound: {best_w:.4f}")
-            print(f"LP bound (CFL): {z_lp_cfl:.4f}")
-            print(f"LP bound (CFL+): {z_lp_cfl_plus:.4f}")
-            print(f"Integer optimum: {z_ip:.4f}")
-            print(f"Subgradient gap: {gap_w:.2f}%")
+            #print(f"Subgradient gap: {gap_w:.2f}%")
 
 
 # Create and save results table
