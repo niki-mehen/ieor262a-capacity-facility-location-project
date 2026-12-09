@@ -32,7 +32,7 @@ GUROBI_SETTINGS = {'Presolve': 0, 'Cuts': 0, 'Heuristics': 0}
 INSTANCES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'instances')
 
 
-def build_cfl(inst, relax=False):
+def build_cfl(inst, relax=False, strengthen = False):
     """Formulation (CFL) of the handout.  relax=True gives its LP relaxation."""
     M = pyo.ConcreteModel()
     M.I = pyo.Set(initialize=inst['I'])
@@ -44,7 +44,9 @@ def build_cfl(inst, relax=False):
         + sum(inst['c'][i, j] * M.x[i, j] for i in M.I for j in M.J))
     M.demand = pyo.Constraint(M.J, rule=lambda M, j: sum(M.x[i, j] for i in M.I) == inst['d'][j])
     M.capacity = pyo.Constraint(M.I, rule=lambda M, i: sum(M.x[i, j] for j in M.J) <= inst['q'][i] * M.y[i])
-    # TODO (Part 1(b)): add the inequalities of your strengthened formulation (CFL+)
+
+    if strengthen: 
+        M.strengthening = pyo.Constraint(M.I, M.J, rule = lambda M, i, j: M.x[i,j] <= inst["d"][j] * M.y[i])
     # TODO (Part 1(a)): a second function for the formulation of your extension track
     if relax:
         M.dual = pyo.Suffix(direction=pyo.Suffix.IMPORT)   # LP duals, read after solving
