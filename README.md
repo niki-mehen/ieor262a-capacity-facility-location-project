@@ -1,9 +1,14 @@
 # IEOR 262A Capacity Facility Location Project
 
-Python/Pyomo implementation and experiment scripts for the capacitated facility
-location project. The base model, strengthened model, modular-capacity extension,
-Lagrangian relaxation, subgradient methods, and the Part 2(e) knapsack bound are
-included.
+This repository contains the IEOR 262A capacitated facility location project
+submitted for **Team 8**.
+
+It includes the Python/Pyomo implementation and experiment scripts for Parts
+1-3: the base CFL and strengthened CFL+ models, Track C modular-capacity
+extensions, Lagrangian relaxation and subgradient experiments, capacity-valid
+inequalities, Gurobi branching and heuristic comparisons, cut generation,
+node-selection experiments, and scaling studies. Generated LP/IP instances,
+CSV result tables, and plots are also stored in the repository.
 
 ## Setup
 
