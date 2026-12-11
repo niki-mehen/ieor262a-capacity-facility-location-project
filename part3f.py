@@ -1,14 +1,5 @@
 """
-Part 3(f): Scaling experiment.
-
-Run Gurobi with the project solver settings (Presolve=0, Cuts=0, Heuristics=0)
-and a time limit on instances with |I| = 20, 40, 60, 80, 100 sites and
-|J| = 5|I| customers, generated with generate(m, n, ratio, seed).  Plot the
-node count and the solve time against |I| on a log scale, together with the
-number of y vectors that enumeration would examine (2^|I| for CFL, 3^|I| for
-Track C, where each site is closed, small or large), and compare with
-Section 5.1.8.
-
+Part 3(f): Scaling experiment
     python part3f.py          # runs the grid, writes part3f_results.csv and part3f_scaling.png
     python part3f.py --plot   # only re-draws the plot from part3f_results.csv
 
@@ -24,15 +15,15 @@ from part1 import build_cfl, build_cfl_track_c, GUROBI_SETTINGS
 SIZES = [20, 40, 60, 80, 100]          # |I|;  |J| = 5|I|
 SEEDS = [801, 802, 803]                # Team 8
 RATIO = 4
-TIME_LIMIT = 60                        # seconds per run
-FORMULATIONS = {                       # drop an entry to skip that formulation
+TIME_LIMIT = 1200                         # seconds per run
+FORMULATIONS = {                       
     'CFL': build_cfl,
     'CFL+': lambda inst: build_cfl(inst, strengthen=True),
     'TrackC': build_cfl_track_c,
     'TrackC+': lambda inst: build_cfl_track_c(inst, strengthen=True),
 }
-RESULTS_CSV = 'part3f_results.csv'
-PLOT_FILE = 'part3f_scaling.png'
+RESULTS_CSV = 'part3f_results_w20.csv'
+PLOT_FILE = 'part3f_scaling_w20.png'
 
 
 def solve_limited(M, time_limit=TIME_LIMIT):
@@ -56,7 +47,7 @@ def solve_limited(M, time_limit=TIME_LIMIT):
 
 
 def check_feasible(M, inst):
-    """Consistency check (rule 2): the loaded solution meets every demand and
+    """Consistency check: the loaded solution meets every demand and
     respects every site's capacity."""
     for j in inst['J']:
         if abs(sum(pyo.value(M.x[i, j]) for i in inst['I']) - inst['d'][j]) > 1e-4:
